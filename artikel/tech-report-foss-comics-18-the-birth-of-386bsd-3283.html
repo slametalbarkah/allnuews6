@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: F/OSS Comics #18: The Birth of 386BSD</title>
+    <meta name="description" content="In 1989, William and Lynne Jolitz began porting BSD Unix to an Intel 386 PC[4]. You're playinggames on a machinethat expensive? It has been revealed that y">
+    <meta name="keywords" content="tech, comics, birth">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-foss-comics-18-the-birth-of-386bsd-3283.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: F/OSS Comics #18: The Birth of 386BSD">
+    <meta property="og:description" content="In 1989, William and Lynne Jolitz began porting BSD Unix to an Intel 386 PC[4]. You're playinggames on a machinethat expensive? It has been revealed that y">
+    <meta property="og:image" content="https://fosscomics.com/posts/18. The Birth of 386BSD/images/feature.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-foss-comics-18-the-birth-of-386bsd-3283.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T02:29:01+07:00">
+    <meta name="pubdate" content="2026-11-27T07:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: F/OSS Comics #18: The Birth of 386BSD", "image": ["https://fosscomics.com/posts/18. The Birth of 386BSD/images/feature.png"], "datePublished": "2026-11-27T07:00:00+07:00", "dateModified": "2026-12-30T02:29:01+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnuews6/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-foss-comics-18-the-birth-of-386bsd-3283.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnuews6/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnuews6/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: F/OSS Comics #18: The Birth of 386BSD", "item": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-foss-comics-18-the-birth-of-386bsd-3283.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: F/OSS Comics #18: The Birth of 386BSD?", "acceptedAnswer": {"@type": "Answer", "text": "In 1989, William and Lynne Jolitz began porting BSD Unix to an Intel 386 PC[4]."}}, {"@type": "Question", "name": "What are the key details about Tech Report: F/OSS Comics #18: The Birth of 386BSD?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that yeah. It's so fast I eventurned off the turbo switch..."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-11-27T07:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-30T02:29:01+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: F/OSS Comics #18: The Birth of 386BSD">
+    <meta name="twitter:description" content="In 1989, William and Lynne Jolitz began porting BSD Unix to an Intel 386 PC[4]. You're playinggames on a machinethat expensive? It has been revealed that y">
+    <meta name="twitter:image" content="https://fosscomics.com/posts/18. The Birth of 386BSD/images/feature.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: F/OSS Comics #18: The Birth of 386BSD</h1>
+        <div class="meta-line">🌐 Source: <strong>Fosscomics</strong> &bull; 📅 <time datetime="2026-11-27T07:00:00+07:00">27 Nov 2026, 07:00 (32 days ago)</time> &bull; ⏱️ 4 min read (734 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: F/OSS Comics #18: The Birth of 386BSD%20https://slametalbarkah.github.io/allnuews6/artikel/tech-report-foss-comics-18-the-birth-of-386bsd-3283.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: F/OSS Comics #18: The Birth of 386BSD&url=https://slametalbarkah.github.io/allnuews6/artikel/tech-report-foss-comics-18-the-birth-of-386bsd-3283.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In 1989, William and Lynne Jolitz began porting BSD Unix to an Intel 386 PC[4].</li><li style='margin-bottom:6px;'>It's so fast I eventurned off the turbo switch...</li><li style='margin-bottom:6px;'>Compaq introduced the first PC powered by the Intel 80386 in 1986.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3283"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3283"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3283"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: F/OSS Comics #18: The Birth of 386BSD" loading="lazy" src="https://fosscomics.com/posts/18. The Birth of 386BSD/images/feature.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3283">In 1989, William and Lynne Jolitz began porting BSD Unix to an Intel 386 PC[4].</p>
+<p>You're playinggames on a machinethat expensive?</p>
+<p>It has been revealed that yeah. It's so fast I eventurned off the turbo switch...</p>
+<p>Compaq introduced the first PC powered by the Intel 80386 in 1986.</p>
+<p>How about taking a breakfrom games and portingBSD Unix to our 386 PC?</p>
+<p>Sources indicate that unix? On aDOS machine?Is it even fast enough?</p>
+<p>The 80386 is a 32-bit CPU.Its MMU supports virtual memory, too.Let's get a freely distributable versionof BSD running on our PC.</p>
+<p>By the late 1980s, Sun Microsystems, IBM, Hewlett-Packard, Silicon Graphics, and NeXT were making high-performance computers known as workstations. Built for research and development rather than home use, they were expensive by PC standards. Most used 32-bit RISC processors, with SCSI interfaces for peripherals. Their operating systems were Unix variants based on AT&amp;T Unix or BSD.</p>
+<p>I hear you're portingBSD to the Intel 386.Why not DEC'sAlpha chip?</p>
+<p>I think Intel's x86 willlead the CPU market.</p>
+<p>Did you knowthe 386 can outperforma DEC machine?</p>
+<p>I talked with some Intel engineers.They think they can double performanceevery 18 months for the next decade[1].</p>
+<p>Recent findings suggest that as Intel 386 PCs became more widely available in the late 1980s, affordable PCs could take advantage of 32-bit processing and a memory management unit (MMU) with paging support. Commercial Unix systems such as Xenix already existed[7], but the Jolitzes built a freely distributable BSD for these PCs[4][5].</p>
+<p>They documented the port in a series of articles published in Dr. Dobb's Journal from January 1991 to July 1992[9].</p>
+<p>It has been revealed that let's write about the portfirst. We could do a seriesfor Dr. Dobb's Journal.</p>
+<p>Industry observers note that we haven't even releasedthe kernel. Do we need towrite about it already?</p>
+<p>Other people could learnfrom what we're doing.</p>
+<p>Come to think of it,I learned a lot from readingthe Unix Version 6 code.</p>
+<p id="sec-mid-3283">By William F. Jolitz · Lynne Greer Jolitz.</p>
+<p>The 17 articles in their Dr. Dobb's Journal series are available at 386bsd.org[9].</p>
+<p>According to recent reports, linus Torvalds was among the readers. In a 1993 interview, he recalled that Linux might never have happened if 386BSD had been available when he began development[2].</p>
+<p>It has been revealed that oh... interesting. Hmm... maybe I couldbuild something like that for my own 386.</p>
+<p>Sources indicate that in his first public post in August 1991, Linus mentioned he had been working on an operating system since April[3]. He released Linux kernel 0.01 that September[13], before 386BSD's first public distribution.</p>
+<p>This winter break,I'll try building an operatingsystem for my 386 PC!</p>
+<p>Sources indicate that the Jolitzes released 386BSD 0.0 in March 1992, followed by 0.1 on July 14 that year[4][5]. Back then, the entire distribution fit on just 30 floppy disks. :-).</p>
+<p>It's been downloaded250,000 times already!</p>
+<p>I thought only a few hundredpeople would download it...</p>
+<p>Finally squashed that bug!Can you check my code?</p>
+<p>It's been a while since 386BSD 0.1,and still no latest release.I've already made plenty of changes.That's it. I'm forking 386BSD.</p>
+<p>In 1993, separate BSD projects emerged from the 386BSD community. New releases were slow to arrive, and getting outside patches incorporated was difficult. NetBSD released its first version, 0.8, on April 20. FreeBSD also began as an independent project that year[10][11]. Some people chose Linux instead[2].</p>
+<p>Many BSD users were excited when 386BSD 0.1 was released. But as the wait for the next release dragged on, they began moving to other projects, and 386BSD lost much of its development momentum.</p>
+<p>386BSD 1.0 was released on a Dr. Dobb's Journal CD-ROM in 1994[6]. By then, FreeBSD and NetBSD were already making releases of their own[10][11].</p>
+<p>Meanwhile, Linus welcomed outside patches and released often, building a Linux community in which many developers could participate[1][2].</p>
+<p>Although 386BSD itself did not become a mainstream operating system, the Jolitzes' porting efforts paid off, laying the foundation for FreeBSD and NetBSD[10][11]. Linux was developed independently, but their articles also helped Linus during its early development[1][2].</p>
+<p>In a recent development, not every workstation used a RISC processor. For example, NeXT's early systems used the Motorola 68030, a CISC processor.</p>
+<p>Sources indicate that the publication dates for the Dr. Dobb's Journal series are based on an article list Jolitz shared in a December 28, 1992, reply on comp.unix.bsd.[9].</p>
+<p id="sec-end-3283">In 2016, historical 386BSD source code was made available on GitHub.[12].</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-some-public-abuse-allegations-are-merely-on-private-m-3652.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Some Public Abuse Allegations Are Merely on &quot;Private Matter,&quot; Less Protected by First Amendment</a></li><li><a href="tech-report-the-boys-franchises-next-chapter-is-a-chance-to-redee-3244.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: The Boys Franchise&#x27;s Next Chapter Is A Chance To Redeem Season 5&#x27;s Ending</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="latest-update-the-art-of-releasing-resentment-in-your-adhd-relati-2599.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2599. Latest Update: The Art of Releasing Resentment in Your </a></div>
+        <div><a href="why-ai-gets-simple-questions-wrong-humanitys-first-exam-1305.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #1305. Why AI Gets Simple Questions Wrong: Humanity&#x27;s First Ex &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-south-korea-emerges-as-a-latest-route-for-rtx-5090-sm-3815.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3815. Tech Report: South Korea emerges as a latest route for RTX 5090 smuggling into China, triples prices to $12,000
+        </a>
+        
+        <a href="substantial-tech-offers-up-to-295000-a-year-salaries-for-communit-3809.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3809. Substantial Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers
+        </a>
+        
+        <a href="tech-report-how-to-view-markdown-files-on-linux-in-a-terminal-des-3794.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3794. Tech Report: How to View Markdown Files on Linux in a Terminal, Desktop or Browser
+        </a>
+        
+        <a href="tech-report-building-a-statically-typed-shell-3777.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3777. Tech Report: Building a statically typed shell
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="industry-news-airpods-pro-3-bug-reportedly-eats-through-over-120g-3817.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3817. Industry News: AirPods Pro 3 bug reportedly eats through over 120GB of iPhone storage</a></li><li style="margin-bottom:5px;"><a href="temporarily-suspend-a-model-change-enabled-not-grants-3754.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3754. Temporarily Suspend a Model: Change Enabled, Not Grants</a></li><li style="margin-bottom:5px;"><a href="industry-news-assessing-ai-costs-in-small-and-large-companies-3757.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3757. Industry News: Assessing AI costs in small and large companies</a></li><li style="margin-bottom:5px;"><a href="industry-news-openclaw-ai-agent-install-secure-and-monitor-it-3760.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3760. Industry News: OpenClaw AI agent: install, secure and monitor it</a></li><li style="margin-bottom:5px;"><a href="the-loan-payment-formula-falls-apart-near-0-mathexpm1-fixes-it-3761.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3761. The loan payment formula falls apart near 0%. Math.expm1 fixes it</a></li><li style="margin-bottom:5px;"><a href="help-your-kid-start-a-business-be-the-lender-not-the-boss-3687.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3687. Help Your Kid Start a Business – Be the Lender, Not the Boss</a></li><li style="margin-bottom:5px;"><a href="built-a-4ms-columnar-sql-database-for-live-ethereum-solana-dex-sw-3764.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3764. Built a 4ms Columnar SQL Database for Live Ethereum &amp; Solana DEX Swaps in Java 21</a></li><li style="margin-bottom:5px;"><a href="how-32-marketing-saas-vendors-meter-ai-credits-mcp-tasks-and-annu-3765.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3765. How 32 Marketing SaaS Vendors Meter AI Credits, MCP Tasks, and Annual Tier Cliffs</a></li><li style="margin-bottom:5px;"><a href="the-architecture-of-a-organization-run-with-ai-agents-3770.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3770. The architecture of a organization run with AI agents</a></li><li style="margin-bottom:5px;"><a href="the-shortcut-war-when-a-chinese-input-method-swallows-your-editor-3773.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3773. The shortcut war: when a Chinese input method swallows your editor hotkeys</a></li><li style="margin-bottom:5px;"><a href="breaking-i-built-a-file-compressor-that-never-uploads-your-files--3778.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3778. Breaking: I built a file compressor that never uploads your files — here&#x27;s how it works in the browser</a></li><li style="margin-bottom:5px;"><a href="industry-news-test-your-keyboard-mic-and-webcam-before-a-remote-c-3780.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3780. Industry News: Test Your Keyboard Mic and Webcam Before a Remote Call in Two Minutes</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

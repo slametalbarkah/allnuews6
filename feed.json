@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnuews6/feed.json",
   "items": [
     {
-      "id": "2612",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/dora-readiness-is-evidence-not-a-policy-folder-a-5-domain-check-f-2612.html",
-      "title": "DORA readiness is evidence, not a policy folder: a 5-domain check for banks and ICT providers",
-      "content_text": "DORA has been applicable since 17 January 2025, and the question supervisors keep asking is no longer \"do you have a policy?\" but \"can you prove it works?\" That shift — from declaring resilience to evidencing it — is where many banks, fintechs and ICT providers still have gaps. Here is a practical way to structure the check, domain by domain. A common failure mode: the register exists, but nobody reconciles it against procurement, so shadow SaaS and subcontractors stay invisible. Test this with ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw2pbxgym0ezbp4dnqx67.png",
-      "date_published": "2026-12-29T16:43:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2616",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/python-pip-for-beginners-install-and-use-packages-2616.html",
-      "title": "Python pip for Beginners: Install and Use Packages",
-      "content_text": "Every tutorial you follow will eventually tell you to install something. That word is where most beginners stop, and the command that fixes it ships with Python already. pip is Python's package installer. Python comes with a standard library, the modules covered in Python Modules for Beginners, and those are available the moment you install Python. Everything outside that library lives on PyPI, the Python Package Index, a public catalogue where anyone can publish a package: web frameworks, image",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhxlxzcnnvicvb74vetkn.png",
-      "date_published": "2026-12-29T16:43:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "923",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/gta-6-actor-suing-rockstar-for-allegedly-using-likeness-without-p-923.html",
-      "title": "GTA 6 Actor Suing Rockstar For Allegedly Using Likeness Without Permission",
-      "content_text": "GTA 6 is massive and features thousands of unique characters. That means many real people had to be scanned so their likenesses could be used in the game, and now one of them is suing Rockstar, alleging they used their likeness in ways that go beyond the deal they signed with the studio. It has been revealed that the actor is George Anthony Richardson, a man whose work you can find in GTA 6. However, Richardson has claimed Boobie Ike, a core character to whom you’re introduced in Chapter 3, is b",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/artwork-boobieike-gtavi.webp?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-29T16:42:53+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2622",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/certificate-drift-when-the-renewal-succeeds-and-the-deployment-ne-2622.html",
-      "title": "Certificate drift: when the renewal succeeds and the deployment never happens",
-      "content_text": "Industry observers note that the renewal pipeline did its job. The CA issued the new certificate, the automation logged success, the ticket closed itself. Three weeks later the old certificate expired on the production load balancer and the site went down at 09:12 on a Monday. I have seen versions of this incident at several companies now, and the postmortems read almost the same. Every step in the chain reported green. The one step nobody verified was the last one: what the service actually ser",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fln0u0i9vp0u45i9z3zae.png",
-      "date_published": "2026-12-29T16:42:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2632",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html",
-      "title": "Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s",
-      "content_text": "It has been revealed that we ran the same DeepSeek-V4.1-Flash checkpoint on eight A100s with two backends. At the request rates GPUStack Auto Tune chose for each, mean end-to-end latency was 7.29 seconds higher with upstream vLLM 0.35.0 than with vllm-backport. Waiting for the first token accounted for 7.23 seconds of that gap. Both runs used the community 1017-uncensored weights and identical launch settings. Auto Tune selected 42.75 requests/s for Backport and 50.625 for upstream vLLM. At the ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0psy113ywqzmf2zzp322.png",
-      "date_published": "2026-12-29T16:40:59+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2637",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/react-native-chip-input-with-autocomplete-expo-2637.html",
-      "title": "React Native chip input with autocomplete (Expo)",
-      "content_text": "Skills on a profile, labels on a task, people in an email: these fields all work the same way. You type a few letters, tap a suggestion, and it becomes a chip. Industry observers note that this post indicates how to add one to an Expo app. At the end there is a list of what goes wrong when you write it yourself, because I ran into most of it. I use ioon-rn-dynamicinput here. I wrote it and I maintain it. It is free, MIT licensed, and has no dependencies and no native code, so it runs in Expo Go.",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx3q14hifauuxa6cdxtbz.png",
-      "date_published": "2026-12-29T16:40:48+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "2643",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/fixing-dark-gradient-banding-on-macos-ios-with-16-bit-linear-blen-2643.html",
-      "title": "Fixing Dark Gradient Banding on macOS & iOS with 16-bit Linear Blending and IGN Dithering",
-      "content_text": "Sources indicate that while building PulseFocus, our full-screen dark radial gradients looked smooth enough on a 6.1-inch iPhone. The moment we ran the same SwiftUI view maximized on a 27-inch Studio Display, the background broke into unmistakable concentric contour rings—classic 8-bit color banding. This is a breakdown of why it happens, why .drawingGroup(colorMode: .linear) alone does not fix it, and the exact 20-line Metal [[ stitchable ]] shader—plus a few premultiplied-alpha and performance",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F36jy9xhq9s7j0x9e1y5n.png",
-      "date_published": "2026-12-29T16:40:40+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2647",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/hand-controls-fall-apart-when-a-game-wants-two-things-at-once-2647.html",
-      "title": "Hand controls fall apart when a game wants two things at once",
-      "content_text": "I made Hello Hand, so this is a maker note, not a review. It is a free Chrome extension that turns your webcam into a rough game controller: rotate your palm to steer, tilt your hand to move, open it to jump. It also swipes Shorts, TikTok and Reels from the air on desktop. In a recent development, here is the limit I keep running into, and it is not the tracking. It is games that want two inputs at the same time. A keyboard is rude in a useful way. One finger holds accelerate, another taps left,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3senrw01b3xt23088t8g.png",
-      "date_published": "2026-12-29T16:40:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2656",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html",
-      "title": "Industry News: fail2ban rules: how to write a jail and a filter",
-      "content_text": "Sources indicate that A fail2ban rule has two parts. The filter claims which log lines count as an attack attempt. The jail says which log to read, how many attempts to allow and what to do with the address. Here's where the files live, what a jail is made of, how to write your own filter with failregex against a real nginx line, and why fail2ban sometimes “doesn't ban” when everything looks configured. Recent findings suggest that the files are read in this order: jail.conf, jail.d/*.conf, jail",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcmk83dfx4t72i9cm5pgt.png",
-      "date_published": "2026-12-29T16:39:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2662",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html",
-      "title": "Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache",
-      "content_text": "We took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android. By the end, the build had left about 10 GB behind. The command people usually look up is flutter pub cache clean, which on that copy would have freed 0.3 GB. In a recent development, here is what each folder held, what it costs to clear, and one thing the clean command removes that you may want to keep. This story was written with the assistance of an AI writing program. One debug build f",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgzhm9lk6tsndtfbeo69.png",
-      "date_published": "2026-12-29T16:38:46+07:00",
+      "id": "3817",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-airpods-pro-3-bug-reportedly-eats-through-over-120g-3817.html",
+      "title": "Industry News: AirPods Pro 3 bug reportedly eats through over 120GB of iPhone storage",
+      "content_text": "Apple’s AirPods Pro 3 are reportedly affected by a firmware bug that causes connected iPhones to repeatedly download enhancement files, consuming massive amounts of storage space. The problem stems from a malformed entry in Apple’s firmware catalog, which causes iPhones to incorrectly identify an available firmware update for the wireless earbuds. While not every AirPods Pro 3 owner appears to be affected, some users have reported losing dozens of gigabytes of available storage as the files cont",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/09/09/AirpodsPro3.jpg",
+      "date_published": "2026-12-30T02:34:58+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "199",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-cristiano-ronaldo-explains-why-1000-goals-means-more-tha-199.html",
-      "title": "Breaking: Cristiano Ronaldo explains why 1,000 goals means more than the Ballon d’Or",
-      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Cristiano Ronaldo is closing in on a long-standing aim of scoring 1,000 career goals and has compared the achievement to winning the Champions League and Ballon d’Or. Ronaldo sits on 992 competitive goals and scoring eight more for Saudi Arabian side Al-Nassr would make him the first professional of the modern era to reach the landmark total. There is some dispute over whethe",
-      "image": "https://static.independent.co.uk/2026/12/29/08/2026-12-23T172701Z_687059292_UP1EMCN1CH051_RTRMADP_3_SOCCER-SAUDI-AHL-NSR.JPG?trim=85,0,85,0&width=1200&height=800&crop=1200:800",
-      "date_published": "2026-12-29T16:37:23+07:00",
+      "id": "3754",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/temporarily-suspend-a-model-change-enabled-not-grants-3754.html",
+      "title": "Temporarily Suspend a Model: Change Enabled, Not Grants",
+      "content_text": "According to recent reports, A temporary model suspension is a change-control problem, not a cleanup task. If you remove members or groups to hide a model, you erase the record needed to restore service later. In MonkeyAI's admin model editor, enabled is read separately from the groupIds and memberIds arrays, which suggests a narrower operation: change enabled, then verify that both lists stayed unchanged. That protects the editor-state snapshot. It does not, by itself, prove that the server den",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp3p80cvs6xbb0v834mm1.png",
+      "date_published": "2026-12-30T02:32:08+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1375",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/oahus-red-hot-oceanfront-market-just-listed-a-565m-two-home-compo-1375.html",
-      "title": "Oahu’s Red-Hot Oceanfront Market Just Listed a $56.5M Two-Home Compound in Honolulu",
-      "content_text": "A beachfront estate with development potential has just surfed onto the market in Honolulu for $56.5 million, splashing to the top spot on the Realtor.com® weekly list of the most expensive homes. Located on more than 2 acres between Kahala and Waikiki, the dual-parcel legacy estate known as Ho'oluana Estate features a main parcel of 1.84 acres and an adjoining beachfront lot with 69 feet of Pacific Ocean frontage and direct beach access. At the back of the lot, the property offers views of Diam",
-      "image": "https://na.rdcpix.com/c3126db6b6af25b288aa140e97175c2aw-c2275539610srd_w1200_q80.jpg",
-      "date_published": "2026-12-29T16:32:00+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "669",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/ripple-makes-quantum-security-a-fresh-priority-for-the-xrp-blockc-669.html",
-      "title": "Ripple Makes Quantum Security a Fresh Priority for the XRP Blockchain. Is XRP a Buy Now?",
-      "content_text": "By Manali Pradhan, CFA – Dec 29, 2026 at 4:30AM EST. 10 stocks we like better than XRP ›. Recent findings suggest that on Dec. 2, the U.S. National Security Agency (NSA) urged operators of national security systems to accelerate their shift to security technologies designed to withstand attacks from quantum computers. It has been revealed that in response, privately held payments technology organization Ripple Labs announced intends to strengthen the security of the XRP Ledger, the blockchain th",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6694f08c926efcd6977634f8798b2c032e6c6831-1300x867.jpg&w=1200&op=resize",
-      "date_published": "2026-12-29T16:30:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "667",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/nvidias-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-c-667.html",
-      "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
-      "content_text": "By Billy Duberstein – Dec 29, 2026 at 4:30AM EST. 10 stocks we like better than ASML ›. Recent findings suggest that for the past few years, investing in artificial intelligence has felt like a one-horse race. Nvidia (NVDA +0.01%) has dominated the data center graphics processing unit (GPU) market, riding its CUDA software ecosystem and relentless innovation to astronomical high-margin revenue growth. It has been revealed that in capitalism, however, massive profits always attract ferocious comp",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2a6d1cab1ce003d5537854f068f56a5df19b286e-8416x5060.jpg&w=1200&op=resize",
-      "date_published": "2026-12-29T16:30:02+07:00",
+      "id": "3757",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-assessing-ai-costs-in-small-and-large-companies-3757.html",
+      "title": "Industry News: Assessing AI costs in small and large companies",
+      "content_text": "AI Costs - Post 1 of 6 on December 29, 2026. AI is now part of the daily routine of teams of every size. The tool is often used on autopilot: you ask, you get an answer, and you never see how much it consumed. Managing that cost is now part of the job. According to the State of FinOps 2026, 98% of respondents already manage AI spend. Two years earlier, it was 31%. To organize the subject, I suggest four steps, in this order:. It has been revealed that 1. Understand: where the bill comes from\nMod",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fep2blsfns8mckt4xq2ws.png",
+      "date_published": "2026-12-30T02:31:30+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "666",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/prediction-if-the-sp-500-crashes-in-2027-it-wont-be-as-bad-as-the-666.html",
-      "title": "Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets",
-      "content_text": "By Ben Gran – Dec 29, 2026 at 4:30AM EST. 10 stocks we like better than SPDR S&P 500 ETF Trust ›. According to recent reports, many investors are worried right now. The bear case for stocks in 2027 is that artificial intelligence (AI) is overhyped, AI companies are spending too much on building data centers, the economy is relying too heavily on these significant-spending AI companies' capital expenditures, and it could all come crashing down. Recent findings suggest that what if the stock marke",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F759652ef63daba0b94a2e3bed0bca35b5b44ba8b-1280x850.jpg&w=1200&op=resize",
-      "date_published": "2026-12-29T16:30:02+07:00",
+      "id": "3760",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-openclaw-ai-agent-install-secure-and-monitor-it-3760.html",
+      "title": "Industry News: OpenClaw AI agent: install, secure and monitor it",
+      "content_text": "In a recent development, the OpenClaw AI agent is an open-source assistant you install on your own computer and talk to in the messaging apps you already use (WhatsApp, Telegram, Slack, Discord, Teams, iMessage and more than twenty others, according to the README). The openclaw/openclaw repository revealed about 392,000 stars in mid-October 2026, which makes it one of the most followed projects on GitHub. Its description fits on one line: « The AI that really does things. Any OS. Any Platform. »",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspan.observer%2Fwp-content%2Fuploads%2F2026%2F10%2Fopenclaw-agent-ia-open-source-photo-202610301547.webp",
+      "date_published": "2026-12-30T02:30:21+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "3761",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-loan-payment-formula-falls-apart-near-0-mathexpm1-fixes-it-3761.html",
+      "title": "The loan payment formula falls apart near 0%. Math.expm1 fixes it",
+      "content_text": "This is the textbook formula for a fixed monthly payment:. Sources indicate that at 0% it is 0 ÷ 0. So you add if (rate === 0) return loan / months and move on. That handles exactly zero, and only zero. For a tiny rate, the answer should be almost the same as for no interest: 300,000 ÷ 360 = 833.33. Here is what the formula gives:. Sources indicate that 1 + r is the culprit. A double keeps about 16 digits, so adding a tiny number to 1 throws away most of it. Subtracting 1 again leaves the damage",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjxdw11bfgyanor8qay.png",
+      "date_published": "2026-12-30T02:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "698",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-2026-was-the-year-i-seriously-started-considering-m-698.html",
-      "title": "Latest Update: 2026 was the year I seriously started considering mid-range phones as flagship alternatives",
-      "content_text": "It has been revealed that over the past several years, I've firmly believed that life is too short to settle for a mediocre phone. I spent too long using models that ultimately proved disappointing, especially in the camera department, because I didn't have the money for an ultra-premium handset. Lately, though, my opinion has been changing. Ultra-premium phones are still some of the best you can buy right now, but with true innovation seriously lacking and prices repeatedly climbing, cheaper mi",
-      "image": "https://cdn.mos.cms.futurecdn.net/ckiAmXWqbMmZpUobWrAu9j-2000-80.jpg",
-      "date_published": "2026-12-29T16:30:00+07:00",
+      "id": "3687",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/help-your-kid-start-a-business-be-the-lender-not-the-boss-3687.html",
+      "title": "Help Your Kid Start a Business – Be the Lender, Not the Boss",
+      "content_text": "When your kid wants to start a business, lend the startup money instead of giving it, and write down how the first sales will pay you back. Work through the permits and taxes together, but let your kid set the prices, find the customers, and make the mistakes, with school still first. Recent findings suggest that if you buy the supplies for your kid’s business, the first sale looks like pure profit. If you set the prices and find the customers, your kid has a job, not a business. Make the startu",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/kid-business-loan-page-signed-pen-crayon.webp",
+      "date_published": "2026-12-30T02:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "338",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/pressure-from-milan-endricks-agent-discusses-january-move-to-san--338.html",
-      "title": "“Pressure from Milan” – Endrick’s agent discusses January move to San Siro",
-      "content_text": "Next month, there will be plenty mentioned about Endrick and it is clear that AC Milan are not giving up on the Brazilian forward. In a recent development, it would be lovely to sit with confidence about Milan and their hopes to sign Endrick. However, the past six months have shown that this will be anything but a walk in the park. It has been revealed that read SempreMilan ad-free and get access to exclusive news. Click here for a free trial! Indeed, Real Madrid have not been completely against",
-      "image": "https://icdn.sempremilan.com/wp-content/uploads/2026/12/Endrick-and-Giovanni-Branchini.jpg",
-      "date_published": "2026-12-29T16:30:00+07:00",
+      "id": "3764",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/built-a-4ms-columnar-sql-database-for-live-ethereum-solana-dex-sw-3764.html",
+      "title": "Built a 4ms Columnar SQL Database for Live Ethereum & Solana DEX Swaps in Java 21",
+      "content_text": "Most crypto analytics dashboards glue together Postgres, ClickHouse, Kafka, and a heavy web framework. I wanted to actually understand how modern OLAP storage engines work from first principles, so I built TickDB from scratch in Java 21 — and pointed it at live Ethereum and Solana DEX swaps. You can try the live terminal and read-only SQL console right now (no signup required): https://tickdex.dev. Running on a single small Linux VPS (-Xmx512m JVM heap), TickDEX presently ingests and serves:. Ev",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs13nzzm2xjzpp6cdzqxk.png",
+      "date_published": "2026-12-30T02:29:55+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "394",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/vorsters-late-strike-gives-burgess-hill-town-win-at-three-bridges-394.html",
-      "title": "Vorster’s late strike gives Burgess Hill Town win at Three Bridges",
-      "content_text": "George Vorster scored the only goal of the contest in the dying moments, securing a 1-0 away league victory and a clean sheet for the Hillians in front of a large Hill following at Jubilee Field. The first half was a scrappy and tight affair, with several chances for the Hillians in the opening half-hour. Lawson and Edoukou both came close, but it was Cocoracchio who had the best opportunity with a free header in the box. Did you know with an ad-lite subscription to SussexWorld, you get 70% fewe",
-      "image": "https://www.sussexexpress.co.uk/webimg/b25lY21zOjI2OGYzN2FhLTc3ZmEtNGMyZS04ZjAxLTNjY2M3ODIyOGJjMDowNGYzNmQyMi1lZjAyLTQ0MGEtYWY4My1lMzNiYzFkYzdmNDE=.jpg?width=1014&auto=webp&quality=75&crop=3:2,smart&trim=",
-      "date_published": "2026-12-29T16:28:48+07:00",
+      "id": "3765",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-32-marketing-saas-vendors-meter-ai-credits-mcp-tasks-and-annu-3765.html",
+      "title": "How 32 Marketing SaaS Vendors Meter AI Credits, MCP Tasks, and Annual Tier Cliffs",
+      "content_text": "It has been revealed that A marketing automation strategy with 10,000 monthly credits looks generous on a pricing page until a scheduled check polls for latest leads every minute. On Make, a single 1-minute scheduled trigger burns 43,200 credits over a 30-day month even when zero leads arrive. It has been revealed that seat-based software used to be predictable: headcount times list price. Across 32 marketing, CRM, outbound, SEO, and analytics platforms reviewed through December 29, 2026, list p",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ukta4vn3cuvfkn5bl8g.png",
+      "date_published": "2026-12-30T02:28:50+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "3770",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-architecture-of-a-organization-run-with-ai-agents-3770.html",
+      "title": "The architecture of a organization run with AI agents",
+      "content_text": "Industry observers note that I own the architecture of Restlord, property management software. Since early December that covers two systems: the product, and the group of AI agents that builds, sells and supports it. Sources indicate that in 24 days those agents opened 222 separate work threads. They write code, answer email, publish pages, watch the cloud bill and prepare sales calls. I set priorities and approve anything that can't be undone. Industry observers note that from an architect's ch",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqhfcuondjjz3q746nzdj.png",
+      "date_published": "2026-12-30T02:28:42+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "3773",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-shortcut-war-when-a-chinese-input-method-swallows-your-editor-3773.html",
+      "title": "The shortcut war: when a Chinese input method swallows your editor hotkeys",
+      "content_text": "Industry observers note that if you type Chinese on Windows, you have met the problem: Ctrl+Shift+F is \"search in files\" in VS Code, \"global search\" in JetBrains IDEs and \"format document\" in half a dozen editors, but the moment a pinyin IME is active it may switch between simplified, traditional, or half-width punctuation instead. You press the shortcut you have pressed ten thousand times, the editor does nothing, and your document quietly gains a full-width comma. Sources indicate that this is",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpm033g65z2cb3v9rzqq4.png",
+      "date_published": "2026-12-30T02:28:37+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "410",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/transfer-news-live-arsenal-set-for-nusa-breakthrough-haaland-clau-410.html",
-      "title": "Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest",
-      "content_text": "It has been revealed that the January transfer window officially opens this week with Arsenal, Manchester United, Chelsea, Liverpool and Tottenham all set to be busy in efforts to strengthen their respective squads for the second half of the season. Arsenal appear to have been handed a major boost over a deal for Antonio Nusa, while links to Vinicius Junior and Kenan Yildiz remain. Though, one player who could leave the Gunners is young midfielder Ife Ibrahim amid interest from France. Man Unite",
-      "image": "https://static.standard.co.uk/2026/12/29/7/28/FotoJet-(2).jpeg?width=1200&auto=webp&quality=75",
-      "date_published": "2026-12-29T16:28:23+07:00",
+      "id": "3778",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-i-built-a-file-compressor-that-never-uploads-your-files--3778.html",
+      "title": "Breaking: I built a file compressor that never uploads your files — here's how it works in the browser",
+      "content_text": "According to recent reports, most file compressors start with an upload form. You hand a stranger's server your passport scan, your university application, or a photo of a document — and then you hope they delete it. I built TheFileCompressor to work the other way around: the compression happens entirely in your browser, so your files never leave your device. The use case that kept coming up was not \"make this file a bit smaller.\" It was a form with a hard limit. A UCAS application, for example,",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz00bdox11bn51hlddhda.png",
+      "date_published": "2026-12-30T02:28:08+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2676",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-efficiency-economics-and-physics-3-reasons-for-the-mini--2676.html",
-      "title": "Breaking: Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
-      "content_text": "Supply chains and vendors need plentiful standards and flexible access to several technologies. The SC26 exhibition area in Chicago in November looked to be more than twice the size of what we had in St. Louis last year. But like that SC25 floor, I couldn't look anywhere without seeing some sort of cooling display. In my first 10 minutes walking the floor, I counted 20 companies I hadn't seen before at any SC show. The large industrial players from last year were back again with their massive di",
-      "image": "https://image.theregister.com/5312493.jpg?imageId=5312493&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "date_published": "2026-12-29T16:28:00+07:00",
+      "id": "3780",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-test-your-keyboard-mic-and-webcam-before-a-remote-c-3780.html",
+      "title": "Industry News: Test Your Keyboard Mic and Webcam Before a Remote Call in Two Minutes",
+      "content_text": "According to recent reports, the first minute of a remote call is a bad time to discover that your spacebar is dead, your mic is muted by the operating system, or your webcam is showing a black box. A short check before you join catches most of these problems while you still have time to fix them, and it takes less time than apologizing and rejoining. Here is the two minute routine I use before interviews, standups, and client calls. Industry observers note that open a keyboard tester and press ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3605xllwn1hbtjnh0lpx.png",
+      "date_published": "2026-12-30T02:28:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "302",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/arsenal-make-exploratory-enquiries-over-100m-premier-league-sensa-302.html",
-      "title": "Arsenal make ‘exploratory’ enquiries over €100m Premier League sensation",
-      "content_text": "Arsenal have made exploratory enquiries about Aston Villa attacking midfielder Johan Manzambi as Mikel Arteta looks to strengthen his creative options in 2027. According to the Daily Briefing, the Gunners have requested information about the availability of the 21-year-old Swiss international, who has emerged as one of the most exciting young attacking players in the Premier League. Bayern Munich, Barcelona, Paris Saint-Germain, Liverpool and Real Madrid are also monitoring his progress. As repo",
-      "image": "https://icdn.caughtoffside.com/2026/11/COS-FeaturedHero-Image-Templates-38.jpg",
-      "date_published": "2026-12-29T16:26:58+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "531",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-doncaster-rovers-among-efl-clubs-monitoring-nationa-531.html",
-      "title": "Latest Update: Doncaster Rovers among EFL clubs monitoring National League midfielder – contract expires in 2027",
-      "content_text": "Wealdstone are struggling near the bottom end of the National League table this season. However, midfielder Dylan Kadji has impressed, catching the attention of a string of EFL clubs, including Doncaster Rovers. Reporter Pete O’Rourke has remarked that Rovers are among the clubs interested in the 23-year-old, who sees his contract at Wealdstone expire at the end of this season. Kadji has already played 26 matches for the Stones in all competitions, scoring one goal. The former Bristol City acade",
-      "image": "https://cdn.the72.co.uk/wp-content/uploads/2026/10/Doncaster_Rovers_v_Harrogate_Town_25th_January_2025_005-1.jpg",
-      "date_published": "2026-12-29T16:20:54+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "215",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-man-utd-transfer-romano-delivers-incredible-125m-do-215.html",
-      "title": "Industry News: Man Utd transfer: Romano delivers incredible £125m double deal boost as final January blueprint is revealed",
-      "content_text": "Man Utd have been given a huge transfer boost ahead of 2027 with Fabrizio Romano confirming that both Nico Paz and Jacobo Ramon are likely to be leaving Como. The Red Devils are working on January transfers with Mauricio Pochettino needing help as they head into the second half of the season. A win over Nottingham Forest on Sunday has lifted Man Utd out of the relegation zone but Pochettino’s side are still very much in trouble unless they can continue getting results. Man Utd are planning to br",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/08/10084736/F365-Fabrizio-Romano-with-Man-utd-badge-1-1.jpg",
-      "date_published": "2026-12-29T16:20:50+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "41",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/krillion-answers-today-one-in-a-krillion-questions-answers-for-de-41.html",
-      "title": "Krillion answers today: One in a Krillion questions, answers for Dec. 29, 2026",
-      "content_text": "If you're a Krillion player preparing for your daily dive and want to play without the stress of the timer or just need to know a \"One in a Krillion\" answer, we have you covered. Krillion is an incredibly popular daily online game that challenges users to come up with the rarest possible answer to a series of questions. According to recent reports, each game is called a dive, with the goal of reaching the greatest depth possible. The rarer the answer to each question, the deeper you go. Afterwar",
-      "image": "https://helios-i.mashable.com/imagery/articles/02NBO9bSiISKvLrEyXJyEXK/hero-image.fill.size_1200x675.v1798535332.jpg",
-      "date_published": "2026-12-29T16:18:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "670",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/greg-abel-plowed-144-billion-into-warren-buffetts-favorite-stock--670.html",
-      "title": "Greg Abel Plowed $14.4 Billion Into Warren Buffett's Favorite Stock During the First 9 Months of 2026, and He Might be Even More Aggressive in 2027",
-      "content_text": "By Anthony Di Pizio – Dec 29, 2026 at 4:15AM EST. 10 stocks we like better than Berkshire Hathaway ›. The late Warren Buffett served as CEO of the Berkshire Hathaway (BRKA +0.32%)(BRKB +0.23%) holding company from 1965 to 2025. He transformed it from a struggling textiles manufacturer into a $1 trillion conglomerate with numerous subsidiaries, a $350 billion stock portfolio, and over $300 billion in cash. According to recent reports, buffett left significant shoes to fill for his chosen successo",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3fa6d30276fc5eb6b7d794f515c9e58b00f2c501-1280x853.jpg&w=1200&op=resize",
-      "date_published": "2026-12-29T16:15:02+07:00",
+      "id": "3693",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/truist-financial-a-very-solid-bank-with-a-10-billion-problem-3693.html",
+      "title": "Truist Financial: A Very Solid Bank With A $10 Billion Problem",
+      "content_text": "Spencer Hart/iStock Editorial via Getty Images. Spencer Hart/iStock Editorial via Getty Images. According to recent reports, in this article, I'll expand my coverage base for financials by including Truist Financial (TFC). This is neither the first regional bank nor is it the first time I've actually looked into. Sources indicate that analystâs Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no looks to initiate any such positions wi",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2296618731/image_2296618731.jpg?io=getty-c-og",
+      "date_published": "2026-12-30T02:27:15+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "1541",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/american-airlines-boeing-737-stranded-in-cuba-recovery-could-get--1541.html",
-      "title": "American Airlines Boeing 737 Stranded In Cuba, Recovery Could Get Messy",
-      "content_text": "According to recent reports, even though the United States and Cuba haven’t had good relations for a very long time, there has been a good amount of air service between the two countries. For example, American serves six destinations in Cuba, out of its hub in Miami (MIA). In a recent development, in all situations, the crews and planes are supposed to do direct turns, so there’s no overnighting in Cuba. That brings us to a situation that American is right now dealing with, as flagged by JonNYC.",
-      "image": "https://cdn.onemileatatime.com/wp-content/uploads/2021/04/American-737-800.jpg",
-      "date_published": "2026-12-29T16:14:48+07:00",
+      "id": "3216",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/avengers-doomsday-is-officially-getting-another-latest-version-ad-3216.html",
+      "title": "'Avengers: Doomsday' Is Officially Getting Another Latest Version Added to Theaters in 2027",
+      "content_text": "Ordinarily, if you'd paid good money to go and see the latest Avengers movie at your local theater and the two gentlemen sitting behind you proceeded to talk their way through the entire thing, you'd be well within your rights to ask somebody to have them removed from the building. Mind you, if you turned around and discovered that the two gentlemen in question were Anthony and Joe Russo, you might be inclined to let them carry on. As of Friday, you can even bring the pair of them along with you",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-cyclops-gambit.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T02:25:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "808",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/40-years-later-ferris-buellers-best-line-on-life-is-still-the-gre-808.html",
-      "title": "40 Years Later, Ferris Bueller's Best Line On Life Is Still The Greatest '80s Quote",
-      "content_text": "The 1980s was an incredible decade for cinema, but on an individual level, it was particularly great for John Hughes. The writer/director thrived with films that would become comedy classics, ranging from \"The Breakfast Club\" to \"Pretty in Pink\" and beloved holiday movies like \"Planes, Trains & Automobiles\" and \"National Lampoon's Christmas Vacation.\" And while some of the teenage perspectives and cultural touchstones of the era haven't aged gracefully, one of Hughes' movies feels rather timeles",
-      "image": "https://www.slashfilm.com/img/gallery/40-years-later-ferris-buellers-best-line-on-life-is-still-the-greatest-80s-quote/l-intro-1797969387.jpg",
-      "date_published": "2026-12-29T16:10:00+07:00",
+      "id": "3184",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/netflix-top-10-shows-the-3-to-watch-this-week-including-the-globe-3184.html",
+      "title": "Netflix top 10 shows — the 3 to watch this week, including the globe-trotting final season 'Emily in Paris' (Dec. 29-Jan. 4)",
+      "content_text": "With Christmas behind us and New Year's still a few days out, you might be looking for something new to put on and veg out to. Fortunately, Netflix's latest top 10 has a few interesting options worth checking out. To help you make a decision, we've narrowed the list down to three shows that are worth carving some time out of your schedule for. This week's selection includes the sixth and final season of \"Emily in Paris,\" which sends its ever-optimistic heroine from France to Greece and Monaco fo",
+      "image": "https://cdn.mos.cms.futurecdn.net/o8W6CanK5t5V6gF232gzi7-1200-80.jpg",
+      "date_published": "2026-12-30T02:24:38+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "3678",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/zeroes-and-mms-3678.html",
+      "title": "Zeroes and M&Ms",
+      "content_text": "It has been revealed that after the 31-mile day I had the day before, the last thing I wanted to do was more walking, especially on a zero day. There’s something called food, however, that I apparently needed if I was going to make it to my next resupply more than 100 miles away. After a quick resupply at the REI in Flagstaff I made my way to the grocery store to fill up on snacks, toiletries, and some cleaning supplies so I could do some dishes and laundry. I made sure to take out some cash so ",
+      "image": "https://photos.thetrek.co/wp-content/uploads/2026/12/29100321/IMG_1099-scaled.jpeg",
+      "date_published": "2026-12-30T02:22:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2423",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-2423.html",
-      "title": "The must-see exhibitions of 2027: from Rembrandt to Caravaggio and Frida Kahlo",
-      "content_text": "Fridamania—that cultish obsession with all things Frida Kahlo (1907-54)—has been in full force for years, often setting the tone of the Mexican painter’s usually well-attended exhibitions worldwide. A major Kahlo retrospective at the Fondation Beyeler, outside Basel, attempts to return this feverish focus back to the originality and artistic significance of her canvases. This is no small thing for an artist whose persona and biography have become the subject of as much attention as her paintings",
-      "image": "https://cdn.sanity.io/images/cxgd3urn/production/a366208c41f57aa9a9d8298aba4a208e0f5f039e-2478x3150.jpg?rect=0,832,2478,1487&w=1200&h=720&q=85&fit=crop&auto=format",
-      "date_published": "2026-12-29T16:07:50+07:00",
+      "id": "3155",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-why-okta-stock-rallied-on-tuesday-3155.html",
+      "title": "Latest Update: Why Okta Stock Rallied on Tuesday",
+      "content_text": "By Danny Vena, CPA – Dec 29, 2026 at 2:22PM EST. 10 stocks we like better than Okta ›. Industry observers note that shares of Okta (OKTA +4.56%) charged out of the gate Tuesday, gaining as much as 5.4%. As of 2:13 p.m. ET, the stock was still up 4.4%. The catalyst that sent the cybersecurity specialist higher was news that another state has fallen victim to a cyberattack. One consequence of recent developments in artificial intelligence (AI) is that advanced tools have fallen into the hands of h",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7b84a5fe10c31fd518e0a0e558981f583c1f8c24-1280x720.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T02:22:10+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "3225",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-jim-caviezels-latest-nativity-thriller-debuts-to-solid-r-3225.html",
+      "title": "Breaking: Jim Caviezel's Latest Nativity Thriller Debuts To Solid Rotten Tomatoes Audience Score",
+      "content_text": "After three weekends in theaters, Jim Caviezel's fresh biblical film Zero A.D.: The Birth of Christ just made its debut on Rotten Tomatoes with a solid score from audiences. Zero A.D. was released on December 11 and debuted at the top of the box office, the first Angel Studios film to do so. Its $14.8 million opening weekend was enough to dethrone The Hunger Games: Sunrise on the Reaping. Zero A.D. has grossed $28 million so far, but it's already been removed from over 2,000 theaters in recent w",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/joseph-and-mary-in-zero-ad.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T02:21:43+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1322",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/empava-to-showcase-next-generation-cold-plunge-technology-at-kbis-1322.html",
-      "title": "EMPAVA to Showcase Next-Generation Cold Plunge Technology at KBIS 2027",
-      "content_text": "Portable CryoFlow Water Chiller Offers a More Flexible Approach to At-Home Wellness. LAS VEGAS, Dec. 29, 2026 /PRNewswire/ -- EMPAVA will attend the 2027 Kitchen & Bath Industry Show (KBIS) at the Las Vegas Convention Center from Feb. 2â4 in booth #W2037. Headlining the brand's showcase is the debut of its CryoFlow Cold Plunge Water Chiller, a portable cooling system designed to transform compatible bathtubs into cold plunge experiences. With a booth exclusively dedicated to bath and wellness ",
-      "image": "https://mmx.prnewswire.com/media/MS1785669/Empava-Solo-Fill-Logo.jpg?id=OA3145102&p=facebook",
-      "date_published": "2026-12-29T16:07:00+07:00",
+      "id": "3453",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-likeness-lawsuits-against-video-game-makers-from-no-doub-3453.html",
+      "title": "Breaking: Likeness lawsuits against video game makers, from No Doubt to Boobie Ike in GTA 6",
+      "content_text": "Lawsuits by Lindsay Lohan, Karen Gravano, Manuel Noriega, and No Doubt show how courts treated likeness claims against game makers. Industry observers note that actor Mike Forbs, credited as the character Boobie Ike in GTA 6, responded on social media on Dec. 29 to a lawsuit claiming Rockstar Games used another actor's likeness for the role. \"This is the real Boobie Ike and yall should know the rest by now,\" Forbs wrote in one post. Actor George Anthony Richardson sued Rockstar in Fresh York in ",
+      "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/grand-theft-auto-vi-121026-1200x630.jpg",
+      "date_published": "2026-12-30T02:21:33+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "306",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/liverpool-make-contract-decision-on-33-year-old-amid-january-exit-306.html",
-      "title": "Liverpool make contract decision on 33-year-old amid January exit possibility",
-      "content_text": "Liverpool midfielder Wataru Endo is expected to leave Anfield in 2027 after transfer journalist Fabrizio Romano revealed that the Merseyside club are not planning to extend his contract. The 33-year-old’s current deal expires at the end of the season, and Liverpool appear prepared to allow the experienced midfielder to depart on a free transfer unless an opportunity arises to move him on during the January window. Endo has slipped down the pecking order under Andoni Iraola and has endured a part",
-      "image": "https://icdn.caughtoffside.com/2026/11/COS-FeaturedHero-Image-Templates-31.jpg",
-      "date_published": "2026-12-29T16:06:28+07:00",
+      "id": "3652",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-some-public-abuse-allegations-are-merely-on-private-m-3652.html",
+      "title": "Tech Report: Some Public Abuse Allegations Are Merely on \"Private Matter,\" Less Protected by First Amendment",
+      "content_text": "[A.] From McCracken v. Jarrar, decided Thursday by D.C. Court of Appeals Judges Corinne Beckwith and Joshua Deahl and D.C. Superior Court Judge Cheryl Long (for a 2018 N.Y. Times story from a happier time in the parties' lives, see Love, Not War, Resonates for Two Activists [Nina Reyes]):. It has been revealed that after Allison McCracken and Raed Jarrar divorced, Ms. McCracken posted several statements online alleging that Mr. Jarrar had physically abused her. She and her friend, Gabriella Smit",
+      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2021/11/reason-logo-featured-placeholder.jpg.webp",
+      "date_published": "2026-12-30T02:20:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3007",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-the-psg-u13s-take-on-bara-and-play-too-hard-3007.html",
+      "title": "Breaking: The PSG U13s take on Barça and play (too) hard",
+      "content_text": "Sources indicate that the young shoots of PSG have added a stone to the rivalry with FC Barcelona. A few months after the victory of their elders against the Catalans in the Champions League (4-2), the Parisian U13s in turn gained the upper hand over their Blaugrana counterparts. A 2-1 victory obtained Monday, in the quarter-finals of LaLiga FC Futures, a prestigious tournament bringing together several of the best football academies on the planet, on the island of Gran Canaria. Recent findings ",
+      "image": "https://frenchfootballweekly.com/wp-content/uploads/2026/12/One-less-opponent-for-PSG.jpg",
+      "date_published": "2026-12-30T02:20:23+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3129",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/nba-power-rankings-celtics-continue-to-look-like-geniuses-for-tra-3129.html",
+      "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+      "content_text": "When the Boston Celtics traded Jaylen Brown, an All-NBA star, for a couple of first-round picks and Paul George, whose contract was considered among the worst in the league, most people couldn't believe it. But there were others, myself included, who believed Brad Stevens quietly pulled off a mini-masterpiece, and so far it appears this is exactly the case. Brown has played fine for the Sixers. He missed a month with a bum hamstring, was really good leading up to that injury and has been pretty ",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/29/64284bf3-fb6e-44c8-a492-36070c4f1629/thumbnail/1200x675/13fe057acd1b1cbe679d779250728b93/nba-power-rankings-12292026.png",
+      "date_published": "2026-12-30T02:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3537",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tsa-expands-touchless-id-to-most-major-airlines-eases-2-major-tsa-3537.html",
+      "title": "TSA expands Touchless ID to most major airlines, eases 2 major TSA PreCheck hurdles",
+      "content_text": "Major changes are coming to TSA PreCheck. The Transportation Security Administration just revealed a handful of updates that will affect millions of travelers who use the expedited security lanes at airports. For starters, passengers on most major airlines will now be eligible to use the fast latest TSA PreCheck Touchless ID lanes. More from TPG: Gas prices are falling. Why is airfare still so expensive? Industry observers note that until now, those hands-free security lines had been limited to ",
+      "image": "https://media.thepointsguy.com/images/msjy4xtu/production/c27c9416431176a49705a46e7b7a7cf2edf223a5-1600x1067.jpg?w=2048&fm=webp&q=75&fit=max",
+      "date_published": "2026-12-30T02:19:37+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2941",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/man-utd-reach-decision-on-offloading-three-key-stars-in-2027-as-c-2941.html",
+      "title": "Man Utd reach decision on offloading three key stars in 2027 as chances of January exits revealed",
+      "content_text": "Manchester United have reportedly decided to offload Harry Maguire, Luke Shaw and Lisandro Martinez in 2027. In recent transfer windows, Man Utd have focused on overhauling their attack and midfield, and their next priority will be to fix their broken defence. This should have been done sooner, and Man Utd have been punished for leaving their defence untouched for too long. Mauricio Pochettino‘s side have one of the worst defensive records in the Premier League, with United conceding 35 goals in",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/06080635/Mauricio-Pochettino-Man-Utd-F365-3.jpg",
+      "date_published": "2026-12-30T02:19:36+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3588",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/a-hidden-brain-mechanism-may-explain-how-we-mentally-navigate-the-3588.html",
+      "title": "A Hidden Brain Mechanism May Explain How We Mentally Navigate the World",
+      "content_text": "When a moving target suddenly changes course, a rat’s brain can zero in on its newly introduced location before it even turns its head. Researchers at the Norwegian University of Science and Technology found that grid cells, neurons that help rats navigate, can rapidly shift which part of the animal’s surroundings they represent. In experiments reported in Science, those bursts of activity tracked moving food, pointed toward an exit before a rat backed out of a tunnel, and traced paths through t",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-30T02:17:39+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3086",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/pochettino-wants-man-utd-to-sign-priceless-tottenham-midfielder-i-3086.html",
+      "title": "Pochettino wants Man Utd to sign ‘priceless’ Tottenham midfielder in January",
+      "content_text": "Industry observers note that manchester United and Mauricio Pochettino need a massive effort to save their season. January transfer window might be the perfect opportunity to aid an ailing squad that has won just three games this season. Despite spending heavily on midfield targets during the summer transfer window, bringing in Carlos Baleba, Youri Tielemans and Andrey Santos, Manchester United are linked with a surprise midfield target. Mauricio Pochettino is pushing Manchester United to sign C",
+      "image": "https://media.readmanutd.com/readmanutd/sites/20/2026/12/OFS_TOTLEE_110526_043-scaled.jpg",
+      "date_published": "2026-12-30T02:16:58+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2986",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-talks-held-amad-tells-psg-hes-open-to-joining-from-man-u-2986.html",
+      "title": "Breaking: Talks Held: Amad Tells PSG He's Open to Joining from Man Utd in January",
+      "content_text": "Manchester United are hoping to end 2026 with back-to-back wins in the Premier League for the first time this season, before all eyes turn towards the January transfer window swinging open. The Red Devils moved off the bottom of the table with a 2-0 win over Nottingham Forest on Sunday evening, and will host Sunderland at Old Trafford on Wednesday in their final game of the year, as they hope to move further away from the relegation zone. Mauricio Pochettino is keen to bolster his squad once the",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-05-dec-2026-03-28-pm-5909.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T02:16:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3405",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/one-french-bank-breach-accounts-for-92-of-254-million-in-tracked--3405.html",
+      "title": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
+      "content_text": "Recent findings suggest that daniel Batten’s Batcoinz tracker lists 148 banks across 34 countries in breach disclosures over the 60 days through Dec. 29 and records thefts at 15 of them. A provisional $234.6 million estimate for French bank Crédit Mutuel Arkéa accounts for about 92% of the tracker’s $254.1 million total. Recent findings suggest that only 13 banks had disclosed amounts, according to Batcoinz. The tracker’s figure for Arkéa estimates how much attackers took from the bank, but leav",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/arkea-bank-shadow.webp",
+      "date_published": "2026-12-30T02:15:39+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "3244",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-boys-franchises-next-chapter-is-a-chance-to-redee-3244.html",
+      "title": "Tech Report: The Boys Franchise's Next Chapter Is A Chance To Redeem Season 5's Ending",
+      "content_text": "It doesn't feel all that long ago that The Boys first arrived on Prime Video and quickly cemented itself as one of the most unique superhero reveals of the century. With dark humor, extreme violence, and some of the genre's most shocking scenes, The Boys built a strong fan base and was widely praised for being a dark, satirical alternative to the competition. According to recent reports, unsurprisingly, it swiftly entered the conversation as one of the best R-rated superhero reveals ever made an",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/soldier-boy-jensen-ackles-and-homelander-antony-starr-standing-together-in-the-boys.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T02:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3236",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/85-years-later-archie-meets-new-rival-and-returns-to-his-riverdal-3236.html",
+      "title": "85 Years Later, Archie Meets New Rival And Returns To His Riverdale Roots (Exclusive)",
+      "content_text": "Since his debut in the pages of Pep Comics #22, Archie \"Chick\" Andrews has evolved as a character into one who can reasonably be recognized as comics' most human hero. He's grown from a typical Golden Age slapstick character to one who contains multitudes, crossing over into various genres, a modern hit teen drama, and decades of legendary comic books. Now, Archie Comics, Oni Press, and an enormous array of comic book talent have given ScreenRant an early glimpse of tomorrow's release of Archie ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/archie-4-new-rival-3f01a1448cb520e2c165acd4258a1466.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T02:15:21+07:00",
       "language": "en",
       "tags": [
         "General"

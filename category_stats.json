@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-29T16:52:25+07:00",
-  "total_articles": 2829,
+  "generated_at": "2026-12-30T02:35:55+07:00",
+  "total_articles": 3826,
   "by_category": {
-    "General": 2343,
-    "Hardware & Chips": 34,
-    "Gadgets": 64,
-    "Business & Policy": 131,
-    "AI & Tech": 210,
-    "EV & Auto": 47
+    "Gadgets": 96,
+    "General": 3159,
+    "AI & Tech": 279,
+    "Business & Policy": 180,
+    "EV & Auto": 63,
+    "Hardware & Chips": 49
   },
   "top_sources": {
-    "Co": 128,
-    "Cbssports": 61,
-    "Sciencedaily": 49,
-    "CNBC": 40,
-    "TechCrunch": 22,
-    "Realtor": 15,
-    "Fool": 15,
-    "Tomsguide": 15,
-    "Theregister": 15,
-    "Football365": 15,
-    "Onemileatatime": 15,
-    "Slashfilm": 15,
-    "Readarsenal": 15,
-    "Foxnews": 15,
-    "Creativebloq": 15
+    "Co": 206,
+    "Cbssports": 83,
+    "Sciencedaily": 53,
+    "CNBC": 49,
+    "Moneycrashers": 30,
+    "Psychologytoday": 30,
+    "Tomshardware": 30,
+    "Fool": 29,
+    "Football365": 29,
+    "Earth": 29,
+    "Cinemablend": 29,
+    "Tomsguide": 28,
+    "Gamesradar": 28,
+    "Usmagazine": 28,
+    "Unite": 27
   }
 }
