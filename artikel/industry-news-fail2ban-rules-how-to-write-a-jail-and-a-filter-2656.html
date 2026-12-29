@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: fail2ban rules: how to write a jail and a filter</title>
+    <meta name="description" content="Sources indicate that A fail2ban rule has two parts. The filter claims which log lines count as an attack attempt. The jail says which log to read, how man">
+    <meta name="keywords" content="industry, rules, write, jail, filter">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Industry News: fail2ban rules: how to write a jail and a filter">
+    <meta property="og:description" content="Sources indicate that A fail2ban rule has two parts. The filter claims which log lines count as an attack attempt. The jail says which log to read, how man">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcmk83dfx4t72i9cm5pgt.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T16:50:11+07:00">
+    <meta name="pubdate" content="2026-12-29T16:39:38+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: fail2ban rules: how to write a jail and a filter", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcmk83dfx4t72i9cm5pgt.png"], "datePublished": "2026-12-29T16:39:38+07:00", "dateModified": "2026-12-29T16:50:11+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnuews6/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnuews6/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnuews6/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Industry News: fail2ban rules: how to write a jail and a filter", "item": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Industry News: fail2ban rules: how to write a jail and a filter?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that A fail2ban rule has two parts. The filter claims which log lines count as an attack attempt. The jail says which log to read, how many attempts to allow and what to do with the address. Here's where the files live, what a jail is made of, how to write your own filter with failr"}}, {"@type": "Question", "name": "What are the key details about Industry News: fail2ban rules: how to write a jail and a filter?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that the files are read in this order: jail.conf, jail.d/*.conf, jail.local, jail.d/*.local. Each one overrides the previous, which is why your settings go in .local files. Filters and actions work the same way: to change filter.d/sshd.conf, create sshd.local next to it with "}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T16:39:38+07:00">
+    <meta property="article:modified_time" content="2026-12-29T16:50:11+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: fail2ban rules: how to write a jail and a filter">
+    <meta name="twitter:description" content="Sources indicate that A fail2ban rule has two parts. The filter claims which log lines count as an attack attempt. The jail says which log to read, how man">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcmk83dfx4t72i9cm5pgt.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: fail2ban rules: how to write a jail and a filter</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-29T16:39:38+07:00">29 Dec 2026, 16:39 (12 mins ago)</time> &bull; ⏱️ 8 min read (1587 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Industry News: fail2ban rules: how to write a jail and a filter%20https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Industry News: fail2ban rules: how to write a jail and a filter&url=https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that A fail2ban rule has two parts.</li><li style='margin-bottom:6px;'>Recent findings suggest that the files are read in this order: jail.conf, jail.d/*.conf, jail.local, jail.d/*.local.</li><li style='margin-bottom:6px;'>Industry observers note that parameterWhat it sets  enabledWhether the jail is on.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2656"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2656"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2656"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Industry News: fail2ban rules: how to write a jail and a filter" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcmk83dfx4t72i9cm5pgt.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2656">Sources indicate that A fail2ban rule has two parts. The filter claims which log lines count as an attack attempt. The jail says which log to read, how many attempts to allow and what to do with the address. Here's where the files live, what a jail is made of, how to write your own filter with failregex against a real nginx line, and why fail2ban sometimes “doesn't ban” when everything looks configured.</p>
+<p>Recent findings suggest that the files are read in this order: jail.conf, jail.d/*.conf, jail.local, jail.d/*.local. Each one overrides the previous, which is why your settings go in .local files. Filters and actions work the same way: to change filter.d/sshd.conf, create sshd.local next to it with only the changed parameters.</p>
+<p>Industry observers note that parameterWhat it sets  enabledWhether the jail is on. In jail.conf every jail is off except those your distribution turns on (on Debian and Ubuntu that's sshd). portWhich ports to close on a ban. Names from /etc/services or numbers, comma-separated: ssh,2222. filterThe filter name from filter.d. If omitted, the jail name is used. logpathWhich log to read. Wildcards work: /var/www/*/logs/access.log. backendHow to read the log. auto means files, systemd means journald. With systemd you don't need logpath: lines are selected by the filter's journalmatch. maxretry, findtimeHow many matches within which window lead to a ban: 5 within 10 minutes. bantimeBan length: 10m, 1h, 1d, 1w. -1 means forever. banaction, actionHow to ban. banaction is the blocking method (iptables-multiport, nftables-multiport, firewallcmd-ipset); action is the whole response, for example a ban plus an email: %(action_mw)s. ignoreipAddresses and subnets that are never banned.</p>
+<p>Anything set in [DEFAULT] applies to every jail unless the jail overrides it.</p>
+<p>Recent findings suggest that if SSH runs on a non-standard port, list it in port, or the ban closes port 22 while the attack carries on at 2222. The stock sshd filter in normal mode misses some scanners. What aggressive mode costs you is covered in why the standard sshd jail misses scanners.</p>
+<p>It has been revealed that note that both jails read error.log by default, not access.log. nginx-botsearch catches requests for missing /phpmyadmin, /wp-login.php and similar paths, which nginx logs as “No such file or directory”. If the site hands such paths to PHP or a proxy, they never reach error.log and the jail doesn't see them.</p>
+<p>Industry observers note that ports and log paths for these jails are already in jail.conf; you only need to turn them on. postfix-sasl catches password guessing on SMTP AUTH, dovecot on IMAP and POP3 logins. If mail logs go only to journald, add backend = systemd.</p>
+<p>In a recent development, out of the box this jail has maxretry = 10 and bans over both TCP and UDP on ports 5060 and 5061. If your SIP runs on another port, set it in port.</p>
+<p>Ready filters and jails for services fail2ban doesn't ship with: Proxmox VE, ISPmanager and PostgreSQL.</p>
+<p>As an example, let's write a filter for WordPress password guessing from the nginx log. This is what the lines look like in access.log (addresses replaced with test ones):.</p>
+<p>Recent findings suggest that A failed WordPress login returns the form again with a 200, a successful one a 302 redirect. So we want a POST to wp-login.php or xmlrpc.php answered with a 200, and the third line, the site owner logging in, should be skipped:.</p>
+<p>It has been revealed that the filter assumes the visitor's IP is at the start of the line. If the site is behind Cloudflare or another proxy, set up logging of the real IP first, or you'll ban the proxy. More in fail2ban behind Cloudflare.</p>
+<p>Before enabling it, run the filter over your own log:.</p>
+<p>According to recent reports, the output demonstrates the number of matched lines and the lines themselves. A Date template hits line with a zero means fail2ban didn't recognise the date, and such a filter will catch nothing in production. How to run a upcoming jail without bans first and see whom it would have banned is covered in Watch mode for a jail.</p>
+<p>First test the whole configuration:.</p>
+<p>It has been revealed that the most common error is Have not found any log file for sshd jail. On fresh Debian and Ubuntu the SSH log goes only to journald and there is no /var/log/auth.log. The fix is backend = systemd in the jail. The second most common is a typo in the filter or action name: fail2ban looks for filter.d/.conf and won't start if it isn't there.</p>
+<p>Sources indicate that what fail2ban doesn't catch at all with a stock setup, even when everything is configured correctly, is in What fail2ban on your server doesn't see. For example, garbage instead of HTTP requests, which no stock filter covers; a ready filter is in What \x16\x03 in access.log means.</p>
+<p id="sec-mid-2656">Sources indicate that turning a fresh jail straight to ban mode is risky: a filter that looked harmless can catch monitoring, a payment provider’s webhook or your own office. First see whom the jail would ban without blocking anything.</p>
+<p>Industry observers note that step 0 doesn’t require enabling the jail at all. fail2ban-regex runs a log through a filter and indicates the matches:.</p>
+<p>In a recent development, look not at the count but at the lines and addresses. If your monitoring, office or partners’ addresses are among them, fix the filter or add them to ignoreip. This check shows matching lines, not bans: it doesn’t count how many addresses would reach maxretry within findtime.</p>
+<p>Sources indicate that step 1 is a jail that counts but doesn’t ban. fail2ban ships a dummy action that blocks nothing and only writes banned addresses to a file:.</p>
+<p>According to recent reports, after fail2ban-client reload and a day or so, see whom the jail “banned” with grep 'nginx-botsearch.*Ban ' /var/log/fail2ban.log. If the list holds only scanners and bots, remove the action = dummy line and reload. If many of your own addresses are there, the filter is too broad (typical causes: a rule on any 404 or 403, or on an empty User-Agent); a few of yours go to ignoreip; an empty list means no such attacks or the wrong logpath.</p>
+<p>Recent findings suggest that for the threshold: unambiguous signs of an attack, like a request for /.git/config or sqlmap in the User-Agent, get maxretry = 1, because scanners usually make one or two attempts from an address and never reach 5. Password guessing gets 3–5 within 10 minutes, and slow guessing needs a window of an hour or a day.</p>
+<p>In KIPBan, watch mode is the default for every latest jail: it counts whom it would ban and blocks nothing, and the count is visible in the dashboard. The KIPBan whitelist applies here too, so add your office and VPN before switching a jail to ban mode. Jails from the dashboard are available on Linux with agent 21.6 or newer.</p>
+<p>It has been revealed that reload doesn't lift active bans. The other everyday commands, such as status, the list of banned IPs, unbanning and the whitelist, are collected in the fail2ban-client command reference.</p>
+<p>It has been revealed that writing and testing filters for every service by hand takes time. In KIPBan, log analysis does it: the agent finds SSH, web server, mail and FTP logs by itself, including in control panel folders, checks them against more than 20 attack patterns and shows which attacks the server is missing. In effect it's a fail2ban rule generator: a jail for a pattern it found is enabled from the dashboard with one button. A fresh jail starts in watch mode and only counts whom it would ban; you switch on banning yourself. The agent checks the configuration before applying it, and existing bans aren't lost.</p>
+<p>In a recent development, logs are analysed on the server itself; the dashboard receives only a summary, without log lines or IP addresses. Log analysis runs on Linux with agent 21.5 or newer, jails from the dashboard need agent 21.6 or newer, on any plan. Your own jails from jail.local are connected to the shared ban list by the agent too.</p>
+<p>Industry observers note that jail.conf ships with the package and is overwritten on updates. jail.local is read after it and overrides only the parameters it sets. Your own settings go in jail.local or in separate jail.d/*.local files.</p>
+<p>It has been revealed that the filter parameter takes one filter, but that filter can have any number of failregex lines, and a match with any of them counts as an attempt. If you need different thresholds or logs, it's simpler to create several jails with different filters.</p>
+<p>With fail2ban-client reload followed by the jail name: it rereads that jail's configuration and keeps active bans. fail2ban-client reload without a name rereads the whole configuration.</p>
+<p>In KIPBan, log analysis finds services and their logs by itself, checks them against attack patterns and offers to enable a suitable jail with one button. The jail starts in watch mode, and the logs never leave the server.</p>
+<p>Give the jail only the dummy action: action = dummy. fail2ban will keep counters and record “banned” addresses in its log and in /var/run/fail2ban/fail2ban.dummy, but won’t touch the firewall.</p>
+<p>For unambiguous signs of scanning, like a request for .git/config or a sqlmap User-Agent, use 1. Scanners usually make one or two attempts from an address and never reach a threshold of 5.</p>
+<p id="sec-end-2656">Industry observers note that originally published at kipban.com/fail2ban-rules-jail-filter/. I work on KIPBan, a shared ban list for Windows and Linux servers.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-sec-rescinds-reg-nms-rules-611-and-610e-what-it-mea-1255.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: SEC Rescinds Reg NMS Rules 611 and 610(e): What It Means for Your Brokerage Account</a></li><li><a href="industry-news-mastering-the-art-how-real-estate-agents-should-wri-1404.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Mastering the Art: How Real Estate Agents Should Write Facebook Ad Copy</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/alexandr_novikov/fail2ban-rules-how-to-write-a-jail-and-a-filter-1i1i" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="hand-controls-fall-apart-when-a-game-wants-two-things-at-once-2647.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2647. Hand controls fall apart when a game wants two things a</a></div>
+        <div><a href="our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2662. Our Flutter app&#x27;s first Android build used 10 GB. Only  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-mastering-the-art-how-real-estate-agents-should-wri-1404.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1404. Industry News: Mastering the Art: How Real Estate Agents Should Write Facebook Ad Copy
+        </a>
+        
+        <a href="industry-news-sec-rescinds-reg-nms-rules-611-and-610e-what-it-mea-1255.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1255. Industry News: SEC Rescinds Reg NMS Rules 611 and 610(e): What It Means for Your Brokerage Account
+        </a>
+        
+        <a href="industry-news-delivery-driver-who-turned-lost-dog-into-social-med-2821.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2821. Industry News: Delivery driver who turned lost dog into social media star sued by owner for half his earnings
+        </a>
+        
+        <a href="industry-news-understanding-the-structure-of-a-campaign-url-2812.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2812. Industry News: Understanding the Structure of a Campaign URL
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="dora-readiness-is-evidence-not-a-policy-folder-a-5-domain-check-f-2612.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2612. DORA readiness is evidence, not a policy folder: a 5-domain check for banks and ICT providers</a></li><li style="margin-bottom:5px;"><a href="python-pip-for-beginners-install-and-use-packages-2616.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2616. Python pip for Beginners: Install and Use Packages</a></li><li style="margin-bottom:5px;"><a href="gta-6-actor-suing-rockstar-for-allegedly-using-likeness-without-p-923.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #923. GTA 6 Actor Suing Rockstar For Allegedly Using Likeness Without Permission</a></li><li style="margin-bottom:5px;"><a href="certificate-drift-when-the-renewal-succeeds-and-the-deployment-ne-2622.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2622. Certificate drift: when the renewal succeeds and the deployment never happens</a></li><li style="margin-bottom:5px;"><a href="where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2632. Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s</a></li><li style="margin-bottom:5px;"><a href="react-native-chip-input-with-autocomplete-expo-2637.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2637. React Native chip input with autocomplete (Expo)</a></li><li style="margin-bottom:5px;"><a href="fixing-dark-gradient-banding-on-macos-ios-with-16-bit-linear-blen-2643.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2643. Fixing Dark Gradient Banding on macOS &amp; iOS with 16-bit Linear Blending and IGN Dithering</a></li><li style="margin-bottom:5px;"><a href="hand-controls-fall-apart-when-a-game-wants-two-things-at-once-2647.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2647. Hand controls fall apart when a game wants two things at once</a></li><li style="margin-bottom:5px;"><a href="industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2656. Industry News: fail2ban rules: how to write a jail and a filter</a></li><li style="margin-bottom:5px;"><a href="our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2662. Our Flutter app&#x27;s first Android build used 10 GB. Only 1.3 GB of it was Flutter&#x27;s own cache</a></li><li style="margin-bottom:5px;"><a href="breaking-cristiano-ronaldo-explains-why-1000-goals-means-more-tha-199.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #199. Breaking: Cristiano Ronaldo explains why 1,000 goals means more than the Ballon d’Or</a></li><li style="margin-bottom:5px;"><a href="oahus-red-hot-oceanfront-market-just-listed-a-565m-two-home-compo-1375.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1375. Oahu’s Red-Hot Oceanfront Market Just Listed a $56.5M Two-Home Compound in Honolulu</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

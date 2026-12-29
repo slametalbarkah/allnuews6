@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s</title>
+    <meta name="description" content="It has been revealed that we ran the same DeepSeek-V4.1-Flash checkpoint on eight A100s with two backends. At the request rates GPUStack Auto Tune chose fo">
+    <meta name="keywords" content="where, extra, seconds, went, deepseek, flash">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnuews6/artikel/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s">
+    <meta property="og:description" content="It has been revealed that we ran the same DeepSeek-V4.1-Flash checkpoint on eight A100s with two backends. At the request rates GPUStack Auto Tune chose fo">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0psy113ywqzmf2zzp322.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnuews6/artikel/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T16:50:08+07:00">
+    <meta name="pubdate" content="2026-12-29T16:40:59+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0psy113ywqzmf2zzp322.png"], "datePublished": "2026-12-29T16:40:59+07:00", "dateModified": "2026-12-29T16:50:08+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnuews6/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnuews6/artikel/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnuews6/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnuews6/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s", "item": "https://slametalbarkah.github.io/allnuews6/artikel/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that we ran the same DeepSeek-V4.1-Flash checkpoint on eight A100s with two backends. At the request rates GPUStack Auto Tune chose for each, mean end-to-end latency was 7.29 seconds higher with upstream vLLM 0.35.0 than with vllm-backport. Waiting for the first token accounted "}}, {"@type": "Question", "name": "What are the key details about Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight?", "acceptedAnswer": {"@type": "Answer", "text": "Both runs used the community 1017-uncensored weights and identical launch settings. Auto Tune selected 42.75 requests/s for Backport and 50.625 for upstream vLLM. At the higher rate, the queue was longer, mean time to first token (TTFT) was 32.51% higher, and total throughput was just 1.12% higher. "}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T16:40:59+07:00">
+    <meta property="article:modified_time" content="2026-12-29T16:50:08+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s">
+    <meta name="twitter:description" content="It has been revealed that we ran the same DeepSeek-V4.1-Flash checkpoint on eight A100s with two backends. At the request rates GPUStack Auto Tune chose fo">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0psy113ywqzmf2zzp322.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-29T16:40:59+07:00">29 Dec 2026, 16:40 (11 mins ago)</time> &bull; ⏱️ 9 min read (1738 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s%20https://slametalbarkah.github.io/allnuews6/artikel/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s&url=https://slametalbarkah.github.io/allnuews6/artikel/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>It has been revealed that we ran the same DeepSeek-V4.1-Flash checkpoint on eight A100s with two backends.</li><li style='margin-bottom:6px;'>Both runs used the community 1017-uncensored weights and identical launch settings.</li><li style='margin-bottom:6px;'>GPUStack · December 15, 2026 · Benchmark YAML and Engine / Preparation logs.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2632"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2632"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2632"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0psy113ywqzmf2zzp322.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2632">It has been revealed that we ran the same DeepSeek-V4.1-Flash checkpoint on eight A100s with two backends. At the request rates GPUStack Auto Tune chose for each, mean end-to-end latency was 7.29 seconds higher with upstream vLLM 0.35.0 than with vllm-backport. Waiting for the first token accounted for 7.23 seconds of that gap.</p>
+<p>Both runs used the community 1017-uncensored weights and identical launch settings. Auto Tune selected 42.75 requests/s for Backport and 50.625 for upstream vLLM. At the higher rate, the queue was longer, mean time to first token (TTFT) was 32.51% higher, and total throughput was just 1.12% higher. The rates and random seeds differed, so we can’t rank the two backends at equal load.</p>
+<p>GPUStack · December 15, 2026 · Benchmark YAML and Engine / Preparation logs.</p>
+<p>Measured figures come from this test. Public sources identify linked material from vLLM, wtdcode/vllm-backport and DeepSeek. Interpretations and recommendations still need controlled tests.</p>
+<p>Three observations from the measurements.</p>
+<p>According to recent reports, GPUStack assigned both deployments to the same worker with the same GPU claims and argument template. Instance snapshots separate image metadata, manual settings, injected arguments and resolved paths. Benchmarks retained the final point, convergence evidence and raw metrics, linking that 1.12% gain to an 18.42% higher arrival rate and a longer queue.</p>
+<p>Sources indicate that measured service health stayed clean. The final windows recorded 1,282 and 1,519 completions, zero errors and zero unfinished requests. Engine logs indicated no ERROR, Traceback or out-of-memory events. Mean acceptance length was 2.546 vs. 2.558, draft acceptance 51.5% vs. 51.9% and iterations per request 54.20 vs. 54.25. A phase 2 kernel compilation warning occurred during probing, before the final window.</p>
+<p>According to recent reports, we deployed the instances, configured startup, ran benchmarks and exported results in GPUStack. The instance snapshots in the benchmark YAML and the Engine and Preparation logs document each setting below.</p>
+<p>Figure 1. With the same 1017 checkpoint, total throughput differed by about 1% between vLLM 0.35.0 and Backport at the selected points.</p>
+<p>We reused one template. Phase 1 submitted vllm-backport:latest-sm80-custom as backend_version. The Preparation log supplies the image tag. The -custom suffix and the base version on the engine banner serve different purposes. The suffix alone cannot establish whether GPUStack patched the engine.</p>
+<p>The top-level request_rate: 10 is not the final arrival rate. Read the final constant arrival rate from recommended_rate / peak_rate and the raw point configuration. The top-level requests_per_second_mean (about 15.9–16.1) measures completions across the full window including ramp-up, queueing and drain.</p>
+<p>Recent findings suggest that we report total, output and input throughput directly from the YAML. Aggregation boundaries differ from requests_per_second_mean, so avoid adding columns or deriving request counts. TTFT includes queueing, prefill and the first decode step. End-to-end request_latency includes TTFT. Here TPOT approximates end-to-end latency divided by 128 and amortizes TTFT. ITL measures the gap between successive output tokens.</p>
+<p>Phase 2 completed 18.49% more requests in 17.14% more time. The YAML reports only 1.12% higher total throughput. To compare engine speed, measure work per second at the same load.</p>
+<p>The convergence records give us a closer look.</p>
+<p>Industry observers note that both sweeps probed up to 72 requests/s. Total throughput flattened and the gains over the high-rate baselines stayed below 1%, triggering convergence. Selected rates differed by 18.42%, yet both gains were under 0.5%. Search order and early noise could account for the gap. The 50.625 vs. 42.75 result alone notes little about relative capacity.</p>
+<p>According to recent reports, figure 2. TTFT dominated end-to-end latency, which was about 7.3 s higher at the vLLM 0.35.0 point.</p>
+<p>Breaking down mean end-to-end latency.</p>
+<p>It has been revealed that as a check, mean end-to-end latency ≈ TTFT + 127 × ITL. Phase 1 gives 22.252 + 13.777 = 36.029 s (YAML 36.028 s). Phase 2 gives 29.486 + 13.837 = 43.323 s (reported 43.322 s). Both agree within rounding.</p>
+<p>Three ways these metrics can mislead.</p>
+<p>Sources indicate that figure 3. In the final windows, vLLM 0.35.0 had a deeper queue. Both runs hit similar running counts with spare KV capacity.</p>
+<p>Engine.log sampled throughput and status roughly every 10 s. We included every sample in each final measurement window.</p>
+<p>We used measure_start &lt; sample time ≤ measure_end in Engine.log. These boundaries differ from the top-level aggregates. Keep the absolute values separate.</p>
+<p>Phase 2 saw 18.42% more arrivals per second, a similar Running ceiling near 255–256, 138 more requests waiting on average and 7.23 s higher TTFT. Our interpretation is that fresh requests queued as running slots filled. Once decoding began, tokens still arrived about 109 ms apart. That would put nearly the entire latency increase before the first token.</p>
+<p id="sec-mid-2632">Four observations support this interpretation.</p>
+<p>Max Throughput had no SLO fields set. Convergence used a 1% gain threshold against the high-rate baseline. On a flat curve, even a tiny throughput advantage can decide the selection. Phase 2 reached the highest observed total, 19,049.14 tokens/s at 50.625 requests/s.</p>
+<p>The 1.12% throughput gain coincided with 32.51% higher TTFT and 25.09% higher end-to-end p95. For latency-sensitive capacity planning, review percentiles alongside throughput, the validity evidence and Waiting and KV samples. Auto Tune optimized the objective we gave it.</p>
+<p>A 100% HTTP success rate confirms availability and protocol handling. This random-token test does not establish answer quality or safety.</p>
+<p>Sources indicate that phase 2 (Python 3.14) took about 42 s longer to load weights than Backport (Python 3.12). Backport took longer to initialize, leaving a readiness gap of about 38 s. Image layers, page cache and host state can affect a single observation. One run per image cannot establish which starts faster. KV capacity rose from 5,034,760 to 5,072,426 tokens (+0.75%), about 4.8 requests at 1M tokens in either case.</p>
+<p>Recent findings suggest that shared nonfatal warnings. Counts refer to log entries.</p>
+<p>In a recent development, phase 2 only. Triton kernel JIT compilation during inference: _compute_global_topk_indices_and_lens_kernel. This causes a latency spike; consider extending warmup to cover this shape/config. (Worker_TP0, jit_monitor.py:143, 05:35:07 UTC or 13:35:07 Beijing time).</p>
+<p>According to recent reports, compilation occurred during probing, about 10 minutes before the phase 2 window (13:45:56–13:47:30). The event fell outside the final measurements. Warmup missed at least one shape, so cold starts or latest shapes could cause isolated spikes. Check JIT coverage before rollout. Phase 1 indicated no such warning.</p>
+<p>Industry observers note that the December 8, 2026 vLLM v0.35.0 release notes highlight DeepSeek-V4.1 support on A100 (SM80) and H100 (SM90) via CuTe DSL decode kernels. PR #66497 merged on November 16, 2026, adding specialized kernels under vllm/models/deepseek_v41/ across a change of 56 files, +15,394/−80 lines including tests.</p>
+<p>Industry observers note that the wtdcode/vllm-backport README lists DeepSeek-V4.1-Flash as “v0.13.0+ Fully Supported”. The fork maintains independent releases for older GPUs including A6000, 3090 and A100. Backport 0.14.4 belongs to the fork’s own release series. Docker Hub tags latest-sm80 and v0.14.4-sm80 shared a digest, last updated November 29, 2026. Upstream had reached v0.35.0 by December 8.</p>
+<p>Industry observers note that both YAML backend_version labels carry -custom (vllm-backport:latest-sm80-custom and v0.35.0-custom). The logs confirm image tags, base versions and effective arguments. The -custom suffix alone cannot establish whether either image contains private platform patches.</p>
+<p>Sources indicate that the author of #66497 reported A100 accuracy and performance on tasks including AgentX and GSM8K. Those tests used different workloads and omitted Backport. Keep them separate from our random-token measurements.</p>
+<p>The PR reports an earlier revision based on main 8530a778 for A100 and head a68e7c37 for H100. GPQA-Diamond and AIME25 used high reasoning effort and temperature 0.6.</p>
+<p>It has been revealed that the comparison uses the November 6, 2026 InferenceX H100 vLLM series (TP8, MTP), which had no A100 series. A100 results came from a 57-minute run on a later revision based on main 8530a778. The author estimates subsequent changes affected decode steps by under 0.5%. A100 TPOT p50/p90 was 2.82/3.13 ms at c1 and 8.09/16.98 ms at c32. The author attributes much of the p90 rise above concurrency 4 to long-prompt prefill chunks sharing decode steps.</p>
+<p>In a recent development, in comments on #66497 the author compared two MoE backends on 8×H100 TP8. This was not a comparison between the PR and main. Humming W4A8 delivered about 15% lower 8K/32K prefill TTFT but took about 3%–8% longer per decode step than BF16-activation Marlin at batch sizes 1–8. They nearly tied at 32. On the same H100 node at one request, Marlin reached 526.0 P90 tok/s/user and 3,365 tok/s/GPU versus 488.8 and 3,263 for Humming. Humming used 8.3 GiB more per GPU, reducing KV capacity from 10.3M to 6.0M tokens. These figures concern H100 only.</p>
+<p>Recent findings suggest that on December 3, 2026 the author of #66497 opened #71695. The kernels were enabled by default on A100/H100, with validation limited to one eight-GPU node running TP8 and DSpark. The proposal would require --monokernel (equivalent to --additional-config '{"decode_backend":"latency_specialized"}') and startup checks. It was open on December 16, 2026. The discussion raised four points.</p>
+<p>In a recent development, seven limits matter. Arrival rates differed (42.75 vs. 50.625), as did seeds and prompts. Images changed Python 3.12 to 3.14, CUDA 13.0 to 13.2.1 and FlashInfer together. Shared settings may favor neither backend. The Backport README uses gpu-memory-utilization=0.90, DSpark k=5 and use_local_argmax_reduction. We used 0.85, k=3 and omitted that option. PR #71695 concerned SM80/SM90 gating. The two deployments used different ports and nonoverlapping windows on one worker, without process or memory records proving exclusive GPU access. Single runs lack confidence intervals for the roughly 1% throughput and 0.4% ITL gaps. Finally, the community uncensored fine-tune limits generalization to official 1017 weights or other GPUs.</p>
+<p>Once the instance is healthy, open Benchmarks in GPUStack, create a test and choose the running instance. Set Random, 1024/128 and Max Throughput with Auto Tune. Inspect throughput, latency, stop reason and snapshot, then export results and logs.</p>
+<p>GPUStack benchmarking guide https://docs.gpustack.ai/2.3/zh/user-guide/benchmarking/.</p>
+<p>GPUStack inference tuning overview https://docs.gpustack.ai/2.3/zh/performance-lab/overview/.</p>
+<p>The author ran these benchmarks in GPUStack. The reported measurements and definitions describe single runs on eight A100s with random prompts and shared arguments. Results may vary across configurations and over time.</p>
+<p>Our inference measurements come from the benchmark YAML and Engine / Preparation logs in tokens/s, ms and s. We identify third-party data separately. Keep these definitions when quoting the results.</p>
+<p id="sec-end-2632">Industry observers note that all benchmarks were conducted on real hardware, and all reported results are based on actual measurements. AI was used to assist with writing and editing this article. The cover image was also generated using AI.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="jetstar-flight-misses-sydney-curfew-by-seconds-ends-up-further-th-1601.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Jetstar Flight Misses Sydney Curfew By Seconds, Ends Up Further Than Where It Started</a></li><li><a href="what-is-a-flash-loan-borrowing-50m-with-no-collateral-1250.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">What Is a Flash Loan? Borrowing $50M With No Collateral</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/gpustack/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend-test-on-eight-a100s-3bf9" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="certificate-drift-when-the-renewal-succeeds-and-the-deployment-ne-2622.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2622. Certificate drift: when the renewal succeeds and the de</a></div>
+        <div><a href="react-native-chip-input-with-autocomplete-expo-2637.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2637. React Native chip input with autocomplete (Expo) &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="jetstar-flight-misses-sydney-curfew-by-seconds-ends-up-further-th-1601.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1601. Jetstar Flight Misses Sydney Curfew By Seconds, Ends Up Further Than Where It Started
+        </a>
+        
+        <a href="tech-report-anthropic-disables-hidden-claude-desktop-device-inspe-2795.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2795. Tech Report: Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations
+        </a>
+        
+        <a href="test-your-applications-against-aws-locally-with-aws-emulator-2747.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2747. Test your applications against AWS locally with AWS Emulator
+        </a>
+        
+        <a href="30-years-on-linux-and-where-im-going-from-there-2729.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2729. 30 years on Linux, and where I'm going from there
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="dora-readiness-is-evidence-not-a-policy-folder-a-5-domain-check-f-2612.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2612. DORA readiness is evidence, not a policy folder: a 5-domain check for banks and ICT providers</a></li><li style="margin-bottom:5px;"><a href="python-pip-for-beginners-install-and-use-packages-2616.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2616. Python pip for Beginners: Install and Use Packages</a></li><li style="margin-bottom:5px;"><a href="gta-6-actor-suing-rockstar-for-allegedly-using-likeness-without-p-923.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #923. GTA 6 Actor Suing Rockstar For Allegedly Using Likeness Without Permission</a></li><li style="margin-bottom:5px;"><a href="certificate-drift-when-the-renewal-succeeds-and-the-deployment-ne-2622.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2622. Certificate drift: when the renewal succeeds and the deployment never happens</a></li><li style="margin-bottom:5px;"><a href="where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2632. Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s</a></li><li style="margin-bottom:5px;"><a href="react-native-chip-input-with-autocomplete-expo-2637.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2637. React Native chip input with autocomplete (Expo)</a></li><li style="margin-bottom:5px;"><a href="fixing-dark-gradient-banding-on-macos-ios-with-16-bit-linear-blen-2643.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2643. Fixing Dark Gradient Banding on macOS &amp; iOS with 16-bit Linear Blending and IGN Dithering</a></li><li style="margin-bottom:5px;"><a href="hand-controls-fall-apart-when-a-game-wants-two-things-at-once-2647.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2647. Hand controls fall apart when a game wants two things at once</a></li><li style="margin-bottom:5px;"><a href="industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2656. Industry News: fail2ban rules: how to write a jail and a filter</a></li><li style="margin-bottom:5px;"><a href="our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2662. Our Flutter app&#x27;s first Android build used 10 GB. Only 1.3 GB of it was Flutter&#x27;s own cache</a></li><li style="margin-bottom:5px;"><a href="breaking-cristiano-ronaldo-explains-why-1000-goals-means-more-tha-199.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #199. Breaking: Cristiano Ronaldo explains why 1,000 goals means more than the Ballon d’Or</a></li><li style="margin-bottom:5px;"><a href="oahus-red-hot-oceanfront-market-just-listed-a-565m-two-home-compo-1375.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1375. Oahu’s Red-Hot Oceanfront Market Just Listed a $56.5M Two-Home Compound in Honolulu</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

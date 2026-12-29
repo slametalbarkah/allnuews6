@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache</title>
+    <meta name="description" content="We took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android. By the end, the build had left about 10 GB beh">
+    <meta name="keywords" content="flutter, first, android, build, used, only">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnuews6/artikel/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache">
+    <meta property="og:description" content="We took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android. By the end, the build had left about 10 GB beh">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgzhm9lk6tsndtfbeo69.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnuews6/artikel/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T16:50:11+07:00">
+    <meta name="pubdate" content="2026-12-29T16:38:46+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgzhm9lk6tsndtfbeo69.png"], "datePublished": "2026-12-29T16:38:46+07:00", "dateModified": "2026-12-29T16:50:11+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnuews6/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnuews6/artikel/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnuews6/"}, {"@type": "ListItem", "position": 2, "name": "Gadgets", "item": "https://slametalbarkah.github.io/allnuews6/category-gadgets.html"}, {"@type": "ListItem", "position": 3, "name": "Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache", "item": "https://slametalbarkah.github.io/allnuews6/artikel/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter'?", "acceptedAnswer": {"@type": "Answer", "text": "We took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android. By the end, the build had left about 10 GB behind. The command people usually look up is flutter pub cache clean, which on that copy would have freed 0.3 GB."}}, {"@type": "Question", "name": "What are the key details about Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter'?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, here is what each folder held, what it costs to clear, and one thing the clean command removes that you may want to keep. This story was written with the assistance of an AI writing program."}}]}</script>
+    <meta property="article:section" content="Gadgets">
+    <meta property="article:published_time" content="2026-12-29T16:38:46+07:00">
+    <meta property="article:modified_time" content="2026-12-29T16:50:11+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache">
+    <meta name="twitter:description" content="We took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android. By the end, the build had left about 10 GB beh">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgzhm9lk6tsndtfbeo69.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-gadgets.html" class="cat-badge">Gadgets</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-29T16:38:46+07:00">29 Dec 2026, 16:38 (13 mins ago)</time> &bull; ⏱️ 5 min read (902 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache%20https://slametalbarkah.github.io/allnuews6/artikel/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache&url=https://slametalbarkah.github.io/allnuews6/artikel/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>We took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android.</li><li style='margin-bottom:6px;'>In a recent development, here is what each folder held, what it costs to clear, and one thing the clean command removes that you may want to keep.</li><li style='margin-bottom:6px;'>One debug build for Android, Flutter 3.47.1, 24 December 2026:.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2662"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2662"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2662"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgzhm9lk6tsndtfbeo69.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2662">We took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android. By the end, the build had left about 10 GB behind. The command people usually look up is flutter pub cache clean, which on that copy would have freed 0.3 GB.</p>
+<p>In a recent development, here is what each folder held, what it costs to clear, and one thing the clean command removes that you may want to keep. This story was written with the assistance of an AI writing program.</p>
+<p>One debug build for Android, Flutter 3.47.1, 24 December 2026:.</p>
+<p>It has been revealed that this app uses the camera, translation, text recognition and ads, so its Android side is heavy. A small app will leave less. We built for Android only, so nothing from Xcode or CocoaPods is in the table.</p>
+<p>These folders also grow. On 30 October, on our working Mac, bin/cache was 3.4 GB.</p>
+<p>The second path is for Flutter installed with Homebrew on an Apple silicon Mac. If you installed it another way, readlink -f "$(which flutter)" prints where Flutter really is, and cache is beside that file in the bin folder.</p>
+<p>For the folders inside your projects, swap ~/Projects for wherever you keep code:.</p>
+<p>That finds every folder called build, including ones that have nothing to do with Flutter, so read the list before you delete from it.</p>
+<p>A project's build and .dart_tool. Run flutter clean in the project. It deletes finished builds too, so copy out any release build you want to keep first. Nothing needs downloading again if the other caches are still there. The next build does all its work again: ours took 4 minutes 5 seconds.</p>
+<p>Recent findings suggest that the package cache, ~/.pub-cache. flutter pub get downloads what each project needs.</p>
+<p>Recent findings suggest that the SDK's bin/cache. The next flutter command downloads it again. With this and the package cache both empty, getting back to a project ready to build took 75 seconds and up to about 380 MB of downloading.</p>
+<p>The build after that took 7 minutes 7 seconds, against 4 minutes 5 seconds with every cache kept. We ran each once, on a Mac that was short of memory, so treat the gap as a rough guide.</p>
+<p>Sources indicate that gradle. This is the expensive one. With Gradle's folder empty as well, the first build took 11 minutes 35 seconds and downloaded up to about 1.8 GB. Our guide to clearing the Gradle cache covers what to delete there and what to keep.</p>
+<p id="sec-mid-2662">The Dart analysis cache, ~/.dartServer/.analysis-driver. Your editor rebuilds it as you work. Ours was 504 MB on 30 October. We didn't time the rebuild.</p>
+<p>According to recent reports, the clean command deletes the whole package cache folder. That includes tools you installed with dart pub global activate, such as Melos or FVM.</p>
+<p>We tested it with Melos in a separate cache. After dart pub cache clean, the melos command was gone. When we deleted only the downloaded packages instead, it still ran:.</p>
+<p>Recent findings suggest that trash comes with macOS 15 and later. If you don't have one of those folders, it says so and moves the rest. Nothing is freed until you empty the Trash.</p>
+<p>There was one catch. dart pub global run melos stopped working until we ran dart pub global activate melos again. The tool's own command kept going because Dart keeps a compiled copy of it.</p>
+<p>If you do use the clean command, run dart pub global list first and keep the output, so you know what to put back.</p>
+<p>dart pub cache gc removes packages that none of your active projects use. It is newer: it arrived in Dart 3.11, in February 2026. Add --dry-run to see the list before anything goes:.</p>
+<p>Sources indicate that it keeps the packages of every project that still has its .dart_tool folder. If you have just run flutter clean, run flutter pub get in the projects you use before gc. The dry run also lists the projects it counts as active, so check that yours are there.</p>
+<p>dart pub cache repair reinstalls packages. Since Dart 3.11 it does this for the current project only, unless you add --all. It is for a broken cache, and it isn't a way to free space.</p>
+<p>According to recent reports, the download edition of Atzuno Safe Data Cleaner measures these as separate rows: Flutter SDK Downloads, Dart &amp; Flutter Package Cache and Dart Analysis Cache, all rated Review before deleting, and Gradle Caches, rated Safe for auto removal. The package row removes the downloaded packages and leaves the folder with your globally installed tools alone, which is the second method we tested above.</p>
+<p>You can download it and scan your own Mac. For the other folders development fills, see the Mac cleaner for developers.</p>
+<p>In a recent development, your projects can download their packages again with flutter pub get, as long as the packages are still on pub.dev and you are online. Tools you installed with dart pub global activate live in the same folder, and they have to be installed again.</p>
+<p>Yes. We did, and the next flutter command downloaded what it needed. Don't do it while a build is running.</p>
+<p id="sec-end-2662">No. It clears the build files of the project you run it in. The packages in ~/.pub-cache stay.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="can-africa-build-its-own-humanoid-robots-110.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Can Africa build its own humanoid robots?</a></li><li><a href="im-a-coach-to-busy-dadsthis-is-the-daily-routine-i-used-to-lose-4-1148.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">I&#x27;m a Coach to Busy Dads—This Is the Daily Routine I Used to Lose 45 Pounds and Build Muscle</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/mactifosi/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it-was-flutters-own-cache-5214" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2656. Industry News: fail2ban rules: how to write a jail and </a></div>
+        <div><a href="breaking-cristiano-ronaldo-explains-why-1000-goals-means-more-tha-199.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #199. Breaking: Cristiano Ronaldo explains why 1,000 goals me &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="jamie-dimon-blames-our-own-stupid-policies-for-unaffordable-housi-1338.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1338. Jamie Dimon blames ‘our own stupid policies’ for unaffordable housing—two-bedroom prices have jumped 44.5% since 2019
+        </a>
+        
+        <a href="the-holiday-shipping-fiasco-that-pushed-amazon-to-build-its-own-d-1324.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1324. The holiday shipping fiasco that pushed Amazon to build its own delivery network
+        </a>
+        
+        <a href="im-a-coach-to-busy-dadsthis-is-the-daily-routine-i-used-to-lose-4-1148.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1148. I'm a Coach to Busy Dads—This Is the Daily Routine I Used to Lose 45 Pounds and Build Muscle
+        </a>
+        
+        <a href="can-africa-build-its-own-humanoid-robots-110.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #110. Can Africa build its own humanoid robots?
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="dora-readiness-is-evidence-not-a-policy-folder-a-5-domain-check-f-2612.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2612. DORA readiness is evidence, not a policy folder: a 5-domain check for banks and ICT providers</a></li><li style="margin-bottom:5px;"><a href="python-pip-for-beginners-install-and-use-packages-2616.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2616. Python pip for Beginners: Install and Use Packages</a></li><li style="margin-bottom:5px;"><a href="gta-6-actor-suing-rockstar-for-allegedly-using-likeness-without-p-923.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #923. GTA 6 Actor Suing Rockstar For Allegedly Using Likeness Without Permission</a></li><li style="margin-bottom:5px;"><a href="certificate-drift-when-the-renewal-succeeds-and-the-deployment-ne-2622.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2622. Certificate drift: when the renewal succeeds and the deployment never happens</a></li><li style="margin-bottom:5px;"><a href="where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2632. Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s</a></li><li style="margin-bottom:5px;"><a href="react-native-chip-input-with-autocomplete-expo-2637.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2637. React Native chip input with autocomplete (Expo)</a></li><li style="margin-bottom:5px;"><a href="fixing-dark-gradient-banding-on-macos-ios-with-16-bit-linear-blen-2643.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2643. Fixing Dark Gradient Banding on macOS &amp; iOS with 16-bit Linear Blending and IGN Dithering</a></li><li style="margin-bottom:5px;"><a href="hand-controls-fall-apart-when-a-game-wants-two-things-at-once-2647.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2647. Hand controls fall apart when a game wants two things at once</a></li><li style="margin-bottom:5px;"><a href="industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2656. Industry News: fail2ban rules: how to write a jail and a filter</a></li><li style="margin-bottom:5px;"><a href="our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2662. Our Flutter app&#x27;s first Android build used 10 GB. Only 1.3 GB of it was Flutter&#x27;s own cache</a></li><li style="margin-bottom:5px;"><a href="breaking-cristiano-ronaldo-explains-why-1000-goals-means-more-tha-199.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #199. Breaking: Cristiano Ronaldo explains why 1,000 goals means more than the Ballon d’Or</a></li><li style="margin-bottom:5px;"><a href="oahus-red-hot-oceanfront-market-just-listed-a-565m-two-home-compo-1375.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #1375. Oahu’s Red-Hot Oceanfront Market Just Listed a $56.5M Two-Home Compound in Honolulu</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

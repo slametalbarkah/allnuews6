@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Global News Desk - Atom Feed</title>
+  <link href="https://slametalbarkah.github.io/allnuews6/atom.xml" rel="self"/>
+  <link href="https://slametalbarkah.github.io/allnuews6/"/>
+  <updated>2026-12-29T09:52:29Z</updated>
+  <id>https://slametalbarkah.github.io/allnuews6/</id>
+  <entry>
+    <title>DORA readiness is evidence, not a policy folder: a 5-domain check for banks and ICT providers</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/dora-readiness-is-evidence-not-a-policy-folder-a-5-domain-check-f-2612.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/dora-readiness-is-evidence-not-a-policy-folder-a-5-domain-check-f-2612.html</id>
+    <updated>2026-12-29T09:50:06Z</updated>
+    <summary>DORA has been applicable since 17 January 2025, and the question supervisors keep asking is no longer "do you have a policy?" but "can you prove it works?" That shift — from declaring resilience to evidencing it — is where many banks, fintechs and ICT providers still have gaps. H...</summary>
+  </entry>
+  <entry>
+    <title>Python pip for Beginners: Install and Use Packages</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/python-pip-for-beginners-install-and-use-packages-2616.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/python-pip-for-beginners-install-and-use-packages-2616.html</id>
+    <updated>2026-12-29T09:50:07Z</updated>
+    <summary>Every tutorial you follow will eventually tell you to install something. That word is where most beginners stop, and the command that fixes it ships with Python already. pip is Python's package installer. Python comes with a standard library, the modules covered in Python Modules...</summary>
+  </entry>
+  <entry>
+    <title>GTA 6 Actor Suing Rockstar For Allegedly Using Likeness Without Permission</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/gta-6-actor-suing-rockstar-for-allegedly-using-likeness-without-p-923.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/gta-6-actor-suing-rockstar-for-allegedly-using-likeness-without-p-923.html</id>
+    <updated>2026-12-29T09:44:26Z</updated>
+    <summary>GTA 6 is massive and features thousands of unique characters. That means many real people had to be scanned so their likenesses could be used in the game, and now one of them is suing Rockstar, alleging they used their likeness in ways that go beyond the deal they signed with the...</summary>
+  </entry>
+  <entry>
+    <title>Certificate drift: when the renewal succeeds and the deployment never happens</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/certificate-drift-when-the-renewal-succeeds-and-the-deployment-ne-2622.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/certificate-drift-when-the-renewal-succeeds-and-the-deployment-ne-2622.html</id>
+    <updated>2026-12-29T09:50:07Z</updated>
+    <summary>Industry observers note that the renewal pipeline did its job. The CA issued the new certificate, the automation logged success, the ticket closed itself. Three weeks later the old certificate expired on the production load balancer and the site went down at 09:12 on a Monday. I ...</summary>
+  </entry>
+  <entry>
+    <title>Where the Extra 7.29 Seconds Went in a DeepSeek-V4.1-Flash Backend Test on Eight A100s</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/where-the-extra-729-seconds-went-in-a-deepseek-v41-flash-backend--2632.html</id>
+    <updated>2026-12-29T09:50:08Z</updated>
+    <summary>It has been revealed that we ran the same DeepSeek-V4.1-Flash checkpoint on eight A100s with two backends. At the request rates GPUStack Auto Tune chose for each, mean end-to-end latency was 7.29 seconds higher with upstream vLLM 0.35.0 than with vllm-backport. Waiting for the fi...</summary>
+  </entry>
+  <entry>
+    <title>React Native chip input with autocomplete (Expo)</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/react-native-chip-input-with-autocomplete-expo-2637.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/react-native-chip-input-with-autocomplete-expo-2637.html</id>
+    <updated>2026-12-29T09:50:09Z</updated>
+    <summary>Skills on a profile, labels on a task, people in an email: these fields all work the same way. You type a few letters, tap a suggestion, and it becomes a chip. Industry observers note that this post indicates how to add one to an Expo app. At the end there is a list of what goes ...</summary>
+  </entry>
+  <entry>
+    <title>Fixing Dark Gradient Banding on macOS &amp; iOS with 16-bit Linear Blending and IGN Dithering</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/fixing-dark-gradient-banding-on-macos-ios-with-16-bit-linear-blen-2643.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/fixing-dark-gradient-banding-on-macos-ios-with-16-bit-linear-blen-2643.html</id>
+    <updated>2026-12-29T09:50:09Z</updated>
+    <summary>Sources indicate that while building PulseFocus, our full-screen dark radial gradients looked smooth enough on a 6.1-inch iPhone. The moment we ran the same SwiftUI view maximized on a 27-inch Studio Display, the background broke into unmistakable concentric contour rings—classic...</summary>
+  </entry>
+  <entry>
+    <title>Hand controls fall apart when a game wants two things at once</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/hand-controls-fall-apart-when-a-game-wants-two-things-at-once-2647.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/hand-controls-fall-apart-when-a-game-wants-two-things-at-once-2647.html</id>
+    <updated>2026-12-29T09:50:10Z</updated>
+    <summary>I made Hello Hand, so this is a maker note, not a review. It is a free Chrome extension that turns your webcam into a rough game controller: rotate your palm to steer, tilt your hand to move, open it to jump. It also swipes Shorts, TikTok and Reels from the air on desktop. In a r...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: fail2ban rules: how to write a jail and a filter</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fail2ban-rules-how-to-write-a-jail-and-a-filter-2656.html</id>
+    <updated>2026-12-29T09:50:11Z</updated>
+    <summary>Sources indicate that A fail2ban rule has two parts. The filter claims which log lines count as an attack attempt. The jail says which log to read, how many attempts to allow and what to do with the address. Here's where the files live, what a jail is made of, how to write your o...</summary>
+  </entry>
+  <entry>
+    <title>Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it--2662.html</id>
+    <updated>2026-12-29T09:50:11Z</updated>
+    <summary>We took a copy of one of our own Flutter apps, gave it empty caches on a Mac, and built it once for Android. By the end, the build had left about 10 GB behind. The command people usually look up is flutter pub cache clean, which on that copy would have freed 0.3 GB. In a recent d...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: Cristiano Ronaldo explains why 1,000 goals means more than the Ballon d’Or</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-cristiano-ronaldo-explains-why-1000-goals-means-more-tha-199.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-cristiano-ronaldo-explains-why-1000-goals-means-more-tha-199.html</id>
+    <updated>2026-12-29T09:41:54Z</updated>
+    <summary>Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Cristiano Ronaldo is closing in on a long-standing aim of scoring 1,000 career goals and has compared the achievement to winning the Champions League and Ball...</summary>
+  </entry>
+  <entry>
+    <title>Oahu’s Red-Hot Oceanfront Market Just Listed a $56.5M Two-Home Compound in Honolulu</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/oahus-red-hot-oceanfront-market-just-listed-a-565m-two-home-compo-1375.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/oahus-red-hot-oceanfront-market-just-listed-a-565m-two-home-compo-1375.html</id>
+    <updated>2026-12-29T09:45:19Z</updated>
+    <summary>A beachfront estate with development potential has just surfed onto the market in Honolulu for $56.5 million, splashing to the top spot on the Realtor.com® weekly list of the most expensive homes. Located on more than 2 acres between Kahala and Waikiki, the dual-parcel legacy est...</summary>
+  </entry>
+  <entry>
+    <title>Ripple Makes Quantum Security a Fresh Priority for the XRP Blockchain. Is XRP a Buy Now?</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/ripple-makes-quantum-security-a-fresh-priority-for-the-xrp-blockc-669.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/ripple-makes-quantum-security-a-fresh-priority-for-the-xrp-blockc-669.html</id>
+    <updated>2026-12-29T09:44:02Z</updated>
+    <summary>By Manali Pradhan, CFA – Dec 29, 2026 at 4:30AM EST. 10 stocks we like better than XRP ›. Recent findings suggest that on Dec. 2, the U.S. National Security Agency (NSA) urged operators of national security systems to accelerate their shift to security technologies designed to wi...</summary>
+  </entry>
+  <entry>
+    <title>Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/nvidias-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-c-667.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/nvidias-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-c-667.html</id>
+    <updated>2026-12-29T09:44:02Z</updated>
+    <summary>By Billy Duberstein – Dec 29, 2026 at 4:30AM EST. 10 stocks we like better than ASML ›. Recent findings suggest that for the past few years, investing in artificial intelligence has felt like a one-horse race. Nvidia (NVDA +0.01%) has dominated the data center graphics processing...</summary>
+  </entry>
+  <entry>
+    <title>Prediction: If the S&amp;P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/prediction-if-the-sp-500-crashes-in-2027-it-wont-be-as-bad-as-the-666.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/prediction-if-the-sp-500-crashes-in-2027-it-wont-be-as-bad-as-the-666.html</id>
+    <updated>2026-12-29T09:44:02Z</updated>
+    <summary>By Ben Gran – Dec 29, 2026 at 4:30AM EST. 10 stocks we like better than SPDR S&amp;P 500 ETF Trust ›. According to recent reports, many investors are worried right now. The bear case for stocks in 2027 is that artificial intelligence (AI) is overhyped, AI companies are spending too m...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: 2026 was the year I seriously started considering mid-range phones as flagship alternatives</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-2026-was-the-year-i-seriously-started-considering-m-698.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-2026-was-the-year-i-seriously-started-considering-m-698.html</id>
+    <updated>2026-12-29T09:44:06Z</updated>
+    <summary>It has been revealed that over the past several years, I've firmly believed that life is too short to settle for a mediocre phone. I spent too long using models that ultimately proved disappointing, especially in the camera department, because I didn't have the money for an ultra...</summary>
+  </entry>
+  <entry>
+    <title>“Pressure from Milan” – Endrick’s agent discusses January move to San Siro</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/pressure-from-milan-endricks-agent-discusses-january-move-to-san--338.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/pressure-from-milan-endricks-agent-discusses-january-move-to-san--338.html</id>
+    <updated>2026-12-29T09:42:49Z</updated>
+    <summary>Next month, there will be plenty mentioned about Endrick and it is clear that AC Milan are not giving up on the Brazilian forward. In a recent development, it would be lovely to sit with confidence about Milan and their hopes to sign Endrick. However, the past six months have sho...</summary>
+  </entry>
+  <entry>
+    <title>Vorster’s late strike gives Burgess Hill Town win at Three Bridges</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/vorsters-late-strike-gives-burgess-hill-town-win-at-three-bridges-394.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/vorsters-late-strike-gives-burgess-hill-town-win-at-three-bridges-394.html</id>
+    <updated>2026-12-29T09:43:00Z</updated>
+    <summary>George Vorster scored the only goal of the contest in the dying moments, securing a 1-0 away league victory and a clean sheet for the Hillians in front of a large Hill following at Jubilee Field. The first half was a scrappy and tight affair, with several chances for the Hillians...</summary>
+  </entry>
+  <entry>
+    <title>Transfer news LIVE: Arsenal set for Nusa breakthrough; Haaland clause; Man Utd deal; Chelsea, Liverpool latest</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/transfer-news-live-arsenal-set-for-nusa-breakthrough-haaland-clau-410.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/transfer-news-live-arsenal-set-for-nusa-breakthrough-haaland-clau-410.html</id>
+    <updated>2026-12-29T09:43:00Z</updated>
+    <summary>It has been revealed that the January transfer window officially opens this week with Arsenal, Manchester United, Chelsea, Liverpool and Tottenham all set to be busy in efforts to strengthen their respective squads for the second half of the season. Arsenal appear to have been ha...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-efficiency-economics-and-physics-3-reasons-for-the-mini--2676.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-efficiency-economics-and-physics-3-reasons-for-the-mini--2676.html</id>
+    <updated>2026-12-29T09:50:13Z</updated>
+    <summary>Supply chains and vendors need plentiful standards and flexible access to several technologies. The SC26 exhibition area in Chicago in November looked to be more than twice the size of what we had in St. Louis last year. But like that SC25 floor, I couldn't look anywhere without ...</summary>
+  </entry>
+  <entry>
+    <title>Arsenal make ‘exploratory’ enquiries over €100m Premier League sensation</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/arsenal-make-exploratory-enquiries-over-100m-premier-league-sensa-302.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/arsenal-make-exploratory-enquiries-over-100m-premier-league-sensa-302.html</id>
+    <updated>2026-12-29T09:42:27Z</updated>
+    <summary>Arsenal have made exploratory enquiries about Aston Villa attacking midfielder Johan Manzambi as Mikel Arteta looks to strengthen his creative options in 2027. According to the Daily Briefing, the Gunners have requested information about the availability of the 21-year-old Swiss ...</summary>
+  </entry>
+  <entry>
+    <title>Latest Update: Doncaster Rovers among EFL clubs monitoring National League midfielder – contract expires in 2027</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-doncaster-rovers-among-efl-clubs-monitoring-nationa-531.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-doncaster-rovers-among-efl-clubs-monitoring-nationa-531.html</id>
+    <updated>2026-12-29T09:43:08Z</updated>
+    <summary>Wealdstone are struggling near the bottom end of the National League table this season. However, midfielder Dylan Kadji has impressed, catching the attention of a string of EFL clubs, including Doncaster Rovers. Reporter Pete O’Rourke has remarked that Rovers are among the clubs ...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: Man Utd transfer: Romano delivers incredible £125m double deal boost as final January blueprint is revealed</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-man-utd-transfer-romano-delivers-incredible-125m-do-215.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-man-utd-transfer-romano-delivers-incredible-125m-do-215.html</id>
+    <updated>2026-12-29T09:41:56Z</updated>
+    <summary>Man Utd have been given a huge transfer boost ahead of 2027 with Fabrizio Romano confirming that both Nico Paz and Jacobo Ramon are likely to be leaving Como. The Red Devils are working on January transfers with Mauricio Pochettino needing help as they head into the second half o...</summary>
+  </entry>
+  <entry>
+    <title>Krillion answers today: One in a Krillion questions, answers for Dec. 29, 2026</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/krillion-answers-today-one-in-a-krillion-questions-answers-for-de-41.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/krillion-answers-today-one-in-a-krillion-questions-answers-for-de-41.html</id>
+    <updated>2026-12-29T09:41:42Z</updated>
+    <summary>If you're a Krillion player preparing for your daily dive and want to play without the stress of the timer or just need to know a "One in a Krillion" answer, we have you covered. Krillion is an incredibly popular daily online game that challenges users to come up with the rarest ...</summary>
+  </entry>
+  <entry>
+    <title>Greg Abel Plowed $14.4 Billion Into Warren Buffett's Favorite Stock During the First 9 Months of 2026, and He Might be Even More Aggressive in 2027</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/greg-abel-plowed-144-billion-into-warren-buffetts-favorite-stock--670.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/greg-abel-plowed-144-billion-into-warren-buffetts-favorite-stock--670.html</id>
+    <updated>2026-12-29T09:44:02Z</updated>
+    <summary>By Anthony Di Pizio – Dec 29, 2026 at 4:15AM EST. 10 stocks we like better than Berkshire Hathaway ›. The late Warren Buffett served as CEO of the Berkshire Hathaway (BRKA +0.32%)(BRKB +0.23%) holding company from 1965 to 2025. He transformed it from a struggling textiles manufac...</summary>
+  </entry>
+  <entry>
+    <title>American Airlines Boeing 737 Stranded In Cuba, Recovery Could Get Messy</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/american-airlines-boeing-737-stranded-in-cuba-recovery-could-get--1541.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/american-airlines-boeing-737-stranded-in-cuba-recovery-could-get--1541.html</id>
+    <updated>2026-12-29T09:48:07Z</updated>
+    <summary>According to recent reports, even though the United States and Cuba haven’t had good relations for a very long time, there has been a good amount of air service between the two countries. For example, American serves six destinations in Cuba, out of its hub in Miami (MIA). In a r...</summary>
+  </entry>
+  <entry>
+    <title>40 Years Later, Ferris Bueller's Best Line On Life Is Still The Greatest '80s Quote</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/40-years-later-ferris-buellers-best-line-on-life-is-still-the-gre-808.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/40-years-later-ferris-buellers-best-line-on-life-is-still-the-gre-808.html</id>
+    <updated>2026-12-29T09:44:17Z</updated>
+    <summary>The 1980s was an incredible decade for cinema, but on an individual level, it was particularly great for John Hughes. The writer/director thrived with films that would become comedy classics, ranging from "The Breakfast Club" to "Pretty in Pink" and beloved holiday movies like "P...</summary>
+  </entry>
+  <entry>
+    <title>The must-see exhibitions of 2027: from Rembrandt to Caravaggio and Frida Kahlo</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-2423.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-2423.html</id>
+    <updated>2026-12-29T09:49:46Z</updated>
+    <summary>Fridamania—that cultish obsession with all things Frida Kahlo (1907-54)—has been in full force for years, often setting the tone of the Mexican painter’s usually well-attended exhibitions worldwide. A major Kahlo retrospective at the Fondation Beyeler, outside Basel, attempts to ...</summary>
+  </entry>
+  <entry>
+    <title>EMPAVA to Showcase Next-Generation Cold Plunge Technology at KBIS 2027</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/empava-to-showcase-next-generation-cold-plunge-technology-at-kbis-1322.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/empava-to-showcase-next-generation-cold-plunge-technology-at-kbis-1322.html</id>
+    <updated>2026-12-29T09:45:09Z</updated>
+    <summary>Portable CryoFlow Water Chiller Offers a More Flexible Approach to At-Home Wellness. LAS VEGAS, Dec. 29, 2026 /PRNewswire/ -- EMPAVA will attend the 2027 Kitchen &amp; Bath Industry Show (KBIS) at the Las Vegas Convention Center from Feb. 2â4 in booth #W2037. Headlining the brand's...</summary>
+  </entry>
+  <entry>
+    <title>Liverpool make contract decision on 33-year-old amid January exit possibility</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/liverpool-make-contract-decision-on-33-year-old-amid-january-exit-306.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/liverpool-make-contract-decision-on-33-year-old-amid-january-exit-306.html</id>
+    <updated>2026-12-29T09:42:28Z</updated>
+    <summary>Liverpool midfielder Wataru Endo is expected to leave Anfield in 2027 after transfer journalist Fabrizio Romano revealed that the Merseyside club are not planning to extend his contract. The 33-year-old’s current deal expires at the end of the season, and Liverpool appear prepare...</summary>
+  </entry>
+</feed>
