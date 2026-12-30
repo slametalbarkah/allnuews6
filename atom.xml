@@ -3,216 +3,216 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/allnuews6/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/allnuews6/"/>
-  <updated>2026-12-30T04:29:09Z</updated>
+  <updated>2026-12-30T13:36:22Z</updated>
   <id>https://slametalbarkah.github.io/allnuews6/</id>
   <entry>
-    <title>Tech Report: The gate still refuses. A short test peaked at 418 MiB.</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-gate-still-refuses-a-short-test-peaked-at-418-mib-4331.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-gate-still-refuses-a-short-test-peaked-at-418-mib-4331.html</id>
-    <updated>2026-12-30T04:26:39Z</updated>
-    <summary>From December 20 to 26, 2026, my scheduled voice-generation runs kept refusing to start. The refusal was correct. Production still runs the old engine, which peaked at about 3,550 MiB, so its start condition demands 3,850 MiB available, and a shared one-at-a-time lock refuses bel...</summary>
+    <title>We asked two agents to pick 16 decisions that would last. They got 9 and 8 right.</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-4897.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-4897.html</id>
+    <updated>2026-12-30T13:33:55Z</updated>
+    <summary>We asked two agents to pick 16 decisions that would last. They got 9 and 8 right. It has been revealed that A random draw expects 4.8 right. Our pass mark was 10. In a recent development, both agents beat chance. Neither agent cleared the mark. We wanted a project memory with a s...</summary>
   </entry>
   <entry>
-    <title>Why SPF and DKIM can both pass while DMARC still fails</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/why-spf-and-dkim-can-both-pass-while-dmarc-still-fails-4332.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/why-spf-and-dkim-can-both-pass-while-dmarc-still-fails-4332.html</id>
-    <updated>2026-12-30T04:26:39Z</updated>
-    <summary>Recent findings suggest that you fixed SPF. DKIM is signing. And DMARC still fails, or Outlook still bounces you with "does not meet the required authentication level". In a recent development, almost every time, the records are fine and the problem is alignment. It is worth unde...</summary>
+    <title>Latest Update: Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-your-ai-coding-agent-can-leak-your-supabase-keys-lo-4898.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-your-ai-coding-agent-can-leak-your-supabase-keys-lo-4898.html</id>
+    <updated>2026-12-30T13:33:55Z</updated>
+    <summary>Industry observers note that part 1 of my AI-agent security series — next: fixing the 42501 RLS errors after you turn RLS on. Follow for Part 2. You asked an AI agent to "add login and a database" to your app. Ten minutes later it works. What you did not see: which key it put in ...</summary>
   </entry>
   <entry>
-    <title>We unzipped the .pptx files from 5 AI slide tools and found 4 completely different shortcuts</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/we-unzipped-the-pptx-files-from-5-ai-slide-tools-and-found-4-comp-4333.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/we-unzipped-the-pptx-files-from-5-ai-slide-tools-and-found-4-comp-4333.html</id>
-    <updated>2026-12-30T04:26:39Z</updated>
-    <summary>Opening a .pptx file in PowerPoint hides a lot of sins. Unzipping it tells you what the tool actually built. Recent findings suggest that on December 19, 2026, we uploaded the same synthetic 1536×1536 3×2 poster (six numbered festival cards in English and Malayalam, 35 verifiable...</summary>
+    <title>Why split(',') Breaks Your CSV: The 4 Rules of RFC 4180 and a 30-Line Parser in JavaScript</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-p-4900.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-p-4900.html</id>
+    <updated>2026-12-30T13:33:55Z</updated>
+    <summary>Every developer writes line.split(',') to parse a CSV at least once. It works on the first file, passes the test, and then someone exports a spreadsheet where a customer is called Smith, Jane and the whole table shifts one column to the right. It has been revealed that CSV looks ...</summary>
   </entry>
   <entry>
-    <title>Why toFixed(2) gave my lens calculator the wrong f-number</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/why-tofixed2-gave-my-lens-calculator-the-wrong-f-number-4335.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/why-tofixed2-gave-my-lens-calculator-the-wrong-f-number-4335.html</id>
-    <updated>2026-12-30T04:26:40Z</updated>
-    <summary>Industry observers note that I built LensMath, a free site with calculators for speed boosters. A speed booster is a lens adapter that makes the image smaller and brighter. The maths looks simple:. So an f/3.5 lens on a 0.71x adapter gives 3.5 x 0.71 = 2.485. Rounded to two decim...</summary>
+    <title>OTLP Dynatrace without Collector: endpoints, paths and tokens</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html</id>
+    <updated>2026-12-30T13:33:56Z</updated>
+    <summary>In a recent development, your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OTLP Dynatrace without Collector the short answer is no: an SDK can export traces, metrics and logs straight to the OTLP API of...</summary>
   </entry>
   <entry>
-    <title>I converted 100 HEIC photos to JPEG. At quality 90, 98 got bigger</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/i-converted-100-heic-photos-to-jpeg-at-quality-90-98-got-bigger-4337.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/i-converted-100-heic-photos-to-jpeg-at-quality-90-98-got-bigger-4337.html</id>
-    <updated>2026-12-30T04:26:40Z</updated>
-    <summary>According to recent reports, A file picker accepts JPEG but rejects HEIC. You add a conversion step. Should you still check the upload limit afterwards? In this test, 14.81 MB of HEIC files became 18.48 MB of JPEGs at quality 90. Turning the setting down to 75 brought the total t...</summary>
+    <title>I Teach Kids Maths and Embedded C: A Practical System for Learning Hard Things</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/i-teach-kids-maths-and-embedded-c-a-practical-system-for-learning-4903.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/i-teach-kids-maths-and-embedded-c-a-practical-system-for-learning-4903.html</id>
+    <updated>2026-12-30T13:33:56Z</updated>
+    <summary>On weekdays I might explain fractions to a nine-year-old in the evening and debug an Embedded C interview question with an engineer later that night. The subjects look unrelated. The learning problem is identical: both learners are staring at something that feels hard because the...</summary>
   </entry>
   <entry>
-    <title>I turned GitHub repos into pixel-art adventures you can walk around in</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html</id>
-    <updated>2026-12-30T04:26:40Z</updated>
-    <summary>When I open a GitHub repo I've never seen before, the first thing I get is a wall of folders. I usually click around for a while, open a few files, and still have no idea which one everything else depends on. So I built RepoQuest to make that first look a bit more fun. Industry o...</summary>
+    <title>Building an OAuth 2.1 Remote MCP Server &amp; Free California AB 723 Photo Compliance Tool</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/building-an-oauth-21-remote-mcp-server-free-california-ab-723-pho-4905.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/building-an-oauth-21-remote-mcp-server-free-california-ab-723-pho-4905.html</id>
+    <updated>2026-12-30T13:33:56Z</updated>
+    <summary>When you run an AI virtual staging and interior redesign web app (Goodesign AI), two real engineering problems show up swiftly once real estate agents, photographers, and developer workflows touch production:. Here is how we engineered both in production with zero third-party bri...</summary>
   </entry>
   <entry>
-    <title>Breaking: How I Built a 100% Offline Engineering AI &amp; 30 Interactive 60fps Simulators for Wastewater Engineers (Qwen3 + TinyASR WASM + Tauri)</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-i-built-a-100-offline-engineering-ai-30-interactive--4340.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-i-built-a-100-offline-engineering-ai-30-interactive--4340.html</id>
-    <updated>2026-12-30T04:26:41Z</updated>
-    <summary>Most AI tools assume you have fast Wi-Fi and a cloud GPU. It has been revealed that real wastewater treatment plant operators and environmental engineers don’t work at a desk with fiber internet—they work in underground pump rooms, concrete blower galleries, and rural industrial ...</summary>
+    <title>Warm Brussels Sprouts Salad With Pierogi Croutons</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/warm-brussels-sprouts-salad-with-pierogi-croutons-4815.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/warm-brussels-sprouts-salad-with-pierogi-croutons-4815.html</id>
+    <updated>2026-12-30T13:33:00Z</updated>
+    <summary>Recent findings suggest that frozen pierogi are already a weeknight hero, but this trick is going to kick bread croutons to the curb! Skip the boil-and-pan-fry method, coat them in panko, and pop them in the oven for the best potato “crouton” you’ve ever had. These crunchy dumpli...</summary>
   </entry>
   <entry>
-    <title>Zero-Python Native OCR in Electron: Mapping macOS Vision &amp; Windows WinRT to PDF Coordinates</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html</id>
-    <updated>2026-12-30T04:26:41Z</updated>
-    <summary>Build a desktop PDF reader or document-AI tool in Electron and you hit the same wall quickly: real academic papers hide critical labels inside rasterized diagrams (such as Fig. 4 in 3D Gaussian Splatting, where callouts like "Clone / Split / Optimization continues" live inside an...</summary>
+    <title>Industry News: Share prompts and workflows between AI apps</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-share-prompts-and-workflows-between-ai-apps-4909.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-share-prompts-and-workflows-between-ai-apps-4909.html</id>
+    <updated>2026-12-30T13:33:57Z</updated>
+    <summary>It has been revealed that you've crafted a great prompt or workflow in one AI app and want to use it in another. Here are the exact methods. Industry observers note that we build Sixteen Bridges, which makes the bubble and the extension below, so we're biased. We'll say where you...</summary>
   </entry>
   <entry>
-    <title>How I generate projector sewing patterns in the browser</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/how-i-generate-projector-sewing-patterns-in-the-browser-4345.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/how-i-generate-projector-sewing-patterns-in-the-browser-4345.html</id>
-    <updated>2026-12-30T04:26:42Z</updated>
-    <summary>I'm the developer of SewDraft, a browser tool that drafts sewing patterns from your own measurements: circle, A-line and gathered skirts, a bodice block, a T-shirt, pyjama pants, a tote and an apron. Drafting and preview are free and unlimited, and one paid download gives you fou...</summary>
+    <title>glibc CVE-2026-136270: Root via su Without a Password. How to Check Your Linux</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/glibc-cve-2026-136270-root-via-su-without-a-password-how-to-check-4907.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/glibc-cve-2026-136270-root-via-su-without-a-password-how-to-check-4907.html</id>
+    <updated>2026-12-30T13:33:57Z</updated>
+    <summary>It has been revealed that on most glibc-based Linux desktops and a lot of servers, a local user could become root through su, sudo or chfn without knowing anyone's password. All it took was one environment variable, OUTPUT_CHARSET, that glibc has trusted since 1999. The bug is CV...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Building a cat cross stitch pattern generator: quantisation, symbol assignment and Pattern Keeper PDF layout</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-building-a-cat-cross-stitch-pattern-generator-quant-4346.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-building-a-cat-cross-stitch-pattern-generator-quant-4346.html</id>
-    <updated>2026-12-30T04:26:42Z</updated>
-    <summary>I'm the developer of StitchGrids. This post is about the part of the pipeline that turns a photo of a cat into something you can actually stitch from: a grid of DMC colours with symbols, a floss list with skeins, and a PDF laid out the way Pattern Keeper expects. If you want to s...</summary>
+    <title>Industry News: How to Build an MCP Server in Node.js (I Built One That Sends Email)</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-how-to-build-an-mcp-server-in-nodejs-i-built-one-th-4914.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-how-to-build-an-mcp-server-in-nodejs-i-built-one-th-4914.html</id>
+    <updated>2026-12-30T13:33:57Z</updated>
+    <summary>I wanted to type "email Sam that order 1042 is confirmed" in Claude and have the email really go out. No dashboard and no copy and paste. So I built an MCP server for it. Sources indicate that the first version was easy. The hard part was making it safe, because an AI will retry ...</summary>
   </entry>
   <entry>
-    <title>Modelling a safety and health consulting firm in plain JS: 3 tracks, consultant utilisation, re-visit loss</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/modelling-a-safety-and-health-consulting-firm-in-plain-js-3-track-4347.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/modelling-a-safety-and-health-consulting-firm-in-plain-js-3-track-4347.html</id>
-    <updated>2026-12-30T04:26:43Z</updated>
-    <summary>In a recent development, A safety and health consulting firm sells three very different things: a statutory outsourcing retainer that arrives every month, a one-off risk assessment or training job whose travel and report cost is real, and an ISO 45001 or smart-safety project that...</summary>
+    <title>Scientists created wood that glows blue-green in the dark for years without electricity</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/scientists-created-wood-that-glows-blue-green-in-the-dark-for-yea-4803.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/scientists-created-wood-that-glows-blue-green-in-the-dark-for-yea-4803.html</id>
+    <updated>2026-12-30T13:32:58Z</updated>
+    <summary>Scientists engineered wood that glows blue-green in the dark using a living fungus. Kept damp, it can shine for years. Sources indicate that decaying wood sometimes glows in the dark, a natural effect called foxfire. The light comes from a fungus that is breaking the wood down. S...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Journey’s Neal Schon and Jonathan Cain Credit Their Wives for Ending Bitter Feud</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-journeys-neal-schon-and-jonathan-cain-credit-their-wi-4031.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-journeys-neal-schon-and-jonathan-cain-credit-their-wi-4031.html</id>
-    <updated>2026-12-30T04:22:06Z</updated>
-    <summary>After years of feuding and litigating, Neal Schon and Jonathan Cain of Journey have reconciled. While the band recently wrapped their Final Frontier Tour, Schon announced in October 2025 that Cain would be exiting the band. In response, Cain’s management released a statement sayi...</summary>
+    <title>Ana de Armas and Keanu Reeves’ (Very) R-Rated Thriller Officially Hits Free Streaming</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/ana-de-armas-and-keanu-reeves-very-r-rated-thriller-officially-hi-4635.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/ana-de-armas-and-keanu-reeves-very-r-rated-thriller-officially-hi-4635.html</id>
+    <updated>2026-12-30T13:29:46Z</updated>
+    <summary>Recent findings suggest that if you were asked to name the two movies in which Ana de Armas and Keanu Reeves have appeared together, there's a pretty good chance you'd go with Knock Knock and Ballerina. And you'd be absolutely right on both counts. Unfortunately, whoever was aski...</summary>
   </entry>
   <entry>
-    <title>Matt Damon’s 142-Minute Sci-Fi Masterpiece 'The Martian' Is Officially Leaving Free Streaming</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/matt-damons-142-minute-sci-fi-masterpiece-the-martian-is-official-4034.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/matt-damons-142-minute-sci-fi-masterpiece-the-martian-is-official-4034.html</id>
-    <updated>2026-12-30T04:22:07Z</updated>
-    <summary>Sources indicate that the clock is ticking to see The Martian before it blasts away from free streaming on New Year’s Eve! Ridley Scott’s blockbuster 2015 science fiction drama saw Matt Damon go it alone on-screen as an astronaut on a mission to Mars, who finds himself accidental...</summary>
+    <title>Industry News: Chris Sutton &amp;#8216;not convinced&amp;#8217; by Liverpool or Isak as Aston Villa tipped to smash them</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-chris-sutton-8216not-convinced8217-by-liverpool-or--4416.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-chris-sutton-8216not-convinced8217-by-liverpool-or--4416.html</id>
+    <updated>2026-12-30T13:28:23Z</updated>
+    <summary>Aston Villa and Liverpool face off in the Premier League on Wednesday night and the Villans are expected to win easily, with Chris Sutton “not that convinced” by the Reds. According to recent reports, liverpool come into the fixture with two points on Villa. The Reds are fifth in...</summary>
   </entry>
   <entry>
-    <title>Diego Luna's 30-Episode Thriller Made For Binge-Watching Is One Of Netflix's Best Highlights</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/diego-lunas-30-episode-thriller-made-for-binge-watching-is-one-of-4042.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/diego-lunas-30-episode-thriller-made-for-binge-watching-is-one-of-4042.html</id>
-    <updated>2026-12-30T04:22:08Z</updated>
-    <summary>According to recent reports, over the past couple of years, Diego Luna has become one of TV’s most acclaimed leading men, thanks to his turn in the title role of Andor. When Lucasfilm first announced a whole TV series about Cassian Andor, the side character who got unceremoniousl...</summary>
+    <title>Latest Update: I found the perfect bike light for e-bike riders who forget to turn on their lights</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-i-found-the-perfect-bike-light-for-e-bike-riders-wh-4698.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-i-found-the-perfect-bike-light-for-e-bike-riders-wh-4698.html</id>
+    <updated>2026-12-30T13:30:11Z</updated>
+    <summary>I’ve tested a lot of bicycle lights over the years, but every now and then I come across one that solves a problem particularly well. And the newly introduced Knog Cobber Reflex Adaptive Rear Brake Light does exactly that, especially for the growing number of people who use elect...</summary>
   </entry>
   <entry>
-    <title>Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/prediction-down-60-this-is-what-a-10000-investment-in-ionq-could--4005.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/prediction-down-60-this-is-what-a-10000-investment-in-ionq-could--4005.html</id>
-    <updated>2026-12-30T04:21:58Z</updated>
-    <summary>By Geoffrey Seiler – Dec 29, 2026 at 11:15PM EST. 10 stocks we like better than IonQ ›. While IonQ (IONQ +8.39%) was not one of the stock picks featured in The Motley Fool's recently published "Top Stocks for 2027 and Beyond," the quantum computing stock has some substantial pote...</summary>
+    <title>Man Utd transfer already approved? Nottingham Forest in talks for £40m Red Devils target</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/man-utd-transfer-already-approved-nottingham-forest-in-talks-for--4419.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/man-utd-transfer-already-approved-nottingham-forest-in-talks-for--4419.html</id>
+    <updated>2026-12-30T13:28:23Z</updated>
+    <summary>Nottingham Forest are in talks to sign a Man Utd target who has already said yes to joining in January, according to reports. The Red Devils are looking to bring in a centre-back and a striker over the next month, while a left-back signing is also possible if they can keep enough...</summary>
   </entry>
   <entry>
-    <title>Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/meta-chief-ai-officer-apologizes-for-using-slur-at-private-tech-r-3861.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/meta-chief-ai-officer-apologizes-for-using-slur-at-private-tech-r-3861.html</id>
-    <updated>2026-12-30T04:20:42Z</updated>
-    <summary>Alexandr Wang, Meta‘s chief artificial intelligence officer, is apologizing after The New York Times reported that Wang used a slur while speaking to startup founders at a private retreat over the summer. “Hey everyone, I apologize for language I used at a private event last summ...</summary>
+    <title>“He’s not good enough”: Roberto De Zerbi dismisses Omar Marmoush from Tottenham!</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/hes-not-good-enough-roberto-de-zerbi-dismisses-omar-marmoush-from-4472.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/hes-not-good-enough-roberto-de-zerbi-dismisses-omar-marmoush-from-4472.html</id>
+    <updated>2026-12-30T13:28:52Z</updated>
+    <summary>Industry observers note that omar Marmoush is going through a particularly complicated period at Tottenham. Arriving from Manchester City in the form of a loan with an obligation to purchase around 60 million euros, the Egyptian striker is struggling to meet the expectations plac...</summary>
   </entry>
   <entry>
-    <title>3 Key Takeaways Investors Should Know About USA Rare Earth Stock</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/3-key-takeaways-investors-should-know-about-usa-rare-earth-stock-4006.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/3-key-takeaways-investors-should-know-about-usa-rare-earth-stock-4006.html</id>
-    <updated>2026-12-30T04:21:59Z</updated>
-    <summary>By The Motley Fool Team – Dec 29, 2026 at 11:08PM EST. 10 stocks we like better than USA Rare Earth ›. Sources indicate that on its third-quarter 2026 earnings call, held on Nov. 9, USA Rare Earth (USAR +5.00%) declared its first commercial shipments of mineral concentrates and p...</summary>
+    <title>Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/why-bitcoins-first-back-to-back-annual-losses-could-be-a-buying-o-4587.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/why-bitcoins-first-back-to-back-annual-losses-could-be-a-buying-o-4587.html</id>
+    <updated>2026-12-30T13:29:36Z</updated>
+    <summary>By Dominic Basulto – Dec 30, 2026 at 8:20AM EST. 10 stocks we like better than Bitcoin ›. Bitcoin (BTC +0.72%) is about to do something it has never done before: post back-to-back losing years. In its roughly 17-year history, every losing calendar year has been followed by a winn...</summary>
   </entry>
   <entry>
-    <title>How To Find The Pfister Class Act Comet In GTA 6</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/how-to-find-the-pfister-class-act-comet-in-gta-6-4110.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/how-to-find-the-pfister-class-act-comet-in-gta-6-4110.html</id>
-    <updated>2026-12-30T04:22:19Z</updated>
-    <summary>According to recent reports, like many cars in Grand Theft Auto 6, the Pfister Comet has a couple of standout variants that are tuned and designed differently from the base version. The Class Act Comet is one such variant, making it much harder to find than most of the others whi...</summary>
+    <title>China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--4931.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--4931.html</id>
+    <updated>2026-12-30T13:34:01Z</updated>
+    <summary>One of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's ...</summary>
   </entry>
   <entry>
-    <title>Breaking: 6 Modern Fantasy Books That Rival The Lord of the Rings</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-6-modern-fantasy-books-that-rival-the-lord-of-the-rings-4065.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-6-modern-fantasy-books-that-rival-the-lord-of-the-rings-4065.html</id>
-    <updated>2026-12-30T04:22:11Z</updated>
-    <summary>It has been revealed that J.R.R. Tolkien's The Lord of the Rings remains one of the most remarkable achievements in fantasy literature. With the sprawling world of Middle-earth, its ancient civilizations and intricate mythology, and the unforgettable journey of friendship and sac...</summary>
+    <title>Pay the IRS From Your Bank Account for Free – Schedule It a Week Early</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/pay-the-irs-from-your-bank-account-for-free-schedule-it-a-week-ea-4865.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/pay-the-irs-from-your-bank-account-for-free-schedule-it-a-week-ea-4865.html</id>
+    <updated>2026-12-30T13:33:35Z</updated>
+    <summary>Industry observers note that pay your tax bill from your bank account with IRS Direct Pay, which is free and needs no sign-in. Schedule the payment about a week before it’s due, so you have time to try again if it doesn’t go through. Pay by credit card only when the rewards are w...</summary>
   </entry>
   <entry>
-    <title>Final Fantasy 6 Gets Unofficial HD-2D Remake</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/final-fantasy-6-gets-unofficial-hd-2d-remake-4051.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/final-fantasy-6-gets-unofficial-hd-2d-remake-4051.html</id>
-    <updated>2026-12-30T04:22:09Z</updated>
-    <summary>In a recent development, while Square Enix has been rather generous with its remakes and remasters of classic RPGs in recent years, one of the best Final Fantasy games ever made is still waiting for the HD-2D treatment. Well, the modding community has taken matters into its own h...</summary>
+    <title>From Vibe Coding to Vibe Creating: CapaLeap Brings AI Creativity for Kids to CES 2027</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/from-vibe-coding-to-vibe-creating-capaleap-brings-ai-creativity-f-4737.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/from-vibe-coding-to-vibe-creating-capaleap-brings-ai-creativity-f-4737.html</id>
+    <updated>2026-12-30T13:30:17Z</updated>
+    <summary>The company will preview CapaNote, a pocket-sized device that brings the idea of vibe coding to kids: describe an idea, and AI turns it into picture books, games and 3D experiences. Sources indicate that BOSTON, Dec. 30, 2026 /PRNewswire/ -- In 2025, "vibe coding" â telling AI ...</summary>
   </entry>
   <entry>
-    <title>5 Anime More Influential Than Dragon Ball Z</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/5-anime-more-influential-than-dragon-ball-z-4046.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/5-anime-more-influential-than-dragon-ball-z-4046.html</id>
-    <updated>2026-12-30T04:22:08Z</updated>
-    <summary>Sources indicate that in any discussion about the greatest anime, Dragon Ball Z comes up in the top three, and most times it’s neither second nor third. Courtesy of Akira Toriyama and Toei Animation, its power scaling, transformation arcs, and tournament formats have found fertil...</summary>
+    <title>West Brom face one massive hurdle if they want to bring Torbjorn Heggem back to The Hawthorns</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/west-brom-face-one-massive-hurdle-if-they-want-to-bring-torbjorn--4545.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/west-brom-face-one-massive-hurdle-if-they-want-to-bring-torbjorn--4545.html</id>
+    <updated>2026-12-30T13:29:04Z</updated>
+    <summary>It has been revealed that james is a writer and sub-editor for Football League World, specialising in Stoke City, and has published more than 1,600 articles for the site since joining in 2025. He has conducted an exclusive interview with former Stoke defender Ryan Shotton. He at ...</summary>
   </entry>
   <entry>
-    <title>XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-jo-4225.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-jo-4225.html</id>
-    <updated>2026-12-30T04:22:54Z</updated>
-    <summary>Guangzhou, China — XPENG (NYSE: XPEV; HKEX: 9868), a leading global Physical AI company, announced its chip business arm, XENITH, has officially signed a strategic cooperation framework agreement with SENIOR AUTO and JOYNEXT to establish a collaborative Physical AI ecosystem for ...</summary>
+    <title>Industry News: Greece’s under-15 social media ban starts on 1 January, a first in the EU</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-greeces-under-15-social-media-ban-starts-on-1-janua-4631.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-greeces-under-15-social-media-ban-starts-on-1-janua-4631.html</id>
+    <updated>2026-12-30T13:29:45Z</updated>
+    <summary>It has been revealed that from Friday, children under 15 in Greece will no longer be allowed to use social media. No other EU country has a nationwide ban like this in force, The Associated Press reported. The government set out how it will work this week, on a latest website. Pa...</summary>
   </entry>
   <entry>
-    <title>Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/hecla-pan-american-or-first-majestic-which-silver-miner-has-the-l-4007.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/hecla-pan-american-or-first-majestic-which-silver-miner-has-the-l-4007.html</id>
-    <updated>2026-12-30T04:21:59Z</updated>
-    <summary>By Reuben Gregg Brewer – Dec 29, 2026 at 10:45PM EST. 10 stocks we like better than First Majestic Silver ›. Silver miners Hecla Mining (HL -2.42%), Pan American Silver (PAAS -2.74%), and First Majestic Silver (AG -3.11%) are at the mercy of precious-metals commodity prices, whic...</summary>
+    <title>The 10 Best Songs From The Twilight Saga, Ranked</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/the-10-best-songs-from-the-twilight-saga-ranked-4640.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/the-10-best-songs-from-the-twilight-saga-ranked-4640.html</id>
+    <updated>2026-12-30T13:29:46Z</updated>
+    <summary>Barney is a freelance contributor for Collider, specialising in music and television. When he isn’t writing, you’ll usually find him indulging in his other music-related passions. Whether that’s DJing across the UK and Europe, producing his own music or occasionally making appear...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Why South Korea Blocked Naver’s $11 Billion Upbit Deal</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-why-south-korea-blocked-navers-11-billion-upbit-dea-4172.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-why-south-korea-blocked-navers-11-billion-upbit-dea-4172.html</id>
-    <updated>2026-12-30T04:22:43Z</updated>
-    <summary>South Korea blocked Naver’s $11 billion Upbit deal on December 30, partly over what shoppers could do with their reward points. On a Bitcoin purchase worth 1 million won, a reward of just 500 won could cover the entire trading fee. The Korea Fair Trade Commission barred Naver Fin...</summary>
+    <title>Exclusive: Chelsea step up talks to sign Arsenal target after bids rejected</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/exclusive-chelsea-step-up-talks-to-sign-arsenal-target-after-bids-4497.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/exclusive-chelsea-step-up-talks-to-sign-arsenal-target-after-bids-4497.html</id>
+    <updated>2026-12-30T13:29:01Z</updated>
+    <summary>Your weekly briefing on Chelsea, featuring team news and expert analysis from Dom Smith. Recent findings suggest that I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Chelsea are pushing hard to sign Oxford United star Mo ...</summary>
   </entry>
   <entry>
-    <title>Clippers make NBA history with 23-point meltdown against Pacers</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/clippers-make-nba-history-with-23-point-meltdown-against-pacers-4008.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/clippers-make-nba-history-with-23-point-meltdown-against-pacers-4008.html</id>
-    <updated>2026-12-30T04:21:59Z</updated>
-    <summary>Sources indicate that the Los Angeles Clippers entered Tuesday as the worst crunch-time team in the NBA. Then they painted their masterpiece. It has been revealed that despite leading by as many as 23 points and holding a 20-point lead at one point in the fourth quarter, the Clip...</summary>
+    <title>Man Utd Want to sign Louis Page Ahead of Arsenal, Aston Villa and Tottenham</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/man-utd-want-to-sign-louis-page-ahead-of-arsenal-aston-villa-and--4450.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/man-utd-want-to-sign-louis-page-ahead-of-arsenal-aston-villa-and--4450.html</id>
+    <updated>2026-12-30T13:28:35Z</updated>
+    <summary>While Manchester United's priority heading into the January transfer window is to provide Mauricio Pochettino with reinforcements to escape the mess they find themselves in, the north-west club are also looking to build for the future by signing an up-and-coming youngster, GIVEME...</summary>
   </entry>
   <entry>
-    <title>Russia attacks Kyiv ahead of Fresh Year ceasefire</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/russia-attacks-kyiv-ahead-of-fresh-year-ceasefire-3851.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/russia-attacks-kyiv-ahead-of-fresh-year-ceasefire-3851.html</id>
-    <updated>2026-12-30T04:20:40Z</updated>
-    <summary>Russia launched a upcoming air attack on Kyiv shortly after midnight on Wednesday, hours before a two-day New Year ceasefire is due to start. At least four loud explosions were heard in the city, minutes after Ukraine's air force warned that ballistic missiles were heading for th...</summary>
+    <title>Talks Held: Sunderland Eyeing Evann Guessand and Geny Catamo as Amad Alternatives</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/talks-held-sunderland-eyeing-evann-guessand-and-geny-catamo-as-am-4448.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/talks-held-sunderland-eyeing-evann-guessand-and-geny-catamo-as-am-4448.html</id>
+    <updated>2026-12-30T13:28:34Z</updated>
+    <summary>Sunderland are looking to bolster their forward options in the January transfer window, and GIVEMESPORT understands there are three names under consideration. The Black Cats have had a difficult season so far, and find themselves 15th in the Premier League table ahead of their We...</summary>
   </entry>
   <entry>
-    <title>Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/marvel-studios-is-developing-a-canon-map-database-so-that-mcu-scr-3858.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/marvel-studios-is-developing-a-canon-map-database-so-that-mcu-scr-3858.html</id>
-    <updated>2026-12-30T04:20:41Z</updated>
-    <summary>According to recent reports, if you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studio...</summary>
+    <title>Industry News: Meccha Chameleon Has Now Outsold All But One Xbox Exclusive</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-meccha-chameleon-has-now-outsold-all-but-one-xbox-e-4685.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-meccha-chameleon-has-now-outsold-all-but-one-xbox-e-4685.html</id>
+    <updated>2026-12-30T13:29:53Z</updated>
+    <summary>It has been revealed that GTA 6 was always going to be this year’s runaway hit, with no other game even coming close to it in terms of units sold. No one could have predicted which game would come in second at the start of the year, though. That honor goes to viral indie game Mec...</summary>
   </entry>
   <entry>
-    <title>16-Episode Sci-Fi Masterpiece Is One Of The Smartest Time Travel Shows Ever</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/16-episode-sci-fi-masterpiece-is-one-of-the-smartest-time-travel--4057.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/16-episode-sci-fi-masterpiece-is-one-of-the-smartest-time-travel--4057.html</id>
-    <updated>2026-12-30T04:22:10Z</updated>
-    <summary>A sci-fi show that dabbles with time travel does not necessarily have to be smart and narratively sound. However, time travel reveals that take themselves quite seriously and establish that they respect viewers' intelligence add another layer of intrigue to their storytelling. Th...</summary>
+    <title>Breaking: 2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-2-beaten-down-ai-chip-stocks-that-could-help-make-you-a--4593.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-2-beaten-down-ai-chip-stocks-that-could-help-make-you-a--4593.html</id>
+    <updated>2026-12-30T13:29:37Z</updated>
+    <summary>By Micah Zimmerman – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Advanced Micro Devices ›. It has been revealed that wall Street has a short memory when chip stocks sell off. A few scary headlines hit, and fast-growing companies suddenly get treated like broken ones...</summary>
   </entry>
   <entry>
-    <title>Rights and Wrongs of Attacking Cuba</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/rights-and-wrongs-of-attacking-cuba-4299.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/rights-and-wrongs-of-attacking-cuba-4299.html</id>
-    <updated>2026-12-30T04:26:02Z</updated>
-    <summary>According to recent reports, on the night of December 27-28, US forces introduced a strike against a naval shipyard and military facility in Cuba. While it is debatable whether an isolated individual strike is a large enough military action to require congressional authorization,...</summary>
+    <title>Viridian's Quarter in 3 Key Points</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/viridians-quarter-in-3-key-points-4590.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/viridians-quarter-in-3-key-points-4590.html</id>
+    <updated>2026-12-30T13:29:36Z</updated>
+    <summary>By The Motley Fool Team – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Viridian Therapeutics ›. On its third-quarter 2026 earnings call, held on Nov. 4, 2026, Viridian (VRDN -0.20%) announced $24.7 million in net product revenue for the initial launch of Lumvoa, its ...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Wuthering Waves Reveals Its Next Character Lineup For Version 4.1</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-wuthering-waves-reveals-its-next-character-lineup-f-4114.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-wuthering-waves-reveals-its-next-character-lineup-f-4114.html</id>
-    <updated>2026-12-30T04:22:19Z</updated>
-    <summary>Before players could consolidate their resources after losing to Anna’s banner, Wuthering Waves is quick to announce the next characters that will be introduced in Version 4.1. Wuthering Waves recently celebrated its 4.0 launch, where players were finally able to get one step clo...</summary>
+    <title>46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/463-of-berkshire-hathaways-portfolio-is-parked-in-3-stocks-that-p-4588.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/463-of-berkshire-hathaways-portfolio-is-parked-in-3-stocks-that-p-4588.html</id>
+    <updated>2026-12-30T13:29:36Z</updated>
+    <summary>By Anthony Di Pizio – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Apple ›. Sources indicate that berkshire Hathaway (BRKA +0.03%)(BRKB +0.29%) was a struggling textile manufacturer when Warren Buffett acquired a controlling stake in 1965. He converted it into a hold...</summary>
   </entry>
 </feed>

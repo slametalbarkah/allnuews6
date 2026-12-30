@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTLP Dynatrace without Collector: endpoints, paths and tokens</title>
+    <meta name="description" content="In a recent development, your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OT">
+    <meta name="keywords" content="otlp, dynatrace, without, collector, endpoints, paths">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="OTLP Dynatrace without Collector: endpoints, paths and tokens">
+    <meta property="og:description" content="In a recent development, your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OT">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspan.observer%2Fwp-content%2Fuploads%2F2026%2F12%2Fotlp-dynatrace-sans-collector-photo.webp">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T20:33:56+07:00">
+    <meta name="pubdate" content="2026-12-30T20:30:19+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "OTLP Dynatrace without Collector: endpoints, paths and tokens", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspan.observer%2Fwp-content%2Fuploads%2F2026%2F12%2Fotlp-dynatrace-sans-collector-photo.webp"], "datePublished": "2026-12-30T20:30:19+07:00", "dateModified": "2026-12-30T20:33:56+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnuews6/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnuews6/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnuews6/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "OTLP Dynatrace without Collector: endpoints, paths and tokens", "item": "https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding OTLP Dynatrace without Collector: endpoints, paths and tokens?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OTLP Dynatrace without Collector the short answer is no: an SDK can export traces, metrics and logs straight to the OTLP API of Dynatrace SaaS. Wha"}}, {"@type": "Question", "name": "What are the key details about OTLP Dynatrace without Collector: endpoints, paths and tokens?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that the facts below come from the official « OTLP API » page of the Dynatrace documentation, read on 22 November 2026. I have not run these settings against an environment, so treat the examples as templates. Anything the page does not say is flagged as such. The scope is Dynat"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T20:30:19+07:00">
+    <meta property="article:modified_time" content="2026-12-30T20:33:56+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OTLP Dynatrace without Collector: endpoints, paths and tokens">
+    <meta name="twitter:description" content="In a recent development, your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OT">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspan.observer%2Fwp-content%2Fuploads%2F2026%2F12%2Fotlp-dynatrace-sans-collector-photo.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>OTLP Dynatrace without Collector: endpoints, paths and tokens</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T20:30:19+07:00">30 Dec 2026, 20:30 (5 mins ago)</time> &bull; ⏱️ 4 min read (838 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=OTLP Dynatrace without Collector: endpoints, paths and tokens%20https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=OTLP Dynatrace without Collector: endpoints, paths and tokens&url=https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace.</li><li style='margin-bottom:6px;'>It has been revealed that the facts below come from the official « OTLP API » page of the Dynatrace documentation, read on 22 November 2026.</li><li style='margin-bottom:6px;'>Sources indicate that for the relayed setup, see the OpenTelemetry Collector to Dynatrace.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4901"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4901"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4901"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="OTLP Dynatrace without Collector: endpoints, paths and tokens" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspan.observer%2Fwp-content%2Fuploads%2F2026%2F12%2Fotlp-dynatrace-sans-collector-photo.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4901">In a recent development, your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OTLP Dynatrace without Collector the short answer is no: an SDK can export traces, metrics and logs straight to the OTLP API of Dynatrace SaaS. What remains is picking the right URL, the right protocol and a token with the right scopes.</p>
+<p>It has been revealed that the facts below come from the official « OTLP API » page of the Dynatrace documentation, read on 22 November 2026. I have not run these settings against an environment, so treat the examples as templates. Anything the page does not say is flagged as such. The scope is Dynatrace SaaS only; Managed is not covered.</p>
+<p>Sources indicate that for the relayed setup, see the OpenTelemetry Collector to Dynatrace. Here we drop the middleman and accept the consequences.</p>
+<p>A Collector gives you buffering, filtering and a single exit point. Without one, every service holds its own connection to Dynatrace. Direct export is defensible in three cases:.</p>
+<p>If you must redact attributes before they leave, or fan out to several backends, keep the Collector. That is my operational judgement, not a vendor rule.</p>
+<p>One technical point often settles it: the documentation states that gRPC is not supported. If your SDKs only export over gRPC, the page recommends a Collector to convert to HTTP.</p>
+<p>The page gives three base URL shapes. For a SaaS environment it is https://{environment-id}.live.dynatrace.com/api/v2/otlp. Two more go through an ActiveGate: an Environment ActiveGate at https://{domain}:9999/e/{environment-id}/api/v2/otlp, and a containerised ActiveGate at https://{domain}/e/{environment-id}/api/v2/otlp.</p>
+<p>According to recent reports, one trap: if you copy the environment ID from the browser address bar, remove the .apps part. The documentation asks for the .live.dynatrace.com form.</p>
+<p>Each signal has its own path, appended to that base:.</p>
+<p>Recent findings suggest that the page says export goes over HTTP with binary Protocol Buffers, selected with OTEL_EXPORTER_OTLP_PROTOCOL=http/protobuf. It also says JSON is not supported for Protocol Buffers: the binary format is required. Check your SDK’s default protocol, because some pick gRPC without being asked.</p>
+<p>Sources indicate that authentication uses the Authorization header, with the word Bearer followed by the token. The page writes it for the environment variable: OTEL_EXPORTER_OTLP_HEADERS="Authorization=Bearer [YOUR_PLATFORM_TOKEN]". One scope is required per signal:.</p>
+<p>Sources indicate that A word on consistency with the rest of this blog. Older articles on the Collector, missing traces, the Java agent and span anatomy cite other scopes, such as openTelemetryTrace.ingest. This page does not mention them. Depending on your environment version and token type, check the scopes in the documentation before creating the token.</p>
+<p>It has been revealed that the obvious good practice: one token per service or team, carrying only the scopes of the signals it sends. A leak then opens little, and revoking it breaks one service.</p>
+<p id="sec-mid-4901">These steps apply to any OpenTelemetry SDK that reads the standard variables.</p>
+<p>On Kubernetes the token comes from a Secret, never from a plain value in the manifest:.</p>
+<p>The $(DT_PLATFORM_TOKEN) substitution works when that variable is declared earlier in the env list than the one referencing it. The abc12345 identifier is made up.</p>
+<p>Industry observers note that start the service, send a few requests, then look for a trace in Dynatrace. If nothing arrives, work through this list from the dullest cause to the subtlest:.</p>
+<p>According to recent reports, the page does not detail response codes, so I will not hand you a « code, cause » table. Read what your own environment returns. For deeper diagnosis, see OpenTelemetry traces missing in Dynatrace.</p>
+<p>Industry observers note that on this page I found no request size limit, no rate limit, no attribute limit, no expected metric temporality and no compression setting. I am not inventing them. If your volume is high, test before production and watch what the environment reports when it rejects data. The page also does not mention a « sprint » environment.</p>
+<p>From an SRE angle, direct export moves the risk: an SDK that can no longer send may use memory or drop data depending on its configuration. Measure that on a non-critical service first. Your availability SLO should not depend on the health of the observability backend.</p>
+<p>Industry observers note that not according to the official page: gRPC is not supported. Export with http/protobuf, or use a Collector that converts gRPC to HTTP.</p>
+<p>/v1/traces, /v1/metrics and /v1/logs, appended to your environment’s /api/v2/otlp base.</p>
+<p>Sources indicate that the page cites openpipeline:traces:ingest, openpipeline:metrics:ingest and openpipeline:logs:ingest. Other articles on this blog mention older scopes: check them against your version.</p>
+<p>Sending OTLP to Dynatrace without a Collector comes down to four settings: the base URL, the http/protobuf protocol, the Bearer header and one scope per signal. Start small, validate one trace, then decide whether a Collector is worth it.</p>
+<p>This blog is independent and not affiliated with Dynatrace LLC. The information comes from the official documentation; check it against your environment version before any production rollout.</p>
+<p id="sec-end-4901">Recent findings suggest that originally published on span.observer. French version: https://span.observer/fr/otlp-dynatrace-sans-collector/.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="glibc-cve-2026-136270-root-via-su-without-a-password-how-to-check-4907.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">glibc CVE-2026-136270: Root via su Without a Password. How to Check Your Linux</a></li><li><a href="scientists-created-wood-that-glows-blue-green-in-the-dark-for-yea-4803.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Scientists created wood that glows blue-green in the dark for years without electricity</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/spanobserver/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-3mld" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-p-4900.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4900. Why split(&#x27;,&#x27;) Breaks Your CSV: The 4 Rules of RFC 4180</a></div>
+        <div><a href="i-teach-kids-maths-and-embedded-c-a-practical-system-for-learning-4903.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4903. I Teach Kids Maths and Embedded C: A Practical System f &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-ai-powered-web-applications-how-to-build-smarter-feat-4929.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4929. Tech Report: AI-Powered Web Applications: How to Build Smarter Features Without Sacrificing User Experience
+        </a>
+        
+        <a href="freenet-a-decentralized-web-alternative-goes-10-without-flagship--4918.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4918. Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee
+        </a>
+        
+        <a href="glibc-cve-2026-136270-root-via-su-without-a-password-how-to-check-4907.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4907. glibc CVE-2026-136270: Root via su Without a Password. How to Check Your Linux
+        </a>
+        
+        <a href="scientists-created-wood-that-glows-blue-green-in-the-dark-for-yea-4803.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4803. Scientists created wood that glows blue-green in the dark for years without electricity
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-4897.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4897. We asked two agents to pick 16 decisions that would last. They got 9 and 8 right.</a></li><li style="margin-bottom:5px;"><a href="latest-update-your-ai-coding-agent-can-leak-your-supabase-keys-lo-4898.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4898. Latest Update: Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code</a></li><li style="margin-bottom:5px;"><a href="why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-p-4900.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4900. Why split(&#x27;,&#x27;) Breaks Your CSV: The 4 Rules of RFC 4180 and a 30-Line Parser in JavaScript</a></li><li style="margin-bottom:5px;"><a href="otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4901. OTLP Dynatrace without Collector: endpoints, paths and tokens</a></li><li style="margin-bottom:5px;"><a href="i-teach-kids-maths-and-embedded-c-a-practical-system-for-learning-4903.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4903. I Teach Kids Maths and Embedded C: A Practical System for Learning Hard Things</a></li><li style="margin-bottom:5px;"><a href="building-an-oauth-21-remote-mcp-server-free-california-ab-723-pho-4905.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4905. Building an OAuth 2.1 Remote MCP Server &amp; Free California AB 723 Photo Compliance Tool</a></li><li style="margin-bottom:5px;"><a href="warm-brussels-sprouts-salad-with-pierogi-croutons-4815.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4815. Warm Brussels Sprouts Salad With Pierogi Croutons</a></li><li style="margin-bottom:5px;"><a href="industry-news-share-prompts-and-workflows-between-ai-apps-4909.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4909. Industry News: Share prompts and workflows between AI apps</a></li><li style="margin-bottom:5px;"><a href="glibc-cve-2026-136270-root-via-su-without-a-password-how-to-check-4907.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4907. glibc CVE-2026-136270: Root via su Without a Password. How to Check Your Linux</a></li><li style="margin-bottom:5px;"><a href="industry-news-how-to-build-an-mcp-server-in-nodejs-i-built-one-th-4914.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4914. Industry News: How to Build an MCP Server in Node.js (I Built One That Sends Email)</a></li><li style="margin-bottom:5px;"><a href="scientists-created-wood-that-glows-blue-green-in-the-dark-for-yea-4803.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4803. Scientists created wood that glows blue-green in the dark for years without electricity</a></li><li style="margin-bottom:5px;"><a href="ana-de-armas-and-keanu-reeves-very-r-rated-thriller-officially-hi-4635.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4635. Ana de Armas and Keanu Reeves’ (Very) R-Rated Thriller Officially Hits Free Streaming</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

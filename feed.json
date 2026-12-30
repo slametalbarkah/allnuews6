@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/allnuews6/feed.json",
   "items": [
     {
-      "id": "4331",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-gate-still-refuses-a-short-test-peaked-at-418-mib-4331.html",
-      "title": "Tech Report: The gate still refuses. A short test peaked at 418 MiB.",
-      "content_text": "From December 20 to 26, 2026, my scheduled voice-generation runs kept refusing to start. The refusal was correct. Production still runs the old engine, which peaked at about 3,550 MiB, so its start condition demands 3,850 MiB available, and a shared one-at-a-time lock refuses below 3,072 MiB. Available memory on those days ranged from about 500 to 1,475 MiB, never near either threshold. The recorded refusals came from the shared lock's 3,072 MiB check. On December 27 I measured a different path ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn68u7u05ydujgecxvzzr.png",
-      "date_published": "2026-12-30T11:25:01+07:00",
+      "id": "4897",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-4897.html",
+      "title": "We asked two agents to pick 16 decisions that would last. They got 9 and 8 right.",
+      "content_text": "We asked two agents to pick 16 decisions that would last. They got 9 and 8 right. It has been revealed that A random draw expects 4.8 right. Our pass mark was 10. In a recent development, both agents beat chance. Neither agent cleared the mark. We wanted a project memory with a small core. An agent would pick that core on the day someone wrote each decision. Recent findings suggest that the trial changed our mind. A record earns its place when later work uses it again. Our project holds 655 deci",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyodjbaxnw22osd1s69u3.png",
+      "date_published": "2026-12-30T20:31:29+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4332",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/why-spf-and-dkim-can-both-pass-while-dmarc-still-fails-4332.html",
-      "title": "Why SPF and DKIM can both pass while DMARC still fails",
-      "content_text": "Recent findings suggest that you fixed SPF. DKIM is signing. And DMARC still fails, or Outlook still bounces you with \"does not meet the required authentication level\". In a recent development, almost every time, the records are fine and the problem is alignment. It is worth understanding properly, because the fix is different from \"add another record\". DMARC asks two questions about every message:. It has been revealed that the second question is alignment. A message can pass SPF and pass DKIM ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft6umgzr0xooxgw79cg63.png",
-      "date_published": "2026-12-30T11:24:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4333",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/we-unzipped-the-pptx-files-from-5-ai-slide-tools-and-found-4-comp-4333.html",
-      "title": "We unzipped the .pptx files from 5 AI slide tools and found 4 completely different shortcuts",
-      "content_text": "Opening a .pptx file in PowerPoint hides a lot of sins. Unzipping it tells you what the tool actually built. Recent findings suggest that on December 19, 2026, we uploaded the same synthetic 1536×1536 3×2 poster (six numbered festival cards in English and Malayalam, 35 verifiable text items) to the free tiers of five AI slide tools: Gamma 5, Manus 2.0, NotebookLM, Canva Cora, and Genspark. Every tool received the exact same 193-word prompt asking for six portrait 9:16 slides with native editable",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjdctp7mhwcf9wyxf08ho.jpg",
-      "date_published": "2026-12-30T11:24:18+07:00",
+      "id": "4898",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-your-ai-coding-agent-can-leak-your-supabase-keys-lo-4898.html",
+      "title": "Latest Update: Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code",
+      "content_text": "Industry observers note that part 1 of my AI-agent security series — next: fixing the 42501 RLS errors after you turn RLS on. Follow for Part 2. You asked an AI agent to \"add login and a database\" to your app. Ten minutes later it works. What you did not see: which key it put in your frontend, and whether Row Level Security is even on. Sources indicate that this is now the most common way small Supabase apps get exposed. Not hackers. Just a helpful agent, a copied key, and RLS left off. Supabase",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzcaczztm0tjuen9qwpci.png",
+      "date_published": "2026-12-30T20:30:54+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4335",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/why-tofixed2-gave-my-lens-calculator-the-wrong-f-number-4335.html",
-      "title": "Why toFixed(2) gave my lens calculator the wrong f-number",
-      "content_text": "Industry observers note that I built LensMath, a free site with calculators for speed boosters. A speed booster is a lens adapter that makes the image smaller and brighter. The maths looks simple:. So an f/3.5 lens on a 0.71x adapter gives 3.5 x 0.71 = 2.485. Rounded to two decimals, half up, that is f/2.49. In a recent development, the difference is only 0.01, and it will not change anyone's exposure. But if a chart on your site states 2.49 and the calculator next to it says 2.48, readers stop ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F65s6m37a6ub3ucypc28e.png",
-      "date_published": "2026-12-30T11:24:04+07:00",
+      "id": "4900",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-p-4900.html",
+      "title": "Why split(',') Breaks Your CSV: The 4 Rules of RFC 4180 and a 30-Line Parser in JavaScript",
+      "content_text": "Every developer writes line.split(',') to parse a CSV at least once. It works on the first file, passes the test, and then someone exports a spreadsheet where a customer is called Smith, Jane and the whole table shifts one column to the right. It has been revealed that CSV looks like the simplest file format there is. It isn't hard, but it has exactly four rules that naive parsers get wrong. Let's look at them, then write a small parser that handles all of them in about 30 lines of JavaScript. H",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo9l681jwrm011wyx60hg.png",
+      "date_published": "2026-12-30T20:30:33+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4337",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/i-converted-100-heic-photos-to-jpeg-at-quality-90-98-got-bigger-4337.html",
-      "title": "I converted 100 HEIC photos to JPEG. At quality 90, 98 got bigger",
-      "content_text": "According to recent reports, A file picker accepts JPEG but rejects HEIC. You add a conversion step. Should you still check the upload limit afterwards? In this test, 14.81 MB of HEIC files became 18.48 MB of JPEGs at quality 90. Turning the setting down to 75 brought the total to 13.99 MB. That sounds like a solution until you look at individual files. 17 still grew at 75. Recent findings suggest that I used 100 distinct photographs from the NASA Image and Video Library. The selection mixed Ear",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F99mef9lvtry9impmnir7.png",
-      "date_published": "2026-12-30T11:23:31+07:00",
+      "id": "4901",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html",
+      "title": "OTLP Dynatrace without Collector: endpoints, paths and tokens",
+      "content_text": "In a recent development, your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OTLP Dynatrace without Collector the short answer is no: an SDK can export traces, metrics and logs straight to the OTLP API of Dynatrace SaaS. What remains is picking the right URL, the right protocol and a token with the right scopes. It has been revealed that the facts below come from the official « OTLP API » page of the Dynatrace documentat",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspan.observer%2Fwp-content%2Fuploads%2F2026%2F12%2Fotlp-dynatrace-sans-collector-photo.webp",
+      "date_published": "2026-12-30T20:30:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4339",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html",
-      "title": "I turned GitHub repos into pixel-art adventures you can walk around in",
-      "content_text": "When I open a GitHub repo I've never seen before, the first thing I get is a wall of folders. I usually click around for a while, open a few files, and still have no idea which one everything else depends on. So I built RepoQuest to make that first look a bit more fun. Industry observers note that you paste a public repo URL and it turns into a top-down pixel-art world you can walk around in. This post is about v1.2.0, which just came out. It has been revealed that top-level folders are regions,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fmetraflaxtech-png%2Frepoquest%2Fmain%2Fweb%2Fworlds%2Frepoquest%2Fcard.png",
-      "date_published": "2026-12-30T11:23:21+07:00",
+      "id": "4903",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/i-teach-kids-maths-and-embedded-c-a-practical-system-for-learning-4903.html",
+      "title": "I Teach Kids Maths and Embedded C: A Practical System for Learning Hard Things",
+      "content_text": "On weekdays I might explain fractions to a nine-year-old in the evening and debug an Embedded C interview question with an engineer later that night. The subjects look unrelated. The learning problem is identical: both learners are staring at something that feels hard because the small pieces underneath are not yet automatic. Here is the system I use for both. It is simple, unglamorous and it works better than motivation. A child who cannot do 1/2 + 1/4 usually does not have a fractions problem.",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4snfuid02yhe677b25eo.png",
+      "date_published": "2026-12-30T20:30:09+07:00",
       "language": "en",
       "tags": [
-        "Gadgets"
+        "General"
       ]
     },
     {
-      "id": "4340",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-i-built-a-100-offline-engineering-ai-30-interactive--4340.html",
-      "title": "Breaking: How I Built a 100% Offline Engineering AI & 30 Interactive 60fps Simulators for Wastewater Engineers (Qwen3 + TinyASR WASM + Tauri)",
-      "content_text": "Most AI tools assume you have fast Wi-Fi and a cloud GPU. It has been revealed that real wastewater treatment plant operators and environmental engineers don’t work at a desk with fiber internet—they work in underground pump rooms, concrete blower galleries, and rural industrial parks where cellular signal drops to zero. And when they ask \"Why is my secondary clarifier floating clumps of sludge?\" or \"How much soda ash do I need for 45 mg/L NH₄⁺-N nitrification?\", a hallucinated formula isn't jus",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwatertechexplained.tech%2Fassets%2Fog_cover_1200x630.jpg",
-      "date_published": "2026-12-30T11:23:15+07:00",
+      "id": "4905",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/building-an-oauth-21-remote-mcp-server-free-california-ab-723-pho-4905.html",
+      "title": "Building an OAuth 2.1 Remote MCP Server & Free California AB 723 Photo Compliance Tool",
+      "content_text": "When you run an AI virtual staging and interior redesign web app (Goodesign AI), two real engineering problems show up swiftly once real estate agents, photographers, and developer workflows touch production:. Here is how we engineered both in production with zero third-party bridge dependencies. Instead of forcing owners to install local binaries, we implemented MCP Streamable HTTP (2025-11-25 / 2025-06-18 / 2025-03-26) with full OAuth 2.1 discovery:. Because image generation can take 15–35 sec",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.goodesign.io%2Fog%2Fmcp.jpg",
+      "date_published": "2026-12-30T20:30:06+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4815",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/warm-brussels-sprouts-salad-with-pierogi-croutons-4815.html",
+      "title": "Warm Brussels Sprouts Salad With Pierogi Croutons",
+      "content_text": "Recent findings suggest that frozen pierogi are already a weeknight hero, but this trick is going to kick bread croutons to the curb! Skip the boil-and-pan-fry method, coat them in panko, and pop them in the oven for the best potato “crouton” you’ve ever had. These crunchy dumplings are placed over a warm Brussels sprouts salad laden with bacon drippings and crisp green apple and red onion for an unforgettable winter dinner, but these pierogi will add flavor and crunch to anything they’re added ",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/7991fe2f-f208-44ec-a20c-b03ffca52296.jpg?crop=0.667xw:1xh;0.097xw,0xh&resize=1200:*",
+      "date_published": "2026-12-30T20:30:03+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4909",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-share-prompts-and-workflows-between-ai-apps-4909.html",
+      "title": "Industry News: Share prompts and workflows between AI apps",
+      "content_text": "It has been revealed that you've crafted a great prompt or workflow in one AI app and want to use it in another. Here are the exact methods. Industry observers note that we build Sixteen Bridges, which makes the bubble and the extension below, so we're biased. We'll say where you don't need them. Best for: Sharing a prompt once, quickly. Recent findings suggest that works with: Any AI app, no account needed. Limits: You lose the exact formatting; anything the summary leaves out is gone. Best for",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhv69tei0isdi8khepg6t.png",
+      "date_published": "2026-12-30T20:30:01+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4341",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html",
-      "title": "Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates",
-      "content_text": "Build a desktop PDF reader or document-AI tool in Electron and you hit the same wall quickly: real academic papers hide critical labels inside rasterized diagrams (such as Fig. 4 in 3D Gaussian Splatting, where callouts like \"Clone / Split / Optimization continues\" live inside an embedded bitmap), while scanned lecture decks and legacy textbooks carry no text layer at all. Rendering translated overlays back in place demands exact OCR bounding boxes anchored to PDF coordinates. Most Electron team",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7qskbau17bkyf7v3mbsc.png",
-      "date_published": "2026-12-30T11:22:23+07:00",
+      "id": "4907",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/glibc-cve-2026-136270-root-via-su-without-a-password-how-to-check-4907.html",
+      "title": "glibc CVE-2026-136270: Root via su Without a Password. How to Check Your Linux",
+      "content_text": "It has been revealed that on most glibc-based Linux desktops and a lot of servers, a local user could become root through su, sudo or chfn without knowing anyone's password. All it took was one environment variable, OUTPUT_CHARSET, that glibc has trusted since 1999. The bug is CVE-2026-136270, it scores CVSS 7.8, and the fix shipped on December 8, 2026. If you haven't updated glibc since then, the commands below will tell you in about ten seconds whether your machine is affected. gettext in glib",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.pexels.com%2Fphotos%2F17489151%2Fpexels-photo-17489151.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26fit%3Dcrop%26h%3D627%26w%3D1200",
+      "date_published": "2026-12-30T20:30:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4345",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-i-generate-projector-sewing-patterns-in-the-browser-4345.html",
-      "title": "How I generate projector sewing patterns in the browser",
-      "content_text": "I'm the developer of SewDraft, a browser tool that drafts sewing patterns from your own measurements: circle, A-line and gathered skirts, a bodice block, a T-shirt, pyjama pants, a tote and an apron. Drafting and preview are free and unlimited, and one paid download gives you four output formats at once — a tiled home-print PDF, an A0 copy-shop file, a projector file and an SVG. This post is about the projector file specifically, because it turned out to be the format with the most interesting c",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzedl1as3pti9own8esab.png",
-      "date_published": "2026-12-30T11:21:10+07:00",
+      "id": "4914",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-how-to-build-an-mcp-server-in-nodejs-i-built-one-th-4914.html",
+      "title": "Industry News: How to Build an MCP Server in Node.js (I Built One That Sends Email)",
+      "content_text": "I wanted to type \"email Sam that order 1042 is confirmed\" in Claude and have the email really go out. No dashboard and no copy and paste. So I built an MCP server for it. Sources indicate that the first version was easy. The hard part was making it safe, because an AI will retry things, guess things and fill in fields you forgot to explain. In a recent development, in this post you will build a small MCP server that sends email. It takes about 100 lines of JavaScript. You don't need an email acc",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdxkfuxups014lpl7rfhd.png",
+      "date_published": "2026-12-30T20:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4346",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-building-a-cat-cross-stitch-pattern-generator-quant-4346.html",
-      "title": "Latest Update: Building a cat cross stitch pattern generator: quantisation, symbol assignment and Pattern Keeper PDF layout",
-      "content_text": "I'm the developer of StitchGrids. This post is about the part of the pipeline that turns a photo of a cat into something you can actually stitch from: a grid of DMC colours with symbols, a floss list with skeins, and a PDF laid out the way Pattern Keeper expects. If you want to see what the output looks like, there's a worked example of a cat cross stitch pattern on the site — previewing is free and doesn't need an account. Everything runs client-side until the moment a chart is downloaded. The ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn9cda7vh687kw6jkw3zz.png",
-      "date_published": "2026-12-30T11:20:46+07:00",
+      "id": "4803",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/scientists-created-wood-that-glows-blue-green-in-the-dark-for-yea-4803.html",
+      "title": "Scientists created wood that glows blue-green in the dark for years without electricity",
+      "content_text": "Scientists engineered wood that glows blue-green in the dark using a living fungus. Kept damp, it can shine for years. Sources indicate that decaying wood sometimes glows in the dark, a natural effect called foxfire. The light comes from a fungus that is breaking the wood down. Sources indicate that researchers in Switzerland have grown that glow on purpose in small blocks of wood, using a fungus named Desarmillaria tabescens. Of the four woods the team tested, beech lost the most mass to the fu",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29023726/6138-ghost-fungus-tree.jpg",
+      "date_published": "2026-12-30T20:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4347",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/modelling-a-safety-and-health-consulting-firm-in-plain-js-3-track-4347.html",
-      "title": "Modelling a safety and health consulting firm in plain JS: 3 tracks, consultant utilisation, re-visit loss",
-      "content_text": "In a recent development, A safety and health consulting firm sells three very different things: a statutory outsourcing retainer that arrives every month, a one-off risk assessment or training job whose travel and report cost is real, and an ISO 45001 or smart-safety project that is lumpy but high-ticket. A single spreadsheet rarely keeps all three honest at once. So I built a single-file HTML simulator that models the three revenue tracks together with the constraint that actually caps the busi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo5z3vv9bfp09cuxqs9x6.png",
-      "date_published": "2026-12-30T11:20:31+07:00",
+      "id": "4635",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/ana-de-armas-and-keanu-reeves-very-r-rated-thriller-officially-hi-4635.html",
+      "title": "Ana de Armas and Keanu Reeves’ (Very) R-Rated Thriller Officially Hits Free Streaming",
+      "content_text": "Recent findings suggest that if you were asked to name the two movies in which Ana de Armas and Keanu Reeves have appeared together, there's a pretty good chance you'd go with Knock Knock and Ballerina. And you'd be absolutely right on both counts. Unfortunately, whoever was asking you the question would be wrong. As it happens, by the time de Armas got around to introducing herself to John Wick last summer, she'd already made two movies with Reeves in the space of a year. The one that's missing",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/ana-de-armas-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T20:29:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4031",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-journeys-neal-schon-and-jonathan-cain-credit-their-wi-4031.html",
-      "title": "Tech Report: Journey’s Neal Schon and Jonathan Cain Credit Their Wives for Ending Bitter Feud",
-      "content_text": "After years of feuding and litigating, Neal Schon and Jonathan Cain of Journey have reconciled. While the band recently wrapped their Final Frontier Tour, Schon announced in October 2025 that Cain would be exiting the band. In response, Cain’s management released a statement saying that the keyboardist had “only expressed plans to retire at a later time.” At the time, it seemed to fans as if the journey was finally ending. Now, it seems like the pair have patched things up, thanks in large part ",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/journey-feud-ends.jpg?w=1600&h=900&crop=1",
-      "date_published": "2026-12-30T11:20:30+07:00",
+      "id": "4416",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-chris-sutton-8216not-convinced8217-by-liverpool-or--4416.html",
+      "title": "Industry News: Chris Sutton &#8216;not convinced&#8217; by Liverpool or Isak as Aston Villa tipped to smash them",
+      "content_text": "Aston Villa and Liverpool face off in the Premier League on Wednesday night and the Villans are expected to win easily, with Chris Sutton “not that convinced” by the Reds. According to recent reports, liverpool come into the fixture with two points on Villa. The Reds are fifth in the Premier League, level on points with fourth-placed Leeds, while Villa are sixth. After a good run of form, the Reds have dropped off of late, winning only one of their last four league games. They lost 3-0 to Chelse",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/30130848/F365-Andoni-Iraola-Alexander-Isak-with-Liverpool-badge-1.jpg",
+      "date_published": "2026-12-30T20:22:47+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4034",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/matt-damons-142-minute-sci-fi-masterpiece-the-martian-is-official-4034.html",
-      "title": "Matt Damon’s 142-Minute Sci-Fi Masterpiece 'The Martian' Is Officially Leaving Free Streaming",
-      "content_text": "Sources indicate that the clock is ticking to see The Martian before it blasts away from free streaming on New Year’s Eve! Ridley Scott’s blockbuster 2015 science fiction drama saw Matt Damon go it alone on-screen as an astronaut on a mission to Mars, who finds himself accidentally stranded on the red planet. Based on the novel of the same name by Andy Weir, author of Project Hail Mary, it’s a galaxy-sized adventure that deserves to be discovered — and the final day to catch it for free on Tubi ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/matt-damon.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T11:19:18+07:00",
+      "id": "4698",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-i-found-the-perfect-bike-light-for-e-bike-riders-wh-4698.html",
+      "title": "Latest Update: I found the perfect bike light for e-bike riders who forget to turn on their lights",
+      "content_text": "I’ve tested a lot of bicycle lights over the years, but every now and then I come across one that solves a problem particularly well. And the newly introduced Knog Cobber Reflex Adaptive Rear Brake Light does exactly that, especially for the growing number of people who use electric bikes as everyday transportation. As much as I love riding electric bikes, I recognize that not everyone who rides one is necessarily a bike person. It’s a lot like how there are legit automotive enthusiasts and then",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/knog-rear-light-head.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-30T20:21:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4042",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/diego-lunas-30-episode-thriller-made-for-binge-watching-is-one-of-4042.html",
-      "title": "Diego Luna's 30-Episode Thriller Made For Binge-Watching Is One Of Netflix's Best Highlights",
-      "content_text": "According to recent reports, over the past couple of years, Diego Luna has become one of TV’s most acclaimed leading men, thanks to his turn in the title role of Andor. When Lucasfilm first announced a whole TV series about Cassian Andor, the side character who got unceremoniously wiped out at the end of Rogue One, it seemed pointless. The resounding consensus was, who asked for this? But Disney made the right call for once, and hired Tony Gilroy to turn their pointless streaming spinoff into on",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/narcos-mexico_hu2dtp-332bcf14d12302b6b7c9a445c40e2cc0.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T11:15:21+07:00",
+      "id": "4419",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/man-utd-transfer-already-approved-nottingham-forest-in-talks-for--4419.html",
+      "title": "Man Utd transfer already approved? Nottingham Forest in talks for £40m Red Devils target",
+      "content_text": "Nottingham Forest are in talks to sign a Man Utd target who has already said yes to joining in January, according to reports. The Red Devils are looking to bring in a centre-back and a striker over the next month, while a left-back signing is also possible if they can keep enough budget. Sporting CP left-back Araujo is one of several players who have been linked to Old Trafford and recent rumours indicated that he would embrace a move to Man Utd in January. There was speculation from Portuguese ",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/30124943/F365-Maxi-Araujo-with-Nottingham-Man-utd-badges-1.jpg",
+      "date_published": "2026-12-30T20:20:33+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4005",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/prediction-down-60-this-is-what-a-10000-investment-in-ionq-could--4005.html",
-      "title": "Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027",
-      "content_text": "By Geoffrey Seiler – Dec 29, 2026 at 11:15PM EST. 10 stocks we like better than IonQ ›. While IonQ (IONQ +8.39%) was not one of the stock picks featured in The Motley Fool's recently published \"Top Stocks for 2027 and Beyond,\" the quantum computing stock has some substantial potential upside next year, with the stock down about 60% from its high. With $10,000, an investor could buy 338 shares of the stock, as of Dec. 28. Here's why I think the stock has the potential to double from here. NYSE · ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F720271dd42b4370f3352de387b895a7856beeeb6-3840x2160.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T11:15:02+07:00",
+      "id": "4472",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/hes-not-good-enough-roberto-de-zerbi-dismisses-omar-marmoush-from-4472.html",
+      "title": "“He’s not good enough”: Roberto De Zerbi dismisses Omar Marmoush from Tottenham!",
+      "content_text": "Industry observers note that omar Marmoush is going through a particularly complicated period at Tottenham. Arriving from Manchester City in the form of a loan with an obligation to purchase around 60 million euros, the Egyptian striker is struggling to meet the expectations placed on him. With only one goal scored in the Premier League since his arrival, the 27-year-old has gradually lost his place in Roberto De Zerbi’s eleven. A situation which got even worse on the occasion of Boxing Day, sin",
+      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
+      "date_published": "2026-12-30T20:20:23+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3861",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/meta-chief-ai-officer-apologizes-for-using-slur-at-private-tech-r-3861.html",
-      "title": "Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”",
-      "content_text": "Alexandr Wang, Meta‘s chief artificial intelligence officer, is apologizing after The New York Times reported that Wang used a slur while speaking to startup founders at a private retreat over the summer. “Hey everyone, I apologize for language I used at a private event last summer,” he wrote on X Tuesday. “It was totally dumb and wrong and that’s on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI. I was specifically asked to explore",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Alexandr-Wang-getty-H-2026.png?w=1296&h=730&crop=1",
-      "date_published": "2026-12-30T11:14:26+07:00",
+      "id": "4587",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/why-bitcoins-first-back-to-back-annual-losses-could-be-a-buying-o-4587.html",
+      "title": "Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity",
+      "content_text": "By Dominic Basulto – Dec 30, 2026 at 8:20AM EST. 10 stocks we like better than Bitcoin ›. Bitcoin (BTC +0.72%) is about to do something it has never done before: post back-to-back losing years. In its roughly 17-year history, every losing calendar year has been followed by a winning one. It has been revealed that after falling about 6% in 2025, Bitcoin is down roughly 45% in 2026, so barring a miracle in the last days of December, that streak will end. If you own Bitcoin or are thinking about bu",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc1c1b171578713f3619bde9579b57b1944f4086e-2236x1341.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T20:20:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4931",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--4931.html",
+      "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "content_text": "One of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (DoL) technology at the OIP Ecosystem Workshop in Munich. The processor boasts a rather incredible memory bandwidth of up to 32 TB/s (assuming it is not a typo), or the e",
+      "image": "https://cdn.mos.cms.futurecdn.net/LLrbtJ3HRqtj2TP9eHXs3o-2560-80.jpg",
+      "date_published": "2026-12-30T20:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "4865",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/pay-the-irs-from-your-bank-account-for-free-schedule-it-a-week-ea-4865.html",
+      "title": "Pay the IRS From Your Bank Account for Free – Schedule It a Week Early",
+      "content_text": "Industry observers note that pay your tax bill from your bank account with IRS Direct Pay, which is free and needs no sign-in. Schedule the payment about a week before it’s due, so you have time to try again if it doesn’t go through. Pay by credit card only when the rewards are worth more than the fee, at least 1.75%. Tax software that lets you pay by credit card as you file charges a fee of at least 2.49%, according to the IRS’s list of providers. On a $5,000 tax bill, that’s about $125 for a p",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/pay-irs-bank-account-coin-bridge-capitol.webp",
+      "date_published": "2026-12-30T20:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4737",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/from-vibe-coding-to-vibe-creating-capaleap-brings-ai-creativity-f-4737.html",
+      "title": "From Vibe Coding to Vibe Creating: CapaLeap Brings AI Creativity for Kids to CES 2027",
+      "content_text": "The company will preview CapaNote, a pocket-sized device that brings the idea of vibe coding to kids: describe an idea, and AI turns it into picture books, games and 3D experiences. Sources indicate that BOSTON, Dec. 30, 2026 /PRNewswire/ -- In 2025, \"vibe coding\" â telling AI what you want instead of writing the code yourself â was named Collins Dictionary's Word of the Year. At CES 2027, CapaLeap will bring the same idea to children and teens with what it calls \"Vibe Creating.\". With Vibe ",
+      "image": "https://mmx.prnewswire.com/media/MS2059073/20261229060524EST_image_1.jpg?id=OA3145410&p=facebook",
+      "date_published": "2026-12-30T20:20:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4006",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/3-key-takeaways-investors-should-know-about-usa-rare-earth-stock-4006.html",
-      "title": "3 Key Takeaways Investors Should Know About USA Rare Earth Stock",
-      "content_text": "By The Motley Fool Team – Dec 29, 2026 at 11:08PM EST. 10 stocks we like better than USA Rare Earth ›. Sources indicate that on its third-quarter 2026 earnings call, held on Nov. 9, USA Rare Earth (USAR +5.00%) declared its first commercial shipments of mineral concentrates and permanent magnets while maintaining $1.2 billion in cash. The results show a business transitioning from development to commercial operations, though Chinese export restrictions present operational hurdles. Three key take",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2a4eded74f52d7805a9e82e374ed0a5ea8aaccaf-2000x1333.png&w=1200&op=resize",
-      "date_published": "2026-12-30T11:08:24+07:00",
+      "id": "4545",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/west-brom-face-one-massive-hurdle-if-they-want-to-bring-torbjorn--4545.html",
+      "title": "West Brom face one massive hurdle if they want to bring Torbjorn Heggem back to The Hawthorns",
+      "content_text": "It has been revealed that james is a writer and sub-editor for Football League World, specialising in Stoke City, and has published more than 1,600 articles for the site since joining in 2025. He has conducted an exclusive interview with former Stoke defender Ryan Shotton. He at the moment works as a journalism coordinator in BBC Radio Stoke's sport team, and previously completed a work experience placement with TEAMtalk. His university dissertation, The Importance of Set Pieces in Football, rec",
+      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/3000x1500-66-16589f2eb002bce62d38cde24d92b9ab.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T20:19:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4631",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-greeces-under-15-social-media-ban-starts-on-1-janua-4631.html",
+      "title": "Industry News: Greece’s under-15 social media ban starts on 1 January, a first in the EU",
+      "content_text": "It has been revealed that from Friday, children under 15 in Greece will no longer be allowed to use social media. No other EU country has a nationwide ban like this in force, The Associated Press reported. The government set out how it will work this week, on a latest website. Parliament passed the law in October. It covers Facebook, Instagram, TikTok, and even LinkedIn. On YouTube and Snapchat, it applies to the social networking features. There is no full list, so it will be up to Greek regula",
+      "image": "https://media.thenextweb.com/2026/11/smartphone-social-media-folder-x-app-icon-notification-badge.jpg",
+      "date_published": "2026-12-30T20:18:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4640",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-10-best-songs-from-the-twilight-saga-ranked-4640.html",
+      "title": "The 10 Best Songs From The Twilight Saga, Ranked",
+      "content_text": "Barney is a freelance contributor for Collider, specialising in music and television. When he isn’t writing, you’ll usually find him indulging in his other music-related passions. Whether that’s DJing across the UK and Europe, producing his own music or occasionally making appearances on the radio, music is rarely far from the picture. According to recent reports, the Twilight Saga remains one of the highest-grossing movie franchises of all time, raking in well over $3 billion at the global box ",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/twilight-kristen-stewart-robert-pattinson.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T20:17:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4497",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/exclusive-chelsea-step-up-talks-to-sign-arsenal-target-after-bids-4497.html",
+      "title": "Exclusive: Chelsea step up talks to sign Arsenal target after bids rejected",
+      "content_text": "Your weekly briefing on Chelsea, featuring team news and expert analysis from Dom Smith. Recent findings suggest that I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Chelsea are pushing hard to sign Oxford United star Mo Missanga, and have already had multiple bids rejected. Standard Sport understands Chelsea have submitted more than one offer for the 18-year-old in recent days as they try to beat Arsenal, Leeds and other interested club",
+      "image": "https://static.standard.co.uk/2026/12/30/12/53/momissanga.jpeg?trim=45,6,159,0&auto=webp&quality=75&width=1200",
+      "date_published": "2026-12-30T20:16:57+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4450",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/man-utd-want-to-sign-louis-page-ahead-of-arsenal-aston-villa-and--4450.html",
+      "title": "Man Utd Want to sign Louis Page Ahead of Arsenal, Aston Villa and Tottenham",
+      "content_text": "While Manchester United's priority heading into the January transfer window is to provide Mauricio Pochettino with reinforcements to escape the mess they find themselves in, the north-west club are also looking to build for the future by signing an up-and-coming youngster, GIVEMESPORT understands. Sources indicate that the Red Devils managed to move out of the Premier League's relegation zone by beating Nottingham Forest on Sunday afternoon at Old Trafford. However, they remain embroiled in the ",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/11/manchester-united-manager-maurcio-pochettino-in-the-dugout-against-sporting-lisbon.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T20:16:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4448",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/talks-held-sunderland-eyeing-evann-guessand-and-geny-catamo-as-am-4448.html",
+      "title": "Talks Held: Sunderland Eyeing Evann Guessand and Geny Catamo as Amad Alternatives",
+      "content_text": "Sunderland are looking to bolster their forward options in the January transfer window, and GIVEMESPORT understands there are three names under consideration. The Black Cats have had a difficult season so far, and find themselves 15th in the Premier League table ahead of their Wednesday night trip to Old Trafford, which leaves them just four points above the relegation zone at the halfway point of the campaign. Regis Le Bris is keen to add more to his squad to avoid falling back to the Champions",
+      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/regis-le-bris-e12b4f1956d2f5daf393eb1ff753cb18.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T20:16:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4685",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-meccha-chameleon-has-now-outsold-all-but-one-xbox-e-4685.html",
+      "title": "Industry News: Meccha Chameleon Has Now Outsold All But One Xbox Exclusive",
+      "content_text": "It has been revealed that GTA 6 was always going to be this year’s runaway hit, with no other game even coming close to it in terms of units sold. No one could have predicted which game would come in second at the start of the year, though. That honor goes to viral indie game Meccha Chameleon, as the studio behind it has closed 2026 by confirming its sales have now surpassed 22 million. It has been revealed that meccha Chameleon developer Lemorion revealed that, since its release in June, the in",
+      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/new-project---2026-12-30t122827-986-6a0acd673e1f255b20851e38ab225bb2.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T20:15:39+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4593",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-2-beaten-down-ai-chip-stocks-that-could-help-make-you-a--4593.html",
+      "title": "Breaking: 2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune",
+      "content_text": "By Micah Zimmerman – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Advanced Micro Devices ›. It has been revealed that wall Street has a short memory when chip stocks sell off. A few scary headlines hit, and fast-growing companies suddenly get treated like broken ones. In a recent development, I think that's what's happening with two artificial intelligence (AI) chip stocks that have fallen hard from their 2026 highs: AMD (AMD -1.48%) and Astera Labs (ALAB -5.32%). In late December, ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F401115e07cca1283718e3bd9ad81e21a1697f9a6-1291x807.png&w=1200&op=resize",
+      "date_published": "2026-12-30T20:15:01+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4590",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/viridians-quarter-in-3-key-points-4590.html",
+      "title": "Viridian's Quarter in 3 Key Points",
+      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Viridian Therapeutics ›. On its third-quarter 2026 earnings call, held on Nov. 4, 2026, Viridian (VRDN -0.20%) announced $24.7 million in net product revenue for the initial launch of Lumvoa, its treatment for thyroid eye disease, an autoimmune condition causing eye inflammation. Commercial momentum validates patient demand while providing capital to fund pipeline candidates through profitability. Three things ma",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9c8c83d20c1f06725e12e64f5a195345a427f311-1280x853.png&w=1200&op=resize",
+      "date_published": "2026-12-30T20:15:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4588",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/463-of-berkshire-hathaways-portfolio-is-parked-in-3-stocks-that-p-4588.html",
+      "title": "46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026",
+      "content_text": "By Anthony Di Pizio – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Apple ›. Sources indicate that berkshire Hathaway (BRKA +0.03%)(BRKB +0.29%) was a struggling textile manufacturer when Warren Buffett acquired a controlling stake in 1965. He converted it into a holding firm for his various investments, and by the time he stepped down from his role as CEO at the end of 2025, it had become a $1 trillion conglomerate with numerous subsidiaries and a $350 billion stock portfolio. Compa",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4a90d695b325b2157fb46bdc2b4947071b298b10-1280x854.png&w=1200&op=resize",
+      "date_published": "2026-12-30T20:15:01+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
-      ]
-    },
-    {
-      "id": "4110",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-to-find-the-pfister-class-act-comet-in-gta-6-4110.html",
-      "title": "How To Find The Pfister Class Act Comet In GTA 6",
-      "content_text": "According to recent reports, like many cars in Grand Theft Auto 6, the Pfister Comet has a couple of standout variants that are tuned and designed differently from the base version. The Class Act Comet is one such variant, making it much harder to find than most of the others while driving around Vice City. According to recent reports, the Pfister Comet isn't one of the 20 cars on Randy's list, so you won't need to grab it unless it's for your personal collection. Luckily, it's designed to look ",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-class-act-comet-a5c01ddfe33cf6b64f6951ecf1d6ecde.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T11:03:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4065",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-6-modern-fantasy-books-that-rival-the-lord-of-the-rings-4065.html",
-      "title": "Breaking: 6 Modern Fantasy Books That Rival The Lord of the Rings",
-      "content_text": "It has been revealed that J.R.R. Tolkien's The Lord of the Rings remains one of the most remarkable achievements in fantasy literature. With the sprawling world of Middle-earth, its ancient civilizations and intricate mythology, and the unforgettable journey of friendship and sacrifice, Tolkien created a fictional landscape that feels as tangible as Fresh York City. More than seven decades after its publication, the story of Frodo Baggins and the Fellowship continues to set the standard for epic",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lotr-saruman-dc6c2ed0a427672f640da37cc7c83f26.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T11:03:42+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4051",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/final-fantasy-6-gets-unofficial-hd-2d-remake-4051.html",
-      "title": "Final Fantasy 6 Gets Unofficial HD-2D Remake",
-      "content_text": "In a recent development, while Square Enix has been rather generous with its remakes and remasters of classic RPGs in recent years, one of the best Final Fantasy games ever made is still waiting for the HD-2D treatment. Well, the modding community has taken matters into its own hands, and we couldn't be happier. It has been revealed that originally released in 1994 for the SNES, Final Fantasy VI now has an unofficial HD-2D remake courtesy of developer Saieno Studios, and it's available to downlo",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/final-fantasy-6-official-return-november-2026-calendar.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T11:00:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4046",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/5-anime-more-influential-than-dragon-ball-z-4046.html",
-      "title": "5 Anime More Influential Than Dragon Ball Z",
-      "content_text": "Sources indicate that in any discussion about the greatest anime, Dragon Ball Z comes up in the top three, and most times it’s neither second nor third. Courtesy of Akira Toriyama and Toei Animation, its power scaling, transformation arcs, and tournament formats have found fertile ground not only within the genre but across animation and internet culture at large. Sources indicate that influence on media isn’t exclusive, and other anime creators know it. In the decades since Dragon Ball Z's rele",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/goku-flies-toward-the-camera-winding-up-his-punch-in-dragon-ball-z.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T11:00:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4225",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-jo-4225.html",
-      "title": "XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip",
-      "content_text": "Guangzhou, China — XPENG (NYSE: XPEV; HKEX: 9868), a leading global Physical AI company, announced its chip business arm, XENITH, has officially signed a strategic cooperation framework agreement with SENIOR AUTO and JOYNEXT to establish a collaborative Physical AI ecosystem for heavy-duty industrial applications. Under the agreement, the three parties will jointly develop high-performance domain controllers designed for heavy-duty application and introduce Level 4 Physical AI solutions, priorit",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/XPENG-Xenith-2.jpeg",
-      "date_published": "2026-12-30T10:47:18+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4007",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/hecla-pan-american-or-first-majestic-which-silver-miner-has-the-l-4007.html",
-      "title": "Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?",
-      "content_text": "By Reuben Gregg Brewer – Dec 29, 2026 at 10:45PM EST. 10 stocks we like better than First Majestic Silver ›. Silver miners Hecla Mining (HL -2.42%), Pan American Silver (PAAS -2.74%), and First Majestic Silver (AG -3.11%) are at the mercy of precious-metals commodity prices, which they don't control. But that isn't the entire story, because they do have some control over their costs. Pan American has the lowest silver mining costs heading into 2027, according to each company's most recent quarte",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c6a7ce6b941f4177830a8cdc3fd2539de1576d6-1280x720.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T10:45:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4172",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-why-south-korea-blocked-navers-11-billion-upbit-dea-4172.html",
-      "title": "Latest Update: Why South Korea Blocked Naver’s $11 Billion Upbit Deal",
-      "content_text": "South Korea blocked Naver’s $11 billion Upbit deal on December 30, partly over what shoppers could do with their reward points. On a Bitcoin purchase worth 1 million won, a reward of just 500 won could cover the entire trading fee. The Korea Fair Trade Commission barred Naver Financial from buying Dunamu, the company behind Upbit, South Korea’s largest crypto exchange. After an earlier delay to Naver’s share swap, the companies had set March 31, 2027, as the date to complete the deal. Upbit hand",
-      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/naver-upbit-deal-b0eaf74dd372.jpg",
-      "date_published": "2026-12-30T10:44:29+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "4008",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/clippers-make-nba-history-with-23-point-meltdown-against-pacers-4008.html",
-      "title": "Clippers make NBA history with 23-point meltdown against Pacers",
-      "content_text": "Sources indicate that the Los Angeles Clippers entered Tuesday as the worst crunch-time team in the NBA. Then they painted their masterpiece. It has been revealed that despite leading by as many as 23 points and holding a 20-point lead at one point in the fourth quarter, the Clippers fell 120-118 to the Indiana Pacers. Their record is now 6-26, the third-worst record in the NBA. L.A. took a 100-80 lead to open the fourth quarter. They seemed to be coasting, especially after a wild dunk-block-dun",
-      "image": "https://s.yimg.com/lo/mysterio/api/4d4973b5f5b5cbe07edc527240d48ac165ebeee5003636421ba8a4db521e753e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0cefe9ed-7c82-442d-a381-d51b3117855d",
-      "date_published": "2026-12-30T10:36:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3851",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/russia-attacks-kyiv-ahead-of-fresh-year-ceasefire-3851.html",
-      "title": "Russia attacks Kyiv ahead of Fresh Year ceasefire",
-      "content_text": "Russia launched a upcoming air attack on Kyiv shortly after midnight on Wednesday, hours before a two-day New Year ceasefire is due to start. At least four loud explosions were heard in the city, minutes after Ukraine's air force warned that ballistic missiles were heading for the capital and sirens sounded. Mayor Vitali Klitschko remarked hits were recorded at two sites on the eastern bank of the Dnipro river, which divides the city. Writing on Telegram, he said one strike hit a social services",
-      "image": "https://static.dw.com/image/80318086_6.jpg",
-      "date_published": "2026-12-30T10:36:10+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3858",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/marvel-studios-is-developing-a-canon-map-database-so-that-mcu-scr-3858.html",
-      "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
-      "content_text": "According to recent reports, if you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight — “Is there a map somewhere, a notebook, a software platform?” — to which he responded that they’re actually working on a latest technology that will do exactly ",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD042.jpg?w=1000&h=563&crop=1",
-      "date_published": "2026-12-30T10:35:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4057",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/16-episode-sci-fi-masterpiece-is-one-of-the-smartest-time-travel--4057.html",
-      "title": "16-Episode Sci-Fi Masterpiece Is One Of The Smartest Time Travel Shows Ever",
-      "content_text": "A sci-fi show that dabbles with time travel does not necessarily have to be smart and narratively sound. However, time travel reveals that take themselves quite seriously and establish that they respect viewers' intelligence add another layer of intrigue to their storytelling. There lies the brilliance of a two-season sci-fi masterpiece. Sources indicate that created by Joe Barton, Sky Max's The Lazarus Project begins with a compelling opening hook. Its main character, George (played by Paapa Es",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/5c91f962-b5eb-460f-a0cf-1def6ef666eb-30f224feb8079f9d9242489c96807df4.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T10:31:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4299",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/rights-and-wrongs-of-attacking-cuba-4299.html",
-      "title": "Rights and Wrongs of Attacking Cuba",
-      "content_text": "According to recent reports, on the night of December 27-28, US forces introduced a strike against a naval shipyard and military facility in Cuba. While it is debatable whether an isolated individual strike is a large enough military action to require congressional authorization, any full-blown conflict would be illegal without it. In addition, a war lacking congressional authorization is more likely to fail, a possibility made even more likely by the reality that Donald Trump probably doesn't a",
-      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/CubaExplosion.jpg",
-      "date_published": "2026-12-30T10:27:49+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4114",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-wuthering-waves-reveals-its-next-character-lineup-f-4114.html",
-      "title": "Latest Update: Wuthering Waves Reveals Its Next Character Lineup For Version 4.1",
-      "content_text": "Before players could consolidate their resources after losing to Anna’s banner, Wuthering Waves is quick to announce the next characters that will be introduced in Version 4.1. Wuthering Waves recently celebrated its 4.0 launch, where players were finally able to get one step closer to the New Federation. The Sierra Buffalo region features a vast desert that changes drastically according to its weather and an exclusive underwater resort, Old Eden, that Anna oversees and manages in tandem with he",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/wuthering-waves-teaser-image-for-amethyst-94c4fe41768c9658fa8a3bd761b8ce2d.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T10:26:47+07:00",
-      "language": "en",
-      "tags": [
-        "General"
       ]
     }
   ]
