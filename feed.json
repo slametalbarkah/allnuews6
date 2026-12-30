@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnuews6/feed.json",
   "items": [
     {
-      "id": "3817",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-airpods-pro-3-bug-reportedly-eats-through-over-120g-3817.html",
-      "title": "Industry News: AirPods Pro 3 bug reportedly eats through over 120GB of iPhone storage",
-      "content_text": "Apple’s AirPods Pro 3 are reportedly affected by a firmware bug that causes connected iPhones to repeatedly download enhancement files, consuming massive amounts of storage space. The problem stems from a malformed entry in Apple’s firmware catalog, which causes iPhones to incorrectly identify an available firmware update for the wireless earbuds. While not every AirPods Pro 3 owner appears to be affected, some users have reported losing dozens of gigabytes of available storage as the files cont",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/09/09/AirpodsPro3.jpg",
-      "date_published": "2026-12-30T02:34:58+07:00",
+      "id": "4331",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-gate-still-refuses-a-short-test-peaked-at-418-mib-4331.html",
+      "title": "Tech Report: The gate still refuses. A short test peaked at 418 MiB.",
+      "content_text": "From December 20 to 26, 2026, my scheduled voice-generation runs kept refusing to start. The refusal was correct. Production still runs the old engine, which peaked at about 3,550 MiB, so its start condition demands 3,850 MiB available, and a shared one-at-a-time lock refuses below 3,072 MiB. Available memory on those days ranged from about 500 to 1,475 MiB, never near either threshold. The recorded refusals came from the shared lock's 3,072 MiB check. On December 27 I measured a different path ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn68u7u05ydujgecxvzzr.png",
+      "date_published": "2026-12-30T11:25:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4332",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/why-spf-and-dkim-can-both-pass-while-dmarc-still-fails-4332.html",
+      "title": "Why SPF and DKIM can both pass while DMARC still fails",
+      "content_text": "Recent findings suggest that you fixed SPF. DKIM is signing. And DMARC still fails, or Outlook still bounces you with \"does not meet the required authentication level\". In a recent development, almost every time, the records are fine and the problem is alignment. It is worth understanding properly, because the fix is different from \"add another record\". DMARC asks two questions about every message:. It has been revealed that the second question is alignment. A message can pass SPF and pass DKIM ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft6umgzr0xooxgw79cg63.png",
+      "date_published": "2026-12-30T11:24:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4333",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/we-unzipped-the-pptx-files-from-5-ai-slide-tools-and-found-4-comp-4333.html",
+      "title": "We unzipped the .pptx files from 5 AI slide tools and found 4 completely different shortcuts",
+      "content_text": "Opening a .pptx file in PowerPoint hides a lot of sins. Unzipping it tells you what the tool actually built. Recent findings suggest that on December 19, 2026, we uploaded the same synthetic 1536×1536 3×2 poster (six numbered festival cards in English and Malayalam, 35 verifiable text items) to the free tiers of five AI slide tools: Gamma 5, Manus 2.0, NotebookLM, Canva Cora, and Genspark. Every tool received the exact same 193-word prompt asking for six portrait 9:16 slides with native editable",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjdctp7mhwcf9wyxf08ho.jpg",
+      "date_published": "2026-12-30T11:24:18+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4335",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/why-tofixed2-gave-my-lens-calculator-the-wrong-f-number-4335.html",
+      "title": "Why toFixed(2) gave my lens calculator the wrong f-number",
+      "content_text": "Industry observers note that I built LensMath, a free site with calculators for speed boosters. A speed booster is a lens adapter that makes the image smaller and brighter. The maths looks simple:. So an f/3.5 lens on a 0.71x adapter gives 3.5 x 0.71 = 2.485. Rounded to two decimals, half up, that is f/2.49. In a recent development, the difference is only 0.01, and it will not change anyone's exposure. But if a chart on your site states 2.49 and the calculator next to it says 2.48, readers stop ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F65s6m37a6ub3ucypc28e.png",
+      "date_published": "2026-12-30T11:24:04+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4337",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/i-converted-100-heic-photos-to-jpeg-at-quality-90-98-got-bigger-4337.html",
+      "title": "I converted 100 HEIC photos to JPEG. At quality 90, 98 got bigger",
+      "content_text": "According to recent reports, A file picker accepts JPEG but rejects HEIC. You add a conversion step. Should you still check the upload limit afterwards? In this test, 14.81 MB of HEIC files became 18.48 MB of JPEGs at quality 90. Turning the setting down to 75 brought the total to 13.99 MB. That sounds like a solution until you look at individual files. 17 still grew at 75. Recent findings suggest that I used 100 distinct photographs from the NASA Image and Video Library. The selection mixed Ear",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F99mef9lvtry9impmnir7.png",
+      "date_published": "2026-12-30T11:23:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4339",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html",
+      "title": "I turned GitHub repos into pixel-art adventures you can walk around in",
+      "content_text": "When I open a GitHub repo I've never seen before, the first thing I get is a wall of folders. I usually click around for a while, open a few files, and still have no idea which one everything else depends on. So I built RepoQuest to make that first look a bit more fun. Industry observers note that you paste a public repo URL and it turns into a top-down pixel-art world you can walk around in. This post is about v1.2.0, which just came out. It has been revealed that top-level folders are regions,",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fmetraflaxtech-png%2Frepoquest%2Fmain%2Fweb%2Fworlds%2Frepoquest%2Fcard.png",
+      "date_published": "2026-12-30T11:23:21+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "3754",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/temporarily-suspend-a-model-change-enabled-not-grants-3754.html",
-      "title": "Temporarily Suspend a Model: Change Enabled, Not Grants",
-      "content_text": "According to recent reports, A temporary model suspension is a change-control problem, not a cleanup task. If you remove members or groups to hide a model, you erase the record needed to restore service later. In MonkeyAI's admin model editor, enabled is read separately from the groupIds and memberIds arrays, which suggests a narrower operation: change enabled, then verify that both lists stayed unchanged. That protects the editor-state snapshot. It does not, by itself, prove that the server den",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp3p80cvs6xbb0v834mm1.png",
-      "date_published": "2026-12-30T02:32:08+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3757",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-assessing-ai-costs-in-small-and-large-companies-3757.html",
-      "title": "Industry News: Assessing AI costs in small and large companies",
-      "content_text": "AI Costs - Post 1 of 6 on December 29, 2026. AI is now part of the daily routine of teams of every size. The tool is often used on autopilot: you ask, you get an answer, and you never see how much it consumed. Managing that cost is now part of the job. According to the State of FinOps 2026, 98% of respondents already manage AI spend. Two years earlier, it was 31%. To organize the subject, I suggest four steps, in this order:. It has been revealed that 1. Understand: where the bill comes from\nMod",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fep2blsfns8mckt4xq2ws.png",
-      "date_published": "2026-12-30T02:31:30+07:00",
+      "id": "4340",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-i-built-a-100-offline-engineering-ai-30-interactive--4340.html",
+      "title": "Breaking: How I Built a 100% Offline Engineering AI & 30 Interactive 60fps Simulators for Wastewater Engineers (Qwen3 + TinyASR WASM + Tauri)",
+      "content_text": "Most AI tools assume you have fast Wi-Fi and a cloud GPU. It has been revealed that real wastewater treatment plant operators and environmental engineers don’t work at a desk with fiber internet—they work in underground pump rooms, concrete blower galleries, and rural industrial parks where cellular signal drops to zero. And when they ask \"Why is my secondary clarifier floating clumps of sludge?\" or \"How much soda ash do I need for 45 mg/L NH₄⁺-N nitrification?\", a hallucinated formula isn't jus",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwatertechexplained.tech%2Fassets%2Fog_cover_1200x630.jpg",
+      "date_published": "2026-12-30T11:23:15+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3760",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-openclaw-ai-agent-install-secure-and-monitor-it-3760.html",
-      "title": "Industry News: OpenClaw AI agent: install, secure and monitor it",
-      "content_text": "In a recent development, the OpenClaw AI agent is an open-source assistant you install on your own computer and talk to in the messaging apps you already use (WhatsApp, Telegram, Slack, Discord, Teams, iMessage and more than twenty others, according to the README). The openclaw/openclaw repository revealed about 392,000 stars in mid-October 2026, which makes it one of the most followed projects on GitHub. Its description fits on one line: « The AI that really does things. Any OS. Any Platform. »",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspan.observer%2Fwp-content%2Fuploads%2F2026%2F10%2Fopenclaw-agent-ia-open-source-photo-202610301547.webp",
-      "date_published": "2026-12-30T02:30:21+07:00",
+      "id": "4341",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html",
+      "title": "Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates",
+      "content_text": "Build a desktop PDF reader or document-AI tool in Electron and you hit the same wall quickly: real academic papers hide critical labels inside rasterized diagrams (such as Fig. 4 in 3D Gaussian Splatting, where callouts like \"Clone / Split / Optimization continues\" live inside an embedded bitmap), while scanned lecture decks and legacy textbooks carry no text layer at all. Rendering translated overlays back in place demands exact OCR bounding boxes anchored to PDF coordinates. Most Electron team",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7qskbau17bkyf7v3mbsc.png",
+      "date_published": "2026-12-30T11:22:23+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4345",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-i-generate-projector-sewing-patterns-in-the-browser-4345.html",
+      "title": "How I generate projector sewing patterns in the browser",
+      "content_text": "I'm the developer of SewDraft, a browser tool that drafts sewing patterns from your own measurements: circle, A-line and gathered skirts, a bodice block, a T-shirt, pyjama pants, a tote and an apron. Drafting and preview are free and unlimited, and one paid download gives you four output formats at once — a tiled home-print PDF, an A0 copy-shop file, a projector file and an SVG. This post is about the projector file specifically, because it turned out to be the format with the most interesting c",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzedl1as3pti9own8esab.png",
+      "date_published": "2026-12-30T11:21:10+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4346",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-building-a-cat-cross-stitch-pattern-generator-quant-4346.html",
+      "title": "Latest Update: Building a cat cross stitch pattern generator: quantisation, symbol assignment and Pattern Keeper PDF layout",
+      "content_text": "I'm the developer of StitchGrids. This post is about the part of the pipeline that turns a photo of a cat into something you can actually stitch from: a grid of DMC colours with symbols, a floss list with skeins, and a PDF laid out the way Pattern Keeper expects. If you want to see what the output looks like, there's a worked example of a cat cross stitch pattern on the site — previewing is free and doesn't need an account. Everything runs client-side until the moment a chart is downloaded. The ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn9cda7vh687kw6jkw3zz.png",
+      "date_published": "2026-12-30T11:20:46+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4347",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/modelling-a-safety-and-health-consulting-firm-in-plain-js-3-track-4347.html",
+      "title": "Modelling a safety and health consulting firm in plain JS: 3 tracks, consultant utilisation, re-visit loss",
+      "content_text": "In a recent development, A safety and health consulting firm sells three very different things: a statutory outsourcing retainer that arrives every month, a one-off risk assessment or training job whose travel and report cost is real, and an ISO 45001 or smart-safety project that is lumpy but high-ticket. A single spreadsheet rarely keeps all three honest at once. So I built a single-file HTML simulator that models the three revenue tracks together with the constraint that actually caps the busi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo5z3vv9bfp09cuxqs9x6.png",
+      "date_published": "2026-12-30T11:20:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4031",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-journeys-neal-schon-and-jonathan-cain-credit-their-wi-4031.html",
+      "title": "Tech Report: Journey’s Neal Schon and Jonathan Cain Credit Their Wives for Ending Bitter Feud",
+      "content_text": "After years of feuding and litigating, Neal Schon and Jonathan Cain of Journey have reconciled. While the band recently wrapped their Final Frontier Tour, Schon announced in October 2025 that Cain would be exiting the band. In response, Cain’s management released a statement saying that the keyboardist had “only expressed plans to retire at a later time.” At the time, it seemed to fans as if the journey was finally ending. Now, it seems like the pair have patched things up, thanks in large part ",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/journey-feud-ends.jpg?w=1600&h=900&crop=1",
+      "date_published": "2026-12-30T11:20:30+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4034",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/matt-damons-142-minute-sci-fi-masterpiece-the-martian-is-official-4034.html",
+      "title": "Matt Damon’s 142-Minute Sci-Fi Masterpiece 'The Martian' Is Officially Leaving Free Streaming",
+      "content_text": "Sources indicate that the clock is ticking to see The Martian before it blasts away from free streaming on New Year’s Eve! Ridley Scott’s blockbuster 2015 science fiction drama saw Matt Damon go it alone on-screen as an astronaut on a mission to Mars, who finds himself accidentally stranded on the red planet. Based on the novel of the same name by Andy Weir, author of Project Hail Mary, it’s a galaxy-sized adventure that deserves to be discovered — and the final day to catch it for free on Tubi ",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/matt-damon.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T11:19:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4042",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/diego-lunas-30-episode-thriller-made-for-binge-watching-is-one-of-4042.html",
+      "title": "Diego Luna's 30-Episode Thriller Made For Binge-Watching Is One Of Netflix's Best Highlights",
+      "content_text": "According to recent reports, over the past couple of years, Diego Luna has become one of TV’s most acclaimed leading men, thanks to his turn in the title role of Andor. When Lucasfilm first announced a whole TV series about Cassian Andor, the side character who got unceremoniously wiped out at the end of Rogue One, it seemed pointless. The resounding consensus was, who asked for this? But Disney made the right call for once, and hired Tony Gilroy to turn their pointless streaming spinoff into on",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/narcos-mexico_hu2dtp-332bcf14d12302b6b7c9a445c40e2cc0.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T11:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4005",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/prediction-down-60-this-is-what-a-10000-investment-in-ionq-could--4005.html",
+      "title": "Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027",
+      "content_text": "By Geoffrey Seiler – Dec 29, 2026 at 11:15PM EST. 10 stocks we like better than IonQ ›. While IonQ (IONQ +8.39%) was not one of the stock picks featured in The Motley Fool's recently published \"Top Stocks for 2027 and Beyond,\" the quantum computing stock has some substantial potential upside next year, with the stock down about 60% from its high. With $10,000, an investor could buy 338 shares of the stock, as of Dec. 28. Here's why I think the stock has the potential to double from here. NYSE · ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F720271dd42b4370f3352de387b895a7856beeeb6-3840x2160.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T11:15:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "3861",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/meta-chief-ai-officer-apologizes-for-using-slur-at-private-tech-r-3861.html",
+      "title": "Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”",
+      "content_text": "Alexandr Wang, Meta‘s chief artificial intelligence officer, is apologizing after The New York Times reported that Wang used a slur while speaking to startup founders at a private retreat over the summer. “Hey everyone, I apologize for language I used at a private event last summer,” he wrote on X Tuesday. “It was totally dumb and wrong and that’s on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI. I was specifically asked to explore",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Alexandr-Wang-getty-H-2026.png?w=1296&h=730&crop=1",
+      "date_published": "2026-12-30T11:14:26+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "3761",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-loan-payment-formula-falls-apart-near-0-mathexpm1-fixes-it-3761.html",
-      "title": "The loan payment formula falls apart near 0%. Math.expm1 fixes it",
-      "content_text": "This is the textbook formula for a fixed monthly payment:. Sources indicate that at 0% it is 0 ÷ 0. So you add if (rate === 0) return loan / months and move on. That handles exactly zero, and only zero. For a tiny rate, the answer should be almost the same as for no interest: 300,000 ÷ 360 = 833.33. Here is what the formula gives:. Sources indicate that 1 + r is the culprit. A double keeps about 16 digits, so adding a tiny number to 1 throws away most of it. Subtracting 1 again leaves the damage",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjxdw11bfgyanor8qay.png",
-      "date_published": "2026-12-30T02:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3687",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/help-your-kid-start-a-business-be-the-lender-not-the-boss-3687.html",
-      "title": "Help Your Kid Start a Business – Be the Lender, Not the Boss",
-      "content_text": "When your kid wants to start a business, lend the startup money instead of giving it, and write down how the first sales will pay you back. Work through the permits and taxes together, but let your kid set the prices, find the customers, and make the mistakes, with school still first. Recent findings suggest that if you buy the supplies for your kid’s business, the first sale looks like pure profit. If you set the prices and find the customers, your kid has a job, not a business. Make the startu",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/kid-business-loan-page-signed-pen-crayon.webp",
-      "date_published": "2026-12-30T02:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3764",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/built-a-4ms-columnar-sql-database-for-live-ethereum-solana-dex-sw-3764.html",
-      "title": "Built a 4ms Columnar SQL Database for Live Ethereum & Solana DEX Swaps in Java 21",
-      "content_text": "Most crypto analytics dashboards glue together Postgres, ClickHouse, Kafka, and a heavy web framework. I wanted to actually understand how modern OLAP storage engines work from first principles, so I built TickDB from scratch in Java 21 — and pointed it at live Ethereum and Solana DEX swaps. You can try the live terminal and read-only SQL console right now (no signup required): https://tickdex.dev. Running on a single small Linux VPS (-Xmx512m JVM heap), TickDEX presently ingests and serves:. Ev",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs13nzzm2xjzpp6cdzqxk.png",
-      "date_published": "2026-12-30T02:29:55+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3765",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-32-marketing-saas-vendors-meter-ai-credits-mcp-tasks-and-annu-3765.html",
-      "title": "How 32 Marketing SaaS Vendors Meter AI Credits, MCP Tasks, and Annual Tier Cliffs",
-      "content_text": "It has been revealed that A marketing automation strategy with 10,000 monthly credits looks generous on a pricing page until a scheduled check polls for latest leads every minute. On Make, a single 1-minute scheduled trigger burns 43,200 credits over a 30-day month even when zero leads arrive. It has been revealed that seat-based software used to be predictable: headcount times list price. Across 32 marketing, CRM, outbound, SEO, and analytics platforms reviewed through December 29, 2026, list p",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ukta4vn3cuvfkn5bl8g.png",
-      "date_published": "2026-12-30T02:28:50+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3770",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-architecture-of-a-organization-run-with-ai-agents-3770.html",
-      "title": "The architecture of a organization run with AI agents",
-      "content_text": "Industry observers note that I own the architecture of Restlord, property management software. Since early December that covers two systems: the product, and the group of AI agents that builds, sells and supports it. Sources indicate that in 24 days those agents opened 222 separate work threads. They write code, answer email, publish pages, watch the cloud bill and prepare sales calls. I set priorities and approve anything that can't be undone. Industry observers note that from an architect's ch",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqhfcuondjjz3q746nzdj.png",
-      "date_published": "2026-12-30T02:28:42+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "3773",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-shortcut-war-when-a-chinese-input-method-swallows-your-editor-3773.html",
-      "title": "The shortcut war: when a Chinese input method swallows your editor hotkeys",
-      "content_text": "Industry observers note that if you type Chinese on Windows, you have met the problem: Ctrl+Shift+F is \"search in files\" in VS Code, \"global search\" in JetBrains IDEs and \"format document\" in half a dozen editors, but the moment a pinyin IME is active it may switch between simplified, traditional, or half-width punctuation instead. You press the shortcut you have pressed ten thousand times, the editor does nothing, and your document quietly gains a full-width comma. Sources indicate that this is",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpm033g65z2cb3v9rzqq4.png",
-      "date_published": "2026-12-30T02:28:37+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3778",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-i-built-a-file-compressor-that-never-uploads-your-files--3778.html",
-      "title": "Breaking: I built a file compressor that never uploads your files — here's how it works in the browser",
-      "content_text": "According to recent reports, most file compressors start with an upload form. You hand a stranger's server your passport scan, your university application, or a photo of a document — and then you hope they delete it. I built TheFileCompressor to work the other way around: the compression happens entirely in your browser, so your files never leave your device. The use case that kept coming up was not \"make this file a bit smaller.\" It was a form with a hard limit. A UCAS application, for example,",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz00bdox11bn51hlddhda.png",
-      "date_published": "2026-12-30T02:28:08+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3780",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-test-your-keyboard-mic-and-webcam-before-a-remote-c-3780.html",
-      "title": "Industry News: Test Your Keyboard Mic and Webcam Before a Remote Call in Two Minutes",
-      "content_text": "According to recent reports, the first minute of a remote call is a bad time to discover that your spacebar is dead, your mic is muted by the operating system, or your webcam is showing a black box. A short check before you join catches most of these problems while you still have time to fix them, and it takes less time than apologizing and rejoining. Here is the two minute routine I use before interviews, standups, and client calls. Industry observers note that open a keyboard tester and press ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3605xllwn1hbtjnh0lpx.png",
-      "date_published": "2026-12-30T02:28:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3693",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/truist-financial-a-very-solid-bank-with-a-10-billion-problem-3693.html",
-      "title": "Truist Financial: A Very Solid Bank With A $10 Billion Problem",
-      "content_text": "Spencer Hart/iStock Editorial via Getty Images. Spencer Hart/iStock Editorial via Getty Images. According to recent reports, in this article, I'll expand my coverage base for financials by including Truist Financial (TFC). This is neither the first regional bank nor is it the first time I've actually looked into. Sources indicate that analystâs Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no looks to initiate any such positions wi",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2296618731/image_2296618731.jpg?io=getty-c-og",
-      "date_published": "2026-12-30T02:27:15+07:00",
+      "id": "4006",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/3-key-takeaways-investors-should-know-about-usa-rare-earth-stock-4006.html",
+      "title": "3 Key Takeaways Investors Should Know About USA Rare Earth Stock",
+      "content_text": "By The Motley Fool Team – Dec 29, 2026 at 11:08PM EST. 10 stocks we like better than USA Rare Earth ›. Sources indicate that on its third-quarter 2026 earnings call, held on Nov. 9, USA Rare Earth (USAR +5.00%) declared its first commercial shipments of mineral concentrates and permanent magnets while maintaining $1.2 billion in cash. The results show a business transitioning from development to commercial operations, though Chinese export restrictions present operational hurdles. Three key take",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2a4eded74f52d7805a9e82e374ed0a5ea8aaccaf-2000x1333.png&w=1200&op=resize",
+      "date_published": "2026-12-30T11:08:24+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3216",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/avengers-doomsday-is-officially-getting-another-latest-version-ad-3216.html",
-      "title": "'Avengers: Doomsday' Is Officially Getting Another Latest Version Added to Theaters in 2027",
-      "content_text": "Ordinarily, if you'd paid good money to go and see the latest Avengers movie at your local theater and the two gentlemen sitting behind you proceeded to talk their way through the entire thing, you'd be well within your rights to ask somebody to have them removed from the building. Mind you, if you turned around and discovered that the two gentlemen in question were Anthony and Joe Russo, you might be inclined to let them carry on. As of Friday, you can even bring the pair of them along with you",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-cyclops-gambit.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T02:25:54+07:00",
+      "id": "4110",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-to-find-the-pfister-class-act-comet-in-gta-6-4110.html",
+      "title": "How To Find The Pfister Class Act Comet In GTA 6",
+      "content_text": "According to recent reports, like many cars in Grand Theft Auto 6, the Pfister Comet has a couple of standout variants that are tuned and designed differently from the base version. The Class Act Comet is one such variant, making it much harder to find than most of the others while driving around Vice City. According to recent reports, the Pfister Comet isn't one of the 20 cars on Randy's list, so you won't need to grab it unless it's for your personal collection. Luckily, it's designed to look ",
+      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-class-act-comet-a5c01ddfe33cf6b64f6951ecf1d6ecde.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T11:03:57+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3184",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/netflix-top-10-shows-the-3-to-watch-this-week-including-the-globe-3184.html",
-      "title": "Netflix top 10 shows — the 3 to watch this week, including the globe-trotting final season 'Emily in Paris' (Dec. 29-Jan. 4)",
-      "content_text": "With Christmas behind us and New Year's still a few days out, you might be looking for something new to put on and veg out to. Fortunately, Netflix's latest top 10 has a few interesting options worth checking out. To help you make a decision, we've narrowed the list down to three shows that are worth carving some time out of your schedule for. This week's selection includes the sixth and final season of \"Emily in Paris,\" which sends its ever-optimistic heroine from France to Greece and Monaco fo",
-      "image": "https://cdn.mos.cms.futurecdn.net/o8W6CanK5t5V6gF232gzi7-1200-80.jpg",
-      "date_published": "2026-12-30T02:24:38+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "3678",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/zeroes-and-mms-3678.html",
-      "title": "Zeroes and M&Ms",
-      "content_text": "It has been revealed that after the 31-mile day I had the day before, the last thing I wanted to do was more walking, especially on a zero day. There’s something called food, however, that I apparently needed if I was going to make it to my next resupply more than 100 miles away. After a quick resupply at the REI in Flagstaff I made my way to the grocery store to fill up on snacks, toiletries, and some cleaning supplies so I could do some dishes and laundry. I made sure to take out some cash so ",
-      "image": "https://photos.thetrek.co/wp-content/uploads/2026/12/29100321/IMG_1099-scaled.jpeg",
-      "date_published": "2026-12-30T02:22:20+07:00",
+      "id": "4065",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-6-modern-fantasy-books-that-rival-the-lord-of-the-rings-4065.html",
+      "title": "Breaking: 6 Modern Fantasy Books That Rival The Lord of the Rings",
+      "content_text": "It has been revealed that J.R.R. Tolkien's The Lord of the Rings remains one of the most remarkable achievements in fantasy literature. With the sprawling world of Middle-earth, its ancient civilizations and intricate mythology, and the unforgettable journey of friendship and sacrifice, Tolkien created a fictional landscape that feels as tangible as Fresh York City. More than seven decades after its publication, the story of Frodo Baggins and the Fellowship continues to set the standard for epic",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lotr-saruman-dc6c2ed0a427672f640da37cc7c83f26.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T11:03:42+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3155",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-why-okta-stock-rallied-on-tuesday-3155.html",
-      "title": "Latest Update: Why Okta Stock Rallied on Tuesday",
-      "content_text": "By Danny Vena, CPA – Dec 29, 2026 at 2:22PM EST. 10 stocks we like better than Okta ›. Industry observers note that shares of Okta (OKTA +4.56%) charged out of the gate Tuesday, gaining as much as 5.4%. As of 2:13 p.m. ET, the stock was still up 4.4%. The catalyst that sent the cybersecurity specialist higher was news that another state has fallen victim to a cyberattack. One consequence of recent developments in artificial intelligence (AI) is that advanced tools have fallen into the hands of h",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7b84a5fe10c31fd518e0a0e558981f583c1f8c24-1280x720.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T02:22:10+07:00",
+      "id": "4051",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/final-fantasy-6-gets-unofficial-hd-2d-remake-4051.html",
+      "title": "Final Fantasy 6 Gets Unofficial HD-2D Remake",
+      "content_text": "In a recent development, while Square Enix has been rather generous with its remakes and remasters of classic RPGs in recent years, one of the best Final Fantasy games ever made is still waiting for the HD-2D treatment. Well, the modding community has taken matters into its own hands, and we couldn't be happier. It has been revealed that originally released in 1994 for the SNES, Final Fantasy VI now has an unofficial HD-2D remake courtesy of developer Saieno Studios, and it's available to downlo",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/final-fantasy-6-official-return-november-2026-calendar.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T11:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4046",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/5-anime-more-influential-than-dragon-ball-z-4046.html",
+      "title": "5 Anime More Influential Than Dragon Ball Z",
+      "content_text": "Sources indicate that in any discussion about the greatest anime, Dragon Ball Z comes up in the top three, and most times it’s neither second nor third. Courtesy of Akira Toriyama and Toei Animation, its power scaling, transformation arcs, and tournament formats have found fertile ground not only within the genre but across animation and internet culture at large. Sources indicate that influence on media isn’t exclusive, and other anime creators know it. In the decades since Dragon Ball Z's rele",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/goku-flies-toward-the-camera-winding-up-his-punch-in-dragon-ball-z.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T11:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4225",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-jo-4225.html",
+      "title": "XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip",
+      "content_text": "Guangzhou, China — XPENG (NYSE: XPEV; HKEX: 9868), a leading global Physical AI company, announced its chip business arm, XENITH, has officially signed a strategic cooperation framework agreement with SENIOR AUTO and JOYNEXT to establish a collaborative Physical AI ecosystem for heavy-duty industrial applications. Under the agreement, the three parties will jointly develop high-performance domain controllers designed for heavy-duty application and introduce Level 4 Physical AI solutions, priorit",
+      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/XPENG-Xenith-2.jpeg",
+      "date_published": "2026-12-30T10:47:18+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4007",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/hecla-pan-american-or-first-majestic-which-silver-miner-has-the-l-4007.html",
+      "title": "Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?",
+      "content_text": "By Reuben Gregg Brewer – Dec 29, 2026 at 10:45PM EST. 10 stocks we like better than First Majestic Silver ›. Silver miners Hecla Mining (HL -2.42%), Pan American Silver (PAAS -2.74%), and First Majestic Silver (AG -3.11%) are at the mercy of precious-metals commodity prices, which they don't control. But that isn't the entire story, because they do have some control over their costs. Pan American has the lowest silver mining costs heading into 2027, according to each company's most recent quarte",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c6a7ce6b941f4177830a8cdc3fd2539de1576d6-1280x720.jpg&w=1200&op=resize",
+      "date_published": "2026-12-30T10:45:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4172",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-why-south-korea-blocked-navers-11-billion-upbit-dea-4172.html",
+      "title": "Latest Update: Why South Korea Blocked Naver’s $11 Billion Upbit Deal",
+      "content_text": "South Korea blocked Naver’s $11 billion Upbit deal on December 30, partly over what shoppers could do with their reward points. On a Bitcoin purchase worth 1 million won, a reward of just 500 won could cover the entire trading fee. The Korea Fair Trade Commission barred Naver Financial from buying Dunamu, the company behind Upbit, South Korea’s largest crypto exchange. After an earlier delay to Naver’s share swap, the companies had set March 31, 2027, as the date to complete the deal. Upbit hand",
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/naver-upbit-deal-b0eaf74dd372.jpg",
+      "date_published": "2026-12-30T10:44:29+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "3225",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-jim-caviezels-latest-nativity-thriller-debuts-to-solid-r-3225.html",
-      "title": "Breaking: Jim Caviezel's Latest Nativity Thriller Debuts To Solid Rotten Tomatoes Audience Score",
-      "content_text": "After three weekends in theaters, Jim Caviezel's fresh biblical film Zero A.D.: The Birth of Christ just made its debut on Rotten Tomatoes with a solid score from audiences. Zero A.D. was released on December 11 and debuted at the top of the box office, the first Angel Studios film to do so. Its $14.8 million opening weekend was enough to dethrone The Hunger Games: Sunrise on the Reaping. Zero A.D. has grossed $28 million so far, but it's already been removed from over 2,000 theaters in recent w",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/joseph-and-mary-in-zero-ad.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T02:21:43+07:00",
+      "id": "4008",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/clippers-make-nba-history-with-23-point-meltdown-against-pacers-4008.html",
+      "title": "Clippers make NBA history with 23-point meltdown against Pacers",
+      "content_text": "Sources indicate that the Los Angeles Clippers entered Tuesday as the worst crunch-time team in the NBA. Then they painted their masterpiece. It has been revealed that despite leading by as many as 23 points and holding a 20-point lead at one point in the fourth quarter, the Clippers fell 120-118 to the Indiana Pacers. Their record is now 6-26, the third-worst record in the NBA. L.A. took a 100-80 lead to open the fourth quarter. They seemed to be coasting, especially after a wild dunk-block-dun",
+      "image": "https://s.yimg.com/lo/mysterio/api/4d4973b5f5b5cbe07edc527240d48ac165ebeee5003636421ba8a4db521e753e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0cefe9ed-7c82-442d-a381-d51b3117855d",
+      "date_published": "2026-12-30T10:36:38+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3453",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-likeness-lawsuits-against-video-game-makers-from-no-doub-3453.html",
-      "title": "Breaking: Likeness lawsuits against video game makers, from No Doubt to Boobie Ike in GTA 6",
-      "content_text": "Lawsuits by Lindsay Lohan, Karen Gravano, Manuel Noriega, and No Doubt show how courts treated likeness claims against game makers. Industry observers note that actor Mike Forbs, credited as the character Boobie Ike in GTA 6, responded on social media on Dec. 29 to a lawsuit claiming Rockstar Games used another actor's likeness for the role. \"This is the real Boobie Ike and yall should know the rest by now,\" Forbs wrote in one post. Actor George Anthony Richardson sued Rockstar in Fresh York in ",
-      "image": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/grand-theft-auto-vi-121026-1200x630.jpg",
-      "date_published": "2026-12-30T02:21:33+07:00",
+      "id": "3851",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/russia-attacks-kyiv-ahead-of-fresh-year-ceasefire-3851.html",
+      "title": "Russia attacks Kyiv ahead of Fresh Year ceasefire",
+      "content_text": "Russia launched a upcoming air attack on Kyiv shortly after midnight on Wednesday, hours before a two-day New Year ceasefire is due to start. At least four loud explosions were heard in the city, minutes after Ukraine's air force warned that ballistic missiles were heading for the capital and sirens sounded. Mayor Vitali Klitschko remarked hits were recorded at two sites on the eastern bank of the Dnipro river, which divides the city. Writing on Telegram, he said one strike hit a social services",
+      "image": "https://static.dw.com/image/80318086_6.jpg",
+      "date_published": "2026-12-30T10:36:10+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3652",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-some-public-abuse-allegations-are-merely-on-private-m-3652.html",
-      "title": "Tech Report: Some Public Abuse Allegations Are Merely on \"Private Matter,\" Less Protected by First Amendment",
-      "content_text": "[A.] From McCracken v. Jarrar, decided Thursday by D.C. Court of Appeals Judges Corinne Beckwith and Joshua Deahl and D.C. Superior Court Judge Cheryl Long (for a 2018 N.Y. Times story from a happier time in the parties' lives, see Love, Not War, Resonates for Two Activists [Nina Reyes]):. It has been revealed that after Allison McCracken and Raed Jarrar divorced, Ms. McCracken posted several statements online alleging that Mr. Jarrar had physically abused her. She and her friend, Gabriella Smit",
-      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2021/11/reason-logo-featured-placeholder.jpg.webp",
-      "date_published": "2026-12-30T02:20:29+07:00",
+      "id": "3858",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/marvel-studios-is-developing-a-canon-map-database-so-that-mcu-scr-3858.html",
+      "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+      "content_text": "According to recent reports, if you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight — “Is there a map somewhere, a notebook, a software platform?” — to which he responded that they’re actually working on a latest technology that will do exactly ",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD042.jpg?w=1000&h=563&crop=1",
+      "date_published": "2026-12-30T10:35:28+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3007",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-the-psg-u13s-take-on-bara-and-play-too-hard-3007.html",
-      "title": "Breaking: The PSG U13s take on Barça and play (too) hard",
-      "content_text": "Sources indicate that the young shoots of PSG have added a stone to the rivalry with FC Barcelona. A few months after the victory of their elders against the Catalans in the Champions League (4-2), the Parisian U13s in turn gained the upper hand over their Blaugrana counterparts. A 2-1 victory obtained Monday, in the quarter-finals of LaLiga FC Futures, a prestigious tournament bringing together several of the best football academies on the planet, on the island of Gran Canaria. Recent findings ",
-      "image": "https://frenchfootballweekly.com/wp-content/uploads/2026/12/One-less-opponent-for-PSG.jpg",
-      "date_published": "2026-12-30T02:20:23+07:00",
+      "id": "4057",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/16-episode-sci-fi-masterpiece-is-one-of-the-smartest-time-travel--4057.html",
+      "title": "16-Episode Sci-Fi Masterpiece Is One Of The Smartest Time Travel Shows Ever",
+      "content_text": "A sci-fi show that dabbles with time travel does not necessarily have to be smart and narratively sound. However, time travel reveals that take themselves quite seriously and establish that they respect viewers' intelligence add another layer of intrigue to their storytelling. There lies the brilliance of a two-season sci-fi masterpiece. Sources indicate that created by Joe Barton, Sky Max's The Lazarus Project begins with a compelling opening hook. Its main character, George (played by Paapa Es",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/5c91f962-b5eb-460f-a0cf-1def6ef666eb-30f224feb8079f9d9242489c96807df4.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T10:31:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3129",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/nba-power-rankings-celtics-continue-to-look-like-geniuses-for-tra-3129.html",
-      "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-      "content_text": "When the Boston Celtics traded Jaylen Brown, an All-NBA star, for a couple of first-round picks and Paul George, whose contract was considered among the worst in the league, most people couldn't believe it. But there were others, myself included, who believed Brad Stevens quietly pulled off a mini-masterpiece, and so far it appears this is exactly the case. Brown has played fine for the Sixers. He missed a month with a bum hamstring, was really good leading up to that injury and has been pretty ",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/29/64284bf3-fb6e-44c8-a492-36070c4f1629/thumbnail/1200x675/13fe057acd1b1cbe679d779250728b93/nba-power-rankings-12292026.png",
-      "date_published": "2026-12-30T02:20:00+07:00",
+      "id": "4299",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/rights-and-wrongs-of-attacking-cuba-4299.html",
+      "title": "Rights and Wrongs of Attacking Cuba",
+      "content_text": "According to recent reports, on the night of December 27-28, US forces introduced a strike against a naval shipyard and military facility in Cuba. While it is debatable whether an isolated individual strike is a large enough military action to require congressional authorization, any full-blown conflict would be illegal without it. In addition, a war lacking congressional authorization is more likely to fail, a possibility made even more likely by the reality that Donald Trump probably doesn't a",
+      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2026/12/CubaExplosion.jpg",
+      "date_published": "2026-12-30T10:27:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3537",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tsa-expands-touchless-id-to-most-major-airlines-eases-2-major-tsa-3537.html",
-      "title": "TSA expands Touchless ID to most major airlines, eases 2 major TSA PreCheck hurdles",
-      "content_text": "Major changes are coming to TSA PreCheck. The Transportation Security Administration just revealed a handful of updates that will affect millions of travelers who use the expedited security lanes at airports. For starters, passengers on most major airlines will now be eligible to use the fast latest TSA PreCheck Touchless ID lanes. More from TPG: Gas prices are falling. Why is airfare still so expensive? Industry observers note that until now, those hands-free security lines had been limited to ",
-      "image": "https://media.thepointsguy.com/images/msjy4xtu/production/c27c9416431176a49705a46e7b7a7cf2edf223a5-1600x1067.jpg?w=2048&fm=webp&q=75&fit=max",
-      "date_published": "2026-12-30T02:19:37+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2941",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/man-utd-reach-decision-on-offloading-three-key-stars-in-2027-as-c-2941.html",
-      "title": "Man Utd reach decision on offloading three key stars in 2027 as chances of January exits revealed",
-      "content_text": "Manchester United have reportedly decided to offload Harry Maguire, Luke Shaw and Lisandro Martinez in 2027. In recent transfer windows, Man Utd have focused on overhauling their attack and midfield, and their next priority will be to fix their broken defence. This should have been done sooner, and Man Utd have been punished for leaving their defence untouched for too long. Mauricio Pochettino‘s side have one of the worst defensive records in the Premier League, with United conceding 35 goals in",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/06080635/Mauricio-Pochettino-Man-Utd-F365-3.jpg",
-      "date_published": "2026-12-30T02:19:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3588",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/a-hidden-brain-mechanism-may-explain-how-we-mentally-navigate-the-3588.html",
-      "title": "A Hidden Brain Mechanism May Explain How We Mentally Navigate the World",
-      "content_text": "When a moving target suddenly changes course, a rat’s brain can zero in on its newly introduced location before it even turns its head. Researchers at the Norwegian University of Science and Technology found that grid cells, neurons that help rats navigate, can rapidly shift which part of the animal’s surroundings they represent. In experiments reported in Science, those bursts of activity tracked moving food, pointed toward an exit before a rat backed out of a tunnel, and traced paths through t",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-30T02:17:39+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3086",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/pochettino-wants-man-utd-to-sign-priceless-tottenham-midfielder-i-3086.html",
-      "title": "Pochettino wants Man Utd to sign ‘priceless’ Tottenham midfielder in January",
-      "content_text": "Industry observers note that manchester United and Mauricio Pochettino need a massive effort to save their season. January transfer window might be the perfect opportunity to aid an ailing squad that has won just three games this season. Despite spending heavily on midfield targets during the summer transfer window, bringing in Carlos Baleba, Youri Tielemans and Andrey Santos, Manchester United are linked with a surprise midfield target. Mauricio Pochettino is pushing Manchester United to sign C",
-      "image": "https://media.readmanutd.com/readmanutd/sites/20/2026/12/OFS_TOTLEE_110526_043-scaled.jpg",
-      "date_published": "2026-12-30T02:16:58+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2986",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-talks-held-amad-tells-psg-hes-open-to-joining-from-man-u-2986.html",
-      "title": "Breaking: Talks Held: Amad Tells PSG He's Open to Joining from Man Utd in January",
-      "content_text": "Manchester United are hoping to end 2026 with back-to-back wins in the Premier League for the first time this season, before all eyes turn towards the January transfer window swinging open. The Red Devils moved off the bottom of the table with a 2-0 win over Nottingham Forest on Sunday evening, and will host Sunderland at Old Trafford on Wednesday in their final game of the year, as they hope to move further away from the relegation zone. Mauricio Pochettino is keen to bolster his squad once the",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/mixcollage-05-dec-2026-03-28-pm-5909.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T02:16:20+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3405",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/one-french-bank-breach-accounts-for-92-of-254-million-in-tracked--3405.html",
-      "title": "One French bank breach accounts for 92% of $254 million in tracked bank thefts",
-      "content_text": "Recent findings suggest that daniel Batten’s Batcoinz tracker lists 148 banks across 34 countries in breach disclosures over the 60 days through Dec. 29 and records thefts at 15 of them. A provisional $234.6 million estimate for French bank Crédit Mutuel Arkéa accounts for about 92% of the tracker’s $254.1 million total. Recent findings suggest that only 13 banks had disclosed amounts, according to Batcoinz. The tracker’s figure for Arkéa estimates how much attackers took from the bank, but leav",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/arkea-bank-shadow.webp",
-      "date_published": "2026-12-30T02:15:39+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3244",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-boys-franchises-next-chapter-is-a-chance-to-redee-3244.html",
-      "title": "Tech Report: The Boys Franchise's Next Chapter Is A Chance To Redeem Season 5's Ending",
-      "content_text": "It doesn't feel all that long ago that The Boys first arrived on Prime Video and quickly cemented itself as one of the most unique superhero reveals of the century. With dark humor, extreme violence, and some of the genre's most shocking scenes, The Boys built a strong fan base and was widely praised for being a dark, satirical alternative to the competition. According to recent reports, unsurprisingly, it swiftly entered the conversation as one of the best R-rated superhero reveals ever made an",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/soldier-boy-jensen-ackles-and-homelander-antony-starr-standing-together-in-the-boys.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T02:15:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3236",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/85-years-later-archie-meets-new-rival-and-returns-to-his-riverdal-3236.html",
-      "title": "85 Years Later, Archie Meets New Rival And Returns To His Riverdale Roots (Exclusive)",
-      "content_text": "Since his debut in the pages of Pep Comics #22, Archie \"Chick\" Andrews has evolved as a character into one who can reasonably be recognized as comics' most human hero. He's grown from a typical Golden Age slapstick character to one who contains multitudes, crossing over into various genres, a modern hit teen drama, and decades of legendary comic books. Now, Archie Comics, Oni Press, and an enormous array of comic book talent have given ScreenRant an early glimpse of tomorrow's release of Archie ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/archie-4-new-rival-3f01a1448cb520e2c165acd4258a1466.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T02:15:21+07:00",
+      "id": "4114",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-wuthering-waves-reveals-its-next-character-lineup-f-4114.html",
+      "title": "Latest Update: Wuthering Waves Reveals Its Next Character Lineup For Version 4.1",
+      "content_text": "Before players could consolidate their resources after losing to Anna’s banner, Wuthering Waves is quick to announce the next characters that will be introduced in Version 4.1. Wuthering Waves recently celebrated its 4.0 launch, where players were finally able to get one step closer to the New Federation. The Sierra Buffalo region features a vast desert that changes drastically according to its weather and an exclusive underwater resort, Old Eden, that Anna oversees and manages in tandem with he",
+      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/wuthering-waves-teaser-image-for-amethyst-94c4fe41768c9658fa8a3bd761b8ce2d.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-30T10:26:47+07:00",
       "language": "en",
       "tags": [
         "General"

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I turned GitHub repos into pixel-art adventures you can walk around in</title>
+    <meta name="description" content="When I open a GitHub repo I've never seen before, the first thing I get is a wall of folders. I usually click around for a while, open a few files, and sti">
+    <meta name="keywords" content="turned, github, repos, pixel, adventures, walk">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="I turned GitHub repos into pixel-art adventures you can walk around in">
+    <meta property="og:description" content="When I open a GitHub repo I've never seen before, the first thing I get is a wall of folders. I usually click around for a while, open a few files, and sti">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fmetraflaxtech-png%2Frepoquest%2Fmain%2Fweb%2Fworlds%2Frepoquest%2Fcard.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T11:26:40+07:00">
+    <meta name="pubdate" content="2026-12-30T11:23:21+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "I turned GitHub repos into pixel-art adventures you can walk around in", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fmetraflaxtech-png%2Frepoquest%2Fmain%2Fweb%2Fworlds%2Frepoquest%2Fcard.png"], "datePublished": "2026-12-30T11:23:21+07:00", "dateModified": "2026-12-30T11:26:40+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnuews6/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnuews6/"}, {"@type": "ListItem", "position": 2, "name": "Gadgets", "item": "https://slametalbarkah.github.io/allnuews6/category-gadgets.html"}, {"@type": "ListItem", "position": 3, "name": "I turned GitHub repos into pixel-art adventures you can walk around in", "item": "https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding I turned GitHub repos into pixel-art adventures you can walk around in?", "acceptedAnswer": {"@type": "Answer", "text": "When I open a GitHub repo I've never seen before, the first thing I get is a wall of folders. I usually click around for a while, open a few files, and still have no idea which one everything else depends on. So I built RepoQuest to make that first look a bit more fun."}}, {"@type": "Question", "name": "What are the key details about I turned GitHub repos into pixel-art adventures you can walk around in?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that you paste a public repo URL and it turns into a top-down pixel-art world you can walk around in. This post is about v1.2.0, which just came out."}}]}</script>
+    <meta property="article:section" content="Gadgets">
+    <meta property="article:published_time" content="2026-12-30T11:23:21+07:00">
+    <meta property="article:modified_time" content="2026-12-30T11:26:40+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="I turned GitHub repos into pixel-art adventures you can walk around in">
+    <meta name="twitter:description" content="When I open a GitHub repo I've never seen before, the first thing I get is a wall of folders. I usually click around for a while, open a few files, and sti">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fmetraflaxtech-png%2Frepoquest%2Fmain%2Fweb%2Fworlds%2Frepoquest%2Fcard.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-gadgets.html" class="cat-badge">Gadgets</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>I turned GitHub repos into pixel-art adventures you can walk around in</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T11:23:21+07:00">30 Dec 2026, 11:23 (4 mins ago)</time> &bull; ⏱️ 3 min read (560 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=I turned GitHub repos into pixel-art adventures you can walk around in%20https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=I turned GitHub repos into pixel-art adventures you can walk around in&url=https://slametalbarkah.github.io/allnuews6/artikel/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>When I open a GitHub repo I've never seen before, the first thing I get is a wall of folders.</li><li style='margin-bottom:6px;'>Industry observers note that you paste a public repo URL and it turns into a top-down pixel-art world you can walk around in.</li><li style='margin-bottom:6px;'>It has been revealed that top-level folders are regions, files are buildings, and imports are the roads between them.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4339"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4339"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4339"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="I turned GitHub repos into pixel-art adventures you can walk around in" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fmetraflaxtech-png%2Frepoquest%2Fmain%2Fweb%2Fworlds%2Frepoquest%2Fcard.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4339">When I open a GitHub repo I've never seen before, the first thing I get is a wall of folders. I usually click around for a while, open a few files, and still have no idea which one everything else depends on. So I built RepoQuest to make that first look a bit more fun.</p>
+<p>Industry observers note that you paste a public repo URL and it turns into a top-down pixel-art world you can walk around in. This post is about v1.2.0, which just came out.</p>
+<p>It has been revealed that top-level folders are regions, files are buildings, and imports are the roads between them. You move with the arrow keys or WASD, press E to inspect, and use / to search for a file.</p>
+<p>According to recent reports, the keepers in each district tell you about the files around them. That comes from the file's header comment, its exports, and which other files import it. The big files, and the ones lots of other files import, get guardians. To beat one you answer three different questions based on the actual scan, like which file imports this one, what it exports, or how many TODOs it has. Get one wrong and you can try again.</p>
+<p>The browser reads the repo straight from GitHub. It uses the public GitHub API to get the file list, then downloads the files and builds the map locally. You don't sign in and nothing gets uploaded. It only reads the code, it never runs it.</p>
+<p>Sources indicate that A browser scan holds 80 files, so it has to choose. In v1.2.0 it starts with entry points in the source folders, follows local imports from there, and spreads the map across different folders. Tests, docs and examples come after that. For pallets/click, that gives 80 files, 16 of them from src/click, with 107 import roads across the whole map.</p>
+<p id="sec-mid-4339">Then it groups the files by top-level folder and lays each region out with its own streets. Buildings and keepers vary by language, role and file size, and bridges connect the regions so you can walk between them. Circular imports show up as portals, and TODO comments become chests.</p>
+<p>There are also eight ready-made worlds on the demo page if you'd rather just play one. Those don't need a fresh scan.</p>
+<p>The browser stops at 80 files and skips any file over 128 KiB. Click's core.py is one of the files it skips, which is annoying because that's an vital one. It also uses GitHub's anonymous API quota, so you can hit a rate limit after a few scans, sooner if you're on a shared network.</p>
+<p>According to recent reports, imports are read with fairly simple static rules. Dynamic imports and aliases can get missed, so no road between two files doesn't always mean they're unrelated.</p>
+<p>If you want a bigger map, or the repo is private, there's a Python CLI that writes the same kind of single HTML file from a local checkout. It takes up to 1,000 files. There's also a skill file for coding agents if you use those.</p>
+<p>Industry observers note that I'd really like to hear about repos where the map looks wrong. Missing roads, the wrong files showing up, a weird layout, whatever. Leave a comment or open an issue.</p>
+<p id="sec-end-4339">The code is MIT licensed: github.com/metraflaxtech-png/repoquest.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="iemthe-further-mis-adventures-of-cliff-booth-eminails-the-lost-ar-1866.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">&lt;i&gt;&lt;em&gt;The Further Mis-Adventures of Cliff Booth &lt;/em&gt;&lt;/i&gt;Nails the Lost Art of Not Bragging</a></li><li><a href="the-pixel-tag-is-almost-the-best-android-tracker-around-20.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">The Pixel Tag is almost the best Android tracker around</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/metraflaxtechpng/i-turned-github-repos-into-pixel-art-adventures-you-can-walk-around-in-3c8b" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="i-converted-100-heic-photos-to-jpeg-at-quality-90-98-got-bigger-4337.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4337. I converted 100 HEIC photos to JPEG. At quality 90, 98 </a></div>
+        <div><a href="breaking-how-i-built-a-100-offline-engineering-ai-30-interactive--4340.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4340. Breaking: How I Built a 100% Offline Engineering AI &amp; 3 &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="iemthe-further-mis-adventures-of-cliff-booth-eminails-the-lost-ar-1866.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #1866. <i><em>The Further Mis-Adventures of Cliff Booth </em></i>Nails the Lost Art of Not Bragging
+        </a>
+        
+        <a href="the-pixel-tag-is-almost-the-best-android-tracker-around-20.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20. The Pixel Tag is almost the best Android tracker around
+        </a>
+        
+        <a href="tech-report-google-pixel-sale-brings-boosted-trade-ins-and-12-mon-4349.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4349. Tech Report: Google Pixel sale brings boosted trade-ins and 12 months of Google Fi for free
+        </a>
+        
+        <a href="im-leaving-github-personally-4343.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4343. I'm Leaving GitHub, Personally
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-the-gate-still-refuses-a-short-test-peaked-at-418-mib-4331.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4331. Tech Report: The gate still refuses. A short test peaked at 418 MiB.</a></li><li style="margin-bottom:5px;"><a href="why-spf-and-dkim-can-both-pass-while-dmarc-still-fails-4332.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4332. Why SPF and DKIM can both pass while DMARC still fails</a></li><li style="margin-bottom:5px;"><a href="we-unzipped-the-pptx-files-from-5-ai-slide-tools-and-found-4-comp-4333.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4333. We unzipped the .pptx files from 5 AI slide tools and found 4 completely different shortcuts</a></li><li style="margin-bottom:5px;"><a href="why-tofixed2-gave-my-lens-calculator-the-wrong-f-number-4335.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4335. Why toFixed(2) gave my lens calculator the wrong f-number</a></li><li style="margin-bottom:5px;"><a href="i-converted-100-heic-photos-to-jpeg-at-quality-90-98-got-bigger-4337.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4337. I converted 100 HEIC photos to JPEG. At quality 90, 98 got bigger</a></li><li style="margin-bottom:5px;"><a href="i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4339. I turned GitHub repos into pixel-art adventures you can walk around in</a></li><li style="margin-bottom:5px;"><a href="breaking-how-i-built-a-100-offline-engineering-ai-30-interactive--4340.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4340. Breaking: How I Built a 100% Offline Engineering AI &amp; 30 Interactive 60fps Simulators for Wastewater Engineers (Qwen3 + TinyASR WASM + Tauri)</a></li><li style="margin-bottom:5px;"><a href="zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4341. Zero-Python Native OCR in Electron: Mapping macOS Vision &amp; Windows WinRT to PDF Coordinates</a></li><li style="margin-bottom:5px;"><a href="how-i-generate-projector-sewing-patterns-in-the-browser-4345.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4345. How I generate projector sewing patterns in the browser</a></li><li style="margin-bottom:5px;"><a href="latest-update-building-a-cat-cross-stitch-pattern-generator-quant-4346.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4346. Latest Update: Building a cat cross stitch pattern generator: quantisation, symbol assignment and Pattern Keeper PDF layout</a></li><li style="margin-bottom:5px;"><a href="modelling-a-safety-and-health-consulting-firm-in-plain-js-3-track-4347.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4347. Modelling a safety and health consulting firm in plain JS: 3 tracks, consultant utilisation, re-visit loss</a></li><li style="margin-bottom:5px;"><a href="tech-report-journeys-neal-schon-and-jonathan-cain-credit-their-wi-4031.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4031. Tech Report: Journey’s Neal Schon and Jonathan Cain Credit Their Wives for Ending Bitter Feud</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

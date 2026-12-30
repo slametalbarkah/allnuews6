@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates</title>
+    <meta name="description" content="Build a desktop PDF reader or document-AI tool in Electron and you hit the same wall quickly: real academic papers hide critical labels inside rasterized d">
+    <meta name="keywords" content="zero, python, native, electron, mapping, macos">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates">
+    <meta property="og:description" content="Build a desktop PDF reader or document-AI tool in Electron and you hit the same wall quickly: real academic papers hide critical labels inside rasterized d">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7qskbau17bkyf7v3mbsc.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T11:26:41+07:00">
+    <meta name="pubdate" content="2026-12-30T11:22:23+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7qskbau17bkyf7v3mbsc.png"], "datePublished": "2026-12-30T11:22:23+07:00", "dateModified": "2026-12-30T11:26:41+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnuews6/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnuews6/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnuews6/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates", "item": "https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF ?", "acceptedAnswer": {"@type": "Answer", "text": "Build a desktop PDF reader or document-AI tool in Electron and you hit the same wall quickly: real academic papers hide critical labels inside rasterized diagrams (such as Fig. 4 in 3D Gaussian Splatting, where callouts like \"Clone / Split / Optimization continues\" live inside an embedded bitmap), w"}}, {"@type": "Question", "name": "What are the key details about Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF ?", "acceptedAnswer": {"@type": "Answer", "text": "Most Electron teams reach straight for Python—bundling an embedded interpreter, PyTorch or ONNX Runtime, and PaddleOCR weights inside the app package. That decision usually breaks desktop distribution before the product finds traction. Installers balloon from ~100 MB to well over 1 GB, native wheels"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-30T11:22:23+07:00">
+    <meta property="article:modified_time" content="2026-12-30T11:26:41+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates">
+    <meta name="twitter:description" content="Build a desktop PDF reader or document-AI tool in Electron and you hit the same wall quickly: real academic papers hide critical labels inside rasterized d">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7qskbau17bkyf7v3mbsc.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-30T11:22:23+07:00">30 Dec 2026, 11:22 (5 mins ago)</time> &bull; ⏱️ 8 min read (1661 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates%20https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Zero-Python Native OCR in Electron: Mapping macOS Vision & Windows WinRT to PDF Coordinates&url=https://slametalbarkah.github.io/allnuews6/artikel/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Build a desktop PDF reader or document-AI tool in Electron and you hit the same wall quickly: real academic papers hide critical labels inside rasterized diagrams (such as Fig.</li><li style='margin-bottom:6px;'>Most Electron teams reach straight for Python—bundling an embedded interpreter, PyTorch or ONNX Runtime, and PaddleOCR weights inside the app package.</li><li style='margin-bottom:6px;'>While building and open-sourcing Insitu (原页) (v1.0.3, Apache-2.0 open core under Half Studio, source on GitHub fengfuwan/insitu), I took a strictly zero-Python, zero-bundled-model route: dispatch native OS OCR across all three desktop platforms (macOS Vision + PDFKit, Windows 10/11 WinRT OcrEngine + PdfDocument, Linux pdftoppm + Tesseract TSV), and keep every coordinate inversion, PNG header read, bitmap rotation, conservative orientation vote, and vector deduplication rule inside headless, DOM-free pure TypeScript.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4341"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4341"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4341"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Zero-Python Native OCR in Electron: Mapping macOS Vision &amp; Windows WinRT to PDF Coordinates" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7qskbau17bkyf7v3mbsc.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4341">Build a desktop PDF reader or document-AI tool in Electron and you hit the same wall quickly: real academic papers hide critical labels inside rasterized diagrams (such as Fig. 4 in 3D Gaussian Splatting, where callouts like "Clone / Split / Optimization continues" live inside an embedded bitmap), while scanned lecture decks and legacy textbooks carry no text layer at all. Rendering translated overlays back in place demands exact OCR bounding boxes anchored to PDF coordinates.</p>
+<p>Most Electron teams reach straight for Python—bundling an embedded interpreter, PyTorch or ONNX Runtime, and PaddleOCR weights inside the app package. That decision usually breaks desktop distribution before the product finds traction. Installers balloon from ~100 MB to well over 1 GB, native wheels drift across Apple Silicon and x64, Windows Defender quarantines unpacked binaries, and first-run environment errors turn away owners before they ever open page one.</p>
+<p>While building and open-sourcing Insitu (原页) (v1.0.3, Apache-2.0 open core under Half Studio, source on GitHub fengfuwan/insitu), I took a strictly zero-Python, zero-bundled-model route: dispatch native OS OCR across all three desktop platforms (macOS Vision + PDFKit, Windows 10/11 WinRT OcrEngine + PdfDocument, Linux pdftoppm + Tesseract TSV), and keep every coordinate inversion, PNG header read, bitmap rotation, conservative orientation vote, and vector deduplication rule inside headless, DOM-free pure TypeScript.</p>
+<p>For the full five-layer architecture of Insitu's academic translation pipeline, read Inside Insitu: Vector Table Locking, 32-Point Color Clustering, Zero-Python Native OCR &amp; Monotonic Sync Scroll. This article zooms all the way into the two subsystems desktop engineers ask about most—and where documentation is thinnest:.</p>
+<p>Every function name, constant, formula, and test assertion below is verified straight against src/main/parsers/ocr.ts, src/main/parsers/pdfOrientation.ts, src/main/parsers/pdf.ts, and src/renderer/src/core/pdfLayout.ts in the open-source repository.</p>
+<p>Running Python OCR behind a Linux server container is routine. Shipping that exact stack inside an end-user Electron desktop app triggers four compounding failure modes:.</p>
+<p>Sources indicate that meanwhile, modern desktop operating systems already ship battle-tested, hardware-accelerated OCR and PDF rendering APIs. macOS provides Vision (backed by the Apple Neural Engine and GPU) alongside PDFKit; Windows 10/11 ships Windows.Data.Pdf.PdfDocument and Windows.Media.Ocr.OcrEngine out of the box; Linux desktop distributions ship poppler-utils and tesseract-ocr as standard system packages. A local-first Electron app has no reason to ship a private Python universe.</p>
+<p>In src/main/parsers/ocr.ts, engine selection follows an explicit OS priority chain paired with session-cached capability detection:.</p>
+<p>Two operational guardrails make this resilient on messy user machines:.</p>
+<p>In a recent development, getting text back from an OCR engine is the easy half. The stubborn bug that breaks desktop PDF tools is coordinate drift—translated masks sliding half a line too low, creeping farther off near the bottom margin, or shifting horizontally by a fixed margin across every diagram callout.</p>
+<p>Eliminating coordinate drift starts with putting all three coordinate spaces side by side:.</p>
+<p>Both Windows WinRT and Linux Tesseract report bounding rectangles in top-left pixel space (+Y pointing downward), whereas PDF geometry—and Insitu's unified parser representation—lives in bottom-left point space (+Y pointing upward).</p>
+<p>It has been revealed that the classic off-by-one-line bug during Y-axis inversion is computing pageHeight - topPt and forgetting to subtract heightPt. That produces the box's top edge in PDF coordinates instead of its bottom-left origin, shifting every single translated overlay upward by one full line height.</p>
+<p>Here is the verified pixelBoxToPdfBox() implementation from src/main/parsers/ocr.ts, complete with finiteness checks and clamping to [0, pageSize]:.</p>
+<p>Plug in a real assertion from ocr.smoke.ts: a 1000 × 2000 px rendered image mapped onto a 500 × 1000 pt PDF page (scaleX = scaleY = 0.5), with OCR pixel box { left: 100, top: 200, width: 400, height: 50 }. We get x = 50, width = 200, topPt = 100, height = 25, and bottom edge y = 1000 - (100 + 25) = 875 pt. When the renderer converts back to CSS top-left pixels via (pageHeight - (y + height)) * scale, (1000 - (875 + 25)) lands back on 100 pt with zero sub-pixel drift.</p>
+<p>Even a mathematically flawless Y-flip still produces systematic page-wide offsets on cropped proceedings papers, press-bleed preprints, and scanned textbooks if your OCR renderer disagrees with pdf.js on page bounds.</p>
+<p>Sources indicate that in the PDF specification, MediaBox defines physical sheet dimensions, whereas CropBox defines the visible clipped page area—and many academic PDFs trim binding margins via a non-zero-origin CropBox such as [36, 48, 559, 794]. pdf.js's page.getViewport({ scale: 1, rotation }) defaults to CropBox.</p>
+<p>If a macOS helper lazily calls PDFPage.thumbnail(of:for: .mediaBox) (or renders MediaBox), two errors stack immediately:.</p>
+<p>VisionOCR-v5 bans both thumbnail(of:) and .mediaBox. Instead, it reads let bounds = page.bounds(for: .cropBox), clips an offscreen CGContext to (outWidth, outHeight), applies the rotation matrix, and explicitly translates by ctx.translateBy(x: -bounds.origin.x, y: -bounds.origin.y) right before ctx.drawPDFPage(cgPage). When OCR rasterization and the pdf.js  share the exact same CropBox viewport and rotation, every bounding box locks onto its source glyph.</p>
+<p>With coordinate unification established, let's walk through all three zero-Python engines in src/main/parsers/ocr.ts and the real-world OS quirks each one has to neutralize.</p>
+<p>It has been revealed that calling macOS Vision and PDFKit from Electron does not require maintaining an Objective-C++ N-API addon (which breaks across Electron ABI bumps) or shipping universal prebuilt binaries. Insitu compiles a tiny Swift helper on first use and caches it privately:.</p>
+<p>Windows 10 and 11 include two built-in WinRT APIs that eliminate every external binary dependency: Windows.Data.Pdf.PdfDocument (native PDF rasterizer) and Windows.Media.Ocr.OcrEngine (offline OCR). Electron's main process invokes them directly through powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass with windowsHide: true so no console window flashes.</p>
+<p id="sec-mid-4341">Making this production-solid requires handling five concrete Windows pitfalls:.</p>
+<p>Recognizer initialization also follows an explicit fallback cascade: en-US → first en* tag in AvailableRecognizerLanguages → TryCreateFromUserProfileLanguages(). If none is installed, the script exits with code 3, letting extractOcrLines() fall back to Tesseract or degrade gracefully.</p>
+<p>On Linux—and as the fallback tier on macOS/Windows—Insitu pairs pdftoppm (poppler-utils) with tesseract CLI, again shipping zero native image libraries (no sharp, no canvas, no ImageMagick).</p>
+<p>Sources indicate that scanned decks and archived papers frequently contain sideways 90° or upside-down 180° pages exported without a PDF /Rotate flag. Yet aggressive auto-rotation is far more destructive than doing nothing.</p>
+<p>Academic PDFs are packed with upright pages whose text-character count is dominated by rotated elements:.</p>
+<p>It has been revealed that src/main/parsers/pdfOrientation.ts therefore enforces an iron rule: when in doubt, keep delta = 0 and leave rare edge cases to manual single-page rotation (extractPdfSinglePage)—never mis-rotate an upright page. detectPageOrientation() chains six deterministic gates:.</p>
+<p>Look closely at Gate 6, Rule ③ (the hard upright veto): as soon as the interior of the page contains at least 15 upright 0° letters—even a single figure or table caption—detectPageOrientation() returns delta: 0 (upright-content-present), vetoing even a massive 90°-rotated ablation table.</p>
+<p>Inside extractPdfText(), orientation runs in two staged passes so healthy pages pay zero redundant OCR cost:.</p>
+<p>According to recent reports, once OCR boxes land in bottom-left PDF pt space, they have to coexist cleanly with pdfjs vector prose, locked table cells, and math equations. Four details across pdf.ts and pdfLayout.ts keep hybrid pages crisp.</p>
+<p>Triggering OCR only on zero-text pages misses every modern conference paper whose architecture figures are embedded PNGs or JPEGs. In pdf.ts, extractSinglePage() inspects page.getOperatorList() against five pdfjs.OPS image-painting operators (paintImageMaskXObject, paintImageMaskXObjectRepeat, paintImageXObject, paintInlineImageXObject, paintSolidColorImageMask) to flag hasImage.</p>
+<p>According to recent reports, selectPagesForOcr(pages, mode) then dispatches cleanly across 'off', 'scanned-only' (frags.length === 0), and default 'auto' (frags.length === 0 || p.hasImage). Just as vital is a subtle fallback guard in extractPdfText(): on a scanned paper carrying only a vertical arXiv watermark, the horizontal text filter (tx[0] &lt;= 0 || Math.abs(tx[1]) &gt; tx[0] * 0.3) leaves frags.length === 0. Because pages.length &gt; 0, Insitu refuses to drop into coordinate-free simple fallback text extraction and routes the page straight into OCR.</p>
+<p>When vector runs and OCR boxes share a page, vector text always wins:.</p>
+<p>Anyone who has run macOS Vision on dense chemistry or systems diagrams has hit this quirk: Vision occasionally merges two vertically adjacent short labels (e.g., "cytosine" stacked directly above "H") into one abnormally tall single-line bounding box.</p>
+<p>If your typesetter derives overlay font size blindly from bbox.height, a tiny 7pt diagram callout suddenly explodes into a 20pt headline obliterating surrounding arrows.</p>
+<p>It has been revealed that estimateSourceFontSize() inside src/renderer/src/core/pdfLayout.ts neutralizes this with pure geometry. After trimming Vision's padding (heightBased = raw * 0.8), it estimates the string's 1em width (emW = estimateTextEmWidth(...)) and cross-checks against the box's actual horizontal width:.</p>
+<p>Combined with capping hybrid-page OCR diagram callouts at pageBaseFont * 0.88 and skipping unchanged acronyms or numbers via isUnchangedTranslation(), raster figure labels sit quietly inside their native diagram geometry:.</p>
+<p>Industry observers note that figure 1: Live capture on page 6 of 3D Gaussian Splatting — rasterized diagram callouts ("Clone / Split / Optimization continues") inside Fig. 4 are extracted via native OCR, mapped back to PDF points, deduplicated against vector text, and typeset cleanly without disturbing arrows or Gaussians.</p>
+<p>According to recent reports, cross-platform desktop OCR rots fast when testing requires manually launching Electron on three operating systems. Because Insitu keeps coordinate transforms, script builders, JSON/TSV parsers, PNG header reading, PPM rotation, and orientation voting inside pure Node-runnable TypeScript, two deterministic suites verify every invariant in milliseconds in headless CI:.</p>
+<p>Before shipping native OCR in your own Electron app, lock down these five checks:.</p>
+<p>None of this pipeline depends on shipping a gigabyte of Python weights. It holds together because every subtle failure mode is handled deterministically at the right seam: lean on native macOS Vision and Windows WinRT engines, unify all three coordinate spaces onto CropBox points, gate auto-rotation conservatively, cross-check Vision's tall boxes against character width, and weld every bug fix into headless millisecond smoke tests.</p>
+<p>That restraint is the same principle behind Why I Decided to Build Only Half the Software—never push hundreds of megabytes of redundant runtime onto a user's disk, and never ask a probabilistic model to guess deterministic geometry.</p>
+<p id="sec-end-4341">Recent findings suggest that originally published at fengfuwan.com by **Feng Fuwan (Half Studio). Open-source Insitu desktop core: fengfuwan/insitu (Apache-2.0).</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="how-to-make-a-vision-board-for-2027-the-best-pictures-quotes-book-139.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">How to Make a Vision Board for 2027: The Best Pictures, Quotes &amp; Books to Manifest Your Goals for the Upcoming Year</a></li><li><a href="react-native-chip-input-with-autocomplete-expo-2637.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">React Native chip input with autocomplete (Expo)</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/fengfuwan/zero-python-native-ocr-in-electron-mapping-macos-vision-windows-winrt-to-pdf-coordinates-460g" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-how-i-built-a-100-offline-engineering-ai-30-interactive--4340.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4340. Breaking: How I Built a 100% Offline Engineering AI &amp; 3</a></div>
+        <div><a href="how-i-generate-projector-sewing-patterns-in-the-browser-4345.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4345. How I generate projector sewing patterns in the browser &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-building-a-cat-cross-stitch-pattern-generator-quant-4346.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4346. Latest Update: Building a cat cross stitch pattern generator: quantisation, symbol assignment and Pattern Keeper PDF layout
+        </a>
+        
+        <a href="for-first-time-in-decades-south-koreas-foreign-adoptions-are-at-z-3644.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3644. For first time in decades, South Korea’s foreign adoptions are at zero
+        </a>
+        
+        <a href="allegiant-air-axes-6-home-city-routes-for-2027-adds-zero-3540.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3540. Allegiant Air Axes 6 Home-City Routes For 2027, Adds Zero
+        </a>
+        
+        <a href="tech-report-pocketnt-run-windows-on-arm64-programs-natively-on-an-3293.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3293. Tech Report: PocketNT: Run Windows on ARM64 programs natively on Android
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-the-gate-still-refuses-a-short-test-peaked-at-418-mib-4331.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4331. Tech Report: The gate still refuses. A short test peaked at 418 MiB.</a></li><li style="margin-bottom:5px;"><a href="why-spf-and-dkim-can-both-pass-while-dmarc-still-fails-4332.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4332. Why SPF and DKIM can both pass while DMARC still fails</a></li><li style="margin-bottom:5px;"><a href="we-unzipped-the-pptx-files-from-5-ai-slide-tools-and-found-4-comp-4333.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4333. We unzipped the .pptx files from 5 AI slide tools and found 4 completely different shortcuts</a></li><li style="margin-bottom:5px;"><a href="why-tofixed2-gave-my-lens-calculator-the-wrong-f-number-4335.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4335. Why toFixed(2) gave my lens calculator the wrong f-number</a></li><li style="margin-bottom:5px;"><a href="i-converted-100-heic-photos-to-jpeg-at-quality-90-98-got-bigger-4337.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4337. I converted 100 HEIC photos to JPEG. At quality 90, 98 got bigger</a></li><li style="margin-bottom:5px;"><a href="i-turned-github-repos-into-pixel-art-adventures-you-can-walk-arou-4339.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4339. I turned GitHub repos into pixel-art adventures you can walk around in</a></li><li style="margin-bottom:5px;"><a href="breaking-how-i-built-a-100-offline-engineering-ai-30-interactive--4340.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4340. Breaking: How I Built a 100% Offline Engineering AI &amp; 30 Interactive 60fps Simulators for Wastewater Engineers (Qwen3 + TinyASR WASM + Tauri)</a></li><li style="margin-bottom:5px;"><a href="zero-python-native-ocr-in-electron-mapping-macos-vision-windows-w-4341.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4341. Zero-Python Native OCR in Electron: Mapping macOS Vision &amp; Windows WinRT to PDF Coordinates</a></li><li style="margin-bottom:5px;"><a href="how-i-generate-projector-sewing-patterns-in-the-browser-4345.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4345. How I generate projector sewing patterns in the browser</a></li><li style="margin-bottom:5px;"><a href="latest-update-building-a-cat-cross-stitch-pattern-generator-quant-4346.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4346. Latest Update: Building a cat cross stitch pattern generator: quantisation, symbol assignment and Pattern Keeper PDF layout</a></li><li style="margin-bottom:5px;"><a href="modelling-a-safety-and-health-consulting-firm-in-plain-js-3-track-4347.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4347. Modelling a safety and health consulting firm in plain JS: 3 tracks, consultant utilisation, re-visit loss</a></li><li style="margin-bottom:5px;"><a href="tech-report-journeys-neal-schon-and-jonathan-cain-credit-their-wi-4031.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4031. Tech Report: Journey’s Neal Schon and Jonathan Cain Credit Their Wives for Ending Bitter Feud</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
