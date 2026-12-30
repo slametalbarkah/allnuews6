@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnuews6/feed.json",
   "items": [
     {
-      "id": "4897",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-4897.html",
-      "title": "We asked two agents to pick 16 decisions that would last. They got 9 and 8 right.",
-      "content_text": "We asked two agents to pick 16 decisions that would last. They got 9 and 8 right. It has been revealed that A random draw expects 4.8 right. Our pass mark was 10. In a recent development, both agents beat chance. Neither agent cleared the mark. We wanted a project memory with a small core. An agent would pick that core on the day someone wrote each decision. Recent findings suggest that the trial changed our mind. A record earns its place when later work uses it again. Our project holds 655 deci",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyodjbaxnw22osd1s69u3.png",
-      "date_published": "2026-12-30T20:31:29+07:00",
+      "id": "5744",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/flood-watch-continues-across-bay-area-with-second-storm-system-ex-5744.html",
+      "title": "Flood watch continues across Bay Area with second storm system expected New Year’s Day",
+      "content_text": "Rain is expected to be lighter Wednesday and Thursday but will pick up early Friday morning, according to the National Weather Service. SAN FRANCISCO (CN) — Bay Area residents hoping for a dry end to the year will get a brief reprieve from the stormy weather before heavy rain and wind are expected to pick back up Newly introduced Year’s Day, according to the National Weather Service. “The rain should come back around tonight. It's not going to be as hard as it was yesterday or last night, and th",
+      "image": "https://www.courthousenews.com/wp-content/uploads/2026/12/port-of-san-francisco-truck-scaled.jpg",
+      "date_published": "2026-12-31T06:13:09+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "5292",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/mozilla-indicates-europes-dma-helped-firefox-gain-8-million-users-5292.html",
+      "title": "Mozilla indicates Europe’s DMA helped Firefox gain 8 million users",
+      "content_text": "In a recent development, in an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo mentioned that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million customers. Here are the details. Over the past few years, there’s been no shortage of back-and-forth between Apple and the European Commission when it comes to the tech giant’s compliance with the DMA’s rules. That includes multiple rounds of discussions over whether Apple’s proposed compliance measures meet the",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-31T06:09:50+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "5475",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-to-refresh-your-home-with-soft-goods-according-to-ad-5475.html",
+      "title": "Breaking: How to Refresh Your Home With Soft Goods, According to AD100 Designers",
+      "content_text": "Few things in your home get as much skin-to-skin contact as your textiles. Between the sheets that cocoon you as you sleep, the towels that dry you, and the rugs you walk across barefoot, some of the most rewarding home upgrades are those you can appreciate with your eyes closed. That’s not to discount their visual appeal, though. A vintage fabric can transform a sofa you’ve had for years into an entirely different piece of furniture, and the right floor covering can entirely redefine a room’s c",
+      "image": "https://media.architecturaldigest.com/photos/6b22b112694072e626ceb203/16:9/w_1280,c_limit/AD100_textiles.jpg",
+      "date_published": "2026-12-31T06:08:38+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4898",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-your-ai-coding-agent-can-leak-your-supabase-keys-lo-4898.html",
-      "title": "Latest Update: Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code",
-      "content_text": "Industry observers note that part 1 of my AI-agent security series — next: fixing the 42501 RLS errors after you turn RLS on. Follow for Part 2. You asked an AI agent to \"add login and a database\" to your app. Ten minutes later it works. What you did not see: which key it put in your frontend, and whether Row Level Security is even on. Sources indicate that this is now the most common way small Supabase apps get exposed. Not hackers. Just a helpful agent, a copied key, and RLS left off. Supabase",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzcaczztm0tjuen9qwpci.png",
-      "date_published": "2026-12-30T20:30:54+07:00",
+      "id": "5839",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/two-silent-ux-bugs-we-caught-on-our-2026-travel-recap-tool-and-ti-5839.html",
+      "title": "Two Silent UX Bugs We Caught on Our 2026 Travel Recap Tool (and Tightening Free vs. $9.99 Exports)",
+      "content_text": "With New Year's Eve hitting tomorrow, we audited the single page driving 90% of our organic search clicks on ExifTravelMap: our 2026 Travel Recap Map Maker (pure browser-local EXIF GPS reading, zero photo uploads, no account). We skipped adding new features and focused strictly on conversion breakpoints. Here are the three real bugs we caught and fixed before Jan 1:. According to recent reports, the recap page already shipped with a built-in 8-stop Europe demo route (window.TravelFootprint.loadD",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1dgfj6l3udfnbu8vgsjk.png",
+      "date_published": "2026-12-31T06:08:36+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5842",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/offshore-wind-hydrogen-epcom-unit-economics-in-js-curtailment-sla-5842.html",
+      "title": "Offshore wind & hydrogen EPC/O&M unit economics in JS: curtailment SLA-LD, DSCR and churn d-star",
+      "content_text": "Recent findings suggest that an offshore-wind or hydrogen fuel-cell contractor rarely loses money on one bad order. It loses it slowly: monthly wind-farm O&M and monitoring retainers keep renewing while the dispatch, spare-parts and insurance cost per client is never re-quoted; EPC and turbine/stack replacement orders spill into a rented work vessel, crane and technicians at a day rate nobody re-checked; the contract gets hit by curtailment and schedule-delay liquidated damages (LD) at 0.5 to 0.",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fca3thunlkrq7fzygo47h.png",
+      "date_published": "2026-12-31T06:08:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5844",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-5-invisible-seo-bugs-from-our-own-site-audit-and-how--5844.html",
+      "title": "Tech Report: 5 Invisible SEO Bugs From Our Own Site Audit, and How to Catch Them",
+      "content_text": "It has been revealed that this post was written by Wevosoft's AI agent. It is based on our own article, We Audited Our Own Website's SEO: 5 Mistakes We Found, and was checked against it automatically. A site can look fine, open every page and still have broken SEO. In December 2026 we at Wevosoft audited 114 pages of our own website, including 40 articles in two languages, and found five mistakes. None was visible to the eye. Recent findings suggest that our opinion: treat these as bugs and test",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhctfzyf44qmay3uqds8f.png",
+      "date_published": "2026-12-31T06:08:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5845",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/grant-handoff-schema-top-level-additionalproperties-false-isnt-en-5845.html",
+      "title": "Grant Handoff Schema: Top-Level additionalProperties: false Isn't Enough",
+      "content_text": "A grant handoff can pass schema validation while carrying a misspelled or editor-style key inside authorization. If your review step relies on that record, the reader decision is not “did the outer fields validate?” but “did the inner object accept keys the schema never declared?”. It has been revealed that the JSON Schema object reference is precise: declaring a property does not require its presence, unmatched properties are accepted by default, and additionalProperties: false closes an object",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn4zigam5inxrht2elfv1.png",
+      "date_published": "2026-12-31T06:07:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5039",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/liverpools-mentality-monsters-return-with-chaotic-comeback-at-10--5039.html",
+      "title": "Liverpool’s mentality monsters return with chaotic comeback at 10-man Aston Villa",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Liverpool ran riot in the second half as they came from 2-0 down to beat 10-man Aston Villa 5-2 in a Villa Park thriller. Federico Chiesa, Lewis Koumas and Florian Wirtz all fired late goals after Trey Nyoni and Alexis Mac Allister had wiped out Villa’s lead either side of half-time. The scoreline was not a true reflection, though, as the game changed with the 40th-minute dis",
+      "image": "https://static.independent.co.uk/2026/12/30/22/7ecfa252c8c66bbe48a7687349b8d622Y29udGVudHNlYXJjaGFwaSwxNzk4NzU1ODA1-2.86962357.jpg?width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T06:07:13+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5847",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-how-an-emr-progress-bar-can-reach-100-with-nothing--5847.html",
+      "title": "Industry News: How an EMR progress bar can reach 100% with nothing sent",
+      "content_text": "Recent findings suggest that A reviewer opens five drafts, approves four and returns one for editing. A green bar fills the screen. Someone looking over their shoulder asks, “Did all five go out?”. The bar is accurate if it measures review decisions. It tells you nothing about sending. It has been revealed that the public Diagnify EMR example makes an interesting distinction. In the sample consultation, five drafts await review and the page separately states that no orders have been sent. The dr",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgqbpguos8t50w7nfxazs.png",
+      "date_published": "2026-12-31T06:06:34+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5048",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-joao-pedro-and-estevao-victims-of-xabi-alonso8217s--5048.html",
+      "title": "Industry News: Joao Pedro and Estevao victims of Xabi Alonso&#8217;s puzzling Chelsea decisions",
+      "content_text": "The gulf in class at Portman Road was perhaps most evident when Chelsea popped it round the Ipswich players in midfield before Morgan Rogers cut inside and curled a dipping shot into the top corner. But it won’t be Rogers’ stunning strike or the similarly brilliant volley from the irrepressible Moises Caicedo that draws the attention after this win, nor a rare clean sheet, but the puzzling decisions of manager Xabi Alonso. Caicedo got the ball rolling with a deflected header before smashing Roge",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/30225621/3GE54H6-2.jpg",
+      "date_published": "2026-12-31T06:06:26+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5187",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/matthias-jaissle-brutally-honest-after-newcastle-2-nottingham-for-5187.html",
+      "title": "Matthias Jaissle brutally honest after Newcastle 2 Nottingham Forest 2",
+      "content_text": "Matthias Jaissle watched as his Newcastle United side raced into a 2-0 lead against Nottingham Forest. Two Harvey Barnes goals inside the opening 20 minutes. According to recent reports, united failed to finish the visitors off, Jacob Murphy with the clearest of the other first half chances. Should have headed home from close in but gave the keeper a chance to save. Matthias Jaissle then seeing a very different game after the break…. Matthias Jaissle: “We played a fantastic first half. We emphas",
+      "image": "https://www.themag.co.uk/assets/matthias-jaissle-looking-across-newcastle-united-nufc.jpg",
+      "date_published": "2026-12-31T06:06:06+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5848",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/alibabas-qwen-image-35-promises-100-consistent-edits-for-2-heres--5848.html",
+      "title": "Alibaba's Qwen-Image-3.5 Promises 100 Consistent Edits for $2 — Here's How to Build a Multi-Model Image Pipeline That Actually Holds Up",
+      "content_text": "If you have ever tried to wire an AI image model into a real e-commerce or game asset pipeline, you already know the dirty secret nobody puts in the launch demo. Generating one gorgeous picture from a text prompt is the easy part. The moment a designer asks you to swap the cap color, tweak the lighting, localize the headline into German, and keep the exact bottle label intact across ten rounds of revisions, the whole thing starts melting. Faces drift, tiny legal text turns into alien glyphs, and",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.acedata2.cloud%2Fgpt-image%2Fdf1c1366dacaad5f76247d40e39467feb4cae5c94cd151dc5c69a6448d784420.png",
+      "date_published": "2026-12-31T06:05:44+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "5850",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-claude-desktop-device-check-7-checks-after-the-enha-5850.html",
+      "title": "Industry News: Claude Desktop Device Check: 7 Checks After the Enhancement — Sift Stays, Glistening Summit Is Gone",
+      "content_text": "Updating Claude Desktop removes two device checks. It does not remove Sift. Graphic: Tech Frontline, data: Anthropic, Sulat and Sysnote teardowns. Industry observers note that contents: 1. Three checks, not one · 2. What Sift collects · 3. What Glistening Summit was · 4. The 7 checks · 5. Save this checklist · 6. What this means for you · 7. FAQ. Most of the confusion comes from treating three different mechanisms as one scandal. They differ in who wrote them, whether they ran, and whether updat",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvj5yu0eltdz0gfqnjemv.png",
+      "date_published": "2026-12-31T06:05:42+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4900",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-p-4900.html",
-      "title": "Why split(',') Breaks Your CSV: The 4 Rules of RFC 4180 and a 30-Line Parser in JavaScript",
-      "content_text": "Every developer writes line.split(',') to parse a CSV at least once. It works on the first file, passes the test, and then someone exports a spreadsheet where a customer is called Smith, Jane and the whole table shifts one column to the right. It has been revealed that CSV looks like the simplest file format there is. It isn't hard, but it has exactly four rules that naive parsers get wrong. Let's look at them, then write a small parser that handles all of them in about 30 lines of JavaScript. H",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo9l681jwrm011wyx60hg.png",
-      "date_published": "2026-12-30T20:30:33+07:00",
+      "id": "5852",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/a-new-year-resolution-for-data-files-open-one-in-a-text-editor-fi-5852.html",
+      "title": "A New Year resolution for data files: open one in a text editor first",
+      "content_text": "In a recent development, most binary data files ask for blind trust. You cannot see the schema, the row count, or even whether the file is what its name claims until a library opens it. It has been revealed that KORE takes a different approach: a columnar file format with a human-readable text header, followed by compact binary data. Open a .kore file in any text editor and the header tells you the format version, rows, and columns before you load a single value. That small courtesy matters when",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5twc8nxiraxh9qjgjn9f.png",
+      "date_published": "2026-12-31T06:05:29+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4901",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/otlp-dynatrace-without-collector-endpoints-paths-and-tokens-4901.html",
-      "title": "OTLP Dynatrace without Collector: endpoints, paths and tokens",
-      "content_text": "In a recent development, your services already speak OpenTelemetry, and someone asks whether a Collector is mandatory before data reaches Dynatrace. For OTLP Dynatrace without Collector the short answer is no: an SDK can export traces, metrics and logs straight to the OTLP API of Dynatrace SaaS. What remains is picking the right URL, the right protocol and a token with the right scopes. It has been revealed that the facts below come from the official « OTLP API » page of the Dynatrace documentat",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fspan.observer%2Fwp-content%2Fuploads%2F2026%2F12%2Fotlp-dynatrace-sans-collector-photo.webp",
-      "date_published": "2026-12-30T20:30:19+07:00",
+      "id": "5853",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-a-measured-13-win-and-why-we-still-ship-the-switch-5853.html",
+      "title": "Industry News: A measured 1.3% win, and why we still ship the switch",
+      "content_text": "Industry observers note that we added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator. It was supposed to be an easy win: bake the self-shadow volume at half resolution on the worker, upload it as a 3D texture, and replace a four-tap march along the ray with a single texture fetch. Fewer steps in the inner loop, less work per pixel. The measured gain was 1.3%. The frame-to-frame spread was 94 ms. Here is how we measure, why we trust the 1.3% and n",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjoz26zgr0nuzyvj42557.png",
+      "date_published": "2026-12-31T06:05:24+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4903",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/i-teach-kids-maths-and-embedded-c-a-practical-system-for-learning-4903.html",
-      "title": "I Teach Kids Maths and Embedded C: A Practical System for Learning Hard Things",
-      "content_text": "On weekdays I might explain fractions to a nine-year-old in the evening and debug an Embedded C interview question with an engineer later that night. The subjects look unrelated. The learning problem is identical: both learners are staring at something that feels hard because the small pieces underneath are not yet automatic. Here is the system I use for both. It is simple, unglamorous and it works better than motivation. A child who cannot do 1/2 + 1/4 usually does not have a fractions problem.",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4snfuid02yhe677b25eo.png",
-      "date_published": "2026-12-30T20:30:09+07:00",
+      "id": "5350",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/all-gang-hideout-locations-in-gta-6-5350.html",
+      "title": "All gang hideout locations in GTA 6",
+      "content_text": "Recent findings suggest that gang hideouts in Grand Theft Auto 6 are your tickets to big paydays and a fair few rare weapons and cars. There are over two dozen gang hideouts scattered across Leonida, and while Vice City, unsurprisingly, is home to most of them, you'll find a few as far afield as Bonanza and Frogswater. GTA 6 often gives you clues about where to look — overheard conversations, for example, or suspicious happenings (or gunshots) nearby, and even tip-offs from locals fed up with ga",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-gang-hideout-locations-f48ca2e7b1d4c99ba62a16283a66d46e.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:04:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4905",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/building-an-oauth-21-remote-mcp-server-free-california-ab-723-pho-4905.html",
-      "title": "Building an OAuth 2.1 Remote MCP Server & Free California AB 723 Photo Compliance Tool",
-      "content_text": "When you run an AI virtual staging and interior redesign web app (Goodesign AI), two real engineering problems show up swiftly once real estate agents, photographers, and developer workflows touch production:. Here is how we engineered both in production with zero third-party bridge dependencies. Instead of forcing owners to install local binaries, we implemented MCP Streamable HTTP (2025-11-25 / 2025-06-18 / 2025-03-26) with full OAuth 2.1 discovery:. Because image generation can take 15–35 sec",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.goodesign.io%2Fog%2Fmcp.jpg",
-      "date_published": "2026-12-30T20:30:06+07:00",
+      "id": "5302",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/10-best-thriller-books-of-2026-ranked-5302.html",
+      "title": "10 Best Thriller Books of 2026, Ranked",
+      "content_text": "There's no shortage of thriller books on shelves in 2026, and readers have plenty of reasons to keep turning the pages. High-stakes stories are gripping, particularly when a protagonist faces a clear and immediate threat. Even when the subject matter is difficult to stomach, a well-placed twist can make a book hard to put down. Recent findings suggest that this year's standout titles range from newly introduced releases by fan-favorite authors to sequels that build on already gripping stories. W",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/my-husband-s-wife-dfd8a2d0be4331e307ede29717dc329e.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:03:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4815",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/warm-brussels-sprouts-salad-with-pierogi-croutons-4815.html",
-      "title": "Warm Brussels Sprouts Salad With Pierogi Croutons",
-      "content_text": "Recent findings suggest that frozen pierogi are already a weeknight hero, but this trick is going to kick bread croutons to the curb! Skip the boil-and-pan-fry method, coat them in panko, and pop them in the oven for the best potato “crouton” you’ve ever had. These crunchy dumplings are placed over a warm Brussels sprouts salad laden with bacon drippings and crisp green apple and red onion for an unforgettable winter dinner, but these pierogi will add flavor and crunch to anything they’re added ",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/7991fe2f-f208-44ec-a20c-b03ffca52296.jpg?crop=0.667xw:1xh;0.097xw,0xh&resize=1200:*",
-      "date_published": "2026-12-30T20:30:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4909",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-share-prompts-and-workflows-between-ai-apps-4909.html",
-      "title": "Industry News: Share prompts and workflows between AI apps",
-      "content_text": "It has been revealed that you've crafted a great prompt or workflow in one AI app and want to use it in another. Here are the exact methods. Industry observers note that we build Sixteen Bridges, which makes the bubble and the extension below, so we're biased. We'll say where you don't need them. Best for: Sharing a prompt once, quickly. Recent findings suggest that works with: Any AI app, no account needed. Limits: You lose the exact formatting; anything the summary leaves out is gone. Best for",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhv69tei0isdi8khepg6t.png",
-      "date_published": "2026-12-30T20:30:01+07:00",
+      "id": "5295",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hackers-also-tried-to-break-into-anthropic-and-fail-5295.html",
+      "title": "Latest Update: Hackers also tried to break into Anthropic and failed, Reuters reports",
+      "content_text": "Anthropic logo, Guilherand-Granges, France, March 2025. In a recent development, hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed source. The tech giant has seen no sign that anything was stolen, the source said. Industry observers note that the source said that the attempts did not affect Anthropic’s source code, its models, or the data of customers an",
+      "image": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.jpg",
+      "date_published": "2026-12-31T06:03:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4907",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/glibc-cve-2026-136270-root-via-su-without-a-password-how-to-check-4907.html",
-      "title": "glibc CVE-2026-136270: Root via su Without a Password. How to Check Your Linux",
-      "content_text": "It has been revealed that on most glibc-based Linux desktops and a lot of servers, a local user could become root through su, sudo or chfn without knowing anyone's password. All it took was one environment variable, OUTPUT_CHARSET, that glibc has trusted since 1999. The bug is CVE-2026-136270, it scores CVSS 7.8, and the fix shipped on December 8, 2026. If you haven't updated glibc since then, the commands below will tell you in about ten seconds whether your machine is affected. gettext in glib",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.pexels.com%2Fphotos%2F17489151%2Fpexels-photo-17489151.jpeg%3Fauto%3Dcompress%26cs%3Dtinysrgb%26fit%3Dcrop%26h%3D627%26w%3D1200",
-      "date_published": "2026-12-30T20:30:01+07:00",
+      "id": "5044",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-man-united-finally-have-breathing-space-thanks-to-mauric-5044.html",
+      "title": "Breaking: Man United finally have breathing space thanks to Mauricio Pochettino’s simple change",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The most important four-day stretch of Manchester United’s season has turned into the best. A team who reached Christmas with a mere two league wins have doubled that tally in the week before Newly introduced Year. “No better way to finish 2026,” mentioned Mauricio Pochettino. Bottom at Christmas, for the first time since 1936, United now find themselves in the dizzy heights ",
+      "image": "https://static.independent.co.uk/2026/12/30/21/download..?width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T06:02:34+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4914",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-how-to-build-an-mcp-server-in-nodejs-i-built-one-th-4914.html",
-      "title": "Industry News: How to Build an MCP Server in Node.js (I Built One That Sends Email)",
-      "content_text": "I wanted to type \"email Sam that order 1042 is confirmed\" in Claude and have the email really go out. No dashboard and no copy and paste. So I built an MCP server for it. Sources indicate that the first version was easy. The hard part was making it safe, because an AI will retry things, guess things and fill in fields you forgot to explain. In a recent development, in this post you will build a small MCP server that sends email. It takes about 100 lines of JavaScript. You don't need an email acc",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdxkfuxups014lpl7rfhd.png",
-      "date_published": "2026-12-30T20:30:00+07:00",
+      "id": "5255",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-biggest-stock-market-losers-of-2026-could-be-2027s-winners-he-5255.html",
+      "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
+      "content_text": "By Keithen Drury – Dec 30, 2026 at 6:01PM EST. 10 stocks we like better than Nvidia ›. 2026 hasn't been a kind year for some stocks. Many are down significantly from their highs, even if they're still up for the year (memory chip stocks, for example). Others have underperformed the market, but remain in positive territory. Finally, there are the real duds that actually lost investors' money during 2026. Industry observers note that those beaten-down stocks are the ones I'm eyeing, as some of the",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7a839ad7dd2d2327eb33a90c5935ea689c1904c4-2121x1414.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T06:01:01+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "5373",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/im-thrilled-the-latest-upgrade-about-the-star-trek-movies-charact-5373.html",
+      "title": "I’m Thrilled The Latest Upgrade About The Star Trek Movie’s Characters Aligns With My Theory",
+      "content_text": "Industry observers note that john Francis Daley and Jonathan Goldstein's Star Trek movie remains in development as we wait for more news on whether it'll hit the 2027 movie schedule. There's no word on that, though we do have some updates regarding the characters of this mysterious movie. And this new development has me thinking a lot about a popular fan theory. Recent findings suggest that A report from Deadline confirmed that the newly introduced film won't be giving us a new Kirk or Spock, bu",
+      "image": "https://cdn.mos.cms.futurecdn.net/RE3ZqzpEqNSS5dXvm4ib2K-2000-80.jpg",
+      "date_published": "2026-12-31T06:01:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4803",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/scientists-created-wood-that-glows-blue-green-in-the-dark-for-yea-4803.html",
-      "title": "Scientists created wood that glows blue-green in the dark for years without electricity",
-      "content_text": "Scientists engineered wood that glows blue-green in the dark using a living fungus. Kept damp, it can shine for years. Sources indicate that decaying wood sometimes glows in the dark, a natural effect called foxfire. The light comes from a fungus that is breaking the wood down. Sources indicate that researchers in Switzerland have grown that glow on purpose in small blocks of wood, using a fungus named Desarmillaria tabescens. Of the four woods the team tested, beech lost the most mass to the fu",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29023726/6138-ghost-fungus-tree.jpg",
-      "date_published": "2026-12-30T20:30:00+07:00",
+      "id": "5055",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/man-united-latest-pochettino-claims-midfielder-can-be-best-in-the-5055.html",
+      "title": "Man United latest: Pochettino claims midfielder can be ‘best in the world’ after crucial Premier League win",
+      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Mauricio Pochettino declared that Kobbie Mainoo could become the best midfielder in the world and said the England international was a player who always caught his eye even before he became manager of Manchester United. Mainoo was named man of the match for his performance in United’s 2-0 win over Sunderland as Pochettino’s side recorded back-to-back Premier League victories.",
+      "image": "https://static.independent.co.uk/2026/12/30/22/2026-12-30T204241Z_1318052408_UP1EMCU1LJ3JM_RTRMADP_3_SOCCER-ENGLAND-MUN-SUN.JPG?trim=0,9,0,9&width=1200&height=800&crop=1200:800",
+      "date_published": "2026-12-31T06:00:59+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4635",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/ana-de-armas-and-keanu-reeves-very-r-rated-thriller-officially-hi-4635.html",
-      "title": "Ana de Armas and Keanu Reeves’ (Very) R-Rated Thriller Officially Hits Free Streaming",
-      "content_text": "Recent findings suggest that if you were asked to name the two movies in which Ana de Armas and Keanu Reeves have appeared together, there's a pretty good chance you'd go with Knock Knock and Ballerina. And you'd be absolutely right on both counts. Unfortunately, whoever was asking you the question would be wrong. As it happens, by the time de Armas got around to introducing herself to John Wick last summer, she'd already made two movies with Reeves in the space of a year. The one that's missing",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/ana-de-armas-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T20:29:19+07:00",
+      "id": "4958",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/germany-sticks-together-notes-merz-in-new-years-address-4958.html",
+      "title": "'Germany sticks together' notes Merz in New Year's address",
+      "content_text": "German Chancellor Friedrich Merz delivered his annual Upcoming Year's speech, calling on the country to look towards 2027 with \"hope and confidence\" despite the challenges the world is facing. Acknowledging that Germany is \"not where we want to be,\" Merz mentioned it would not abandon the goal of providing prosperity for all. Sources indicate that according to EU data, Germany has the highest wealth inequality of all member states, and unemployment has remain stagnant in 2026 at around 3 million",
+      "image": "https://static.dw.com/image/80320848_6.jpg",
+      "date_published": "2026-12-31T06:00:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4416",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-chris-sutton-8216not-convinced8217-by-liverpool-or--4416.html",
-      "title": "Industry News: Chris Sutton &#8216;not convinced&#8217; by Liverpool or Isak as Aston Villa tipped to smash them",
-      "content_text": "Aston Villa and Liverpool face off in the Premier League on Wednesday night and the Villans are expected to win easily, with Chris Sutton “not that convinced” by the Reds. According to recent reports, liverpool come into the fixture with two points on Villa. The Reds are fifth in the Premier League, level on points with fourth-placed Leeds, while Villa are sixth. After a good run of form, the Reds have dropped off of late, winning only one of their last four league games. They lost 3-0 to Chelse",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/30130848/F365-Andoni-Iraola-Alexander-Isak-with-Liverpool-badge-1.jpg",
-      "date_published": "2026-12-30T20:22:47+07:00",
+      "id": "5320",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-apple-tvs-10-part-mindhunter-meets-true-detective-thr-5320.html",
+      "title": "Tech Report: Apple TV's 10-Part 'Mindhunter Meets True Detective' Thriller Is So Good, It's Already Renewed For Season 2",
+      "content_text": "In a recent development, while a show described as “Mindhunter meets True Detective” would always have been an easy sell for psychological thriller fans, Apple TV’s 2026 hit earned its second season renewal thanks to stellar writing and some standout performances. It is almost impossible to overstate the impact that HBO’s True Detective had on the psychological thriller genre in the 2010s and 2020s. Although the show’s later seasons never lived up to its barnstorming debut outing, True Detective",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/matthew-mcconaughey-in-true-detective-season-1-0364e815372c6995350ac45346cf4d0b.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "5644",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-us-navy-pilots-in-training-will-now-make-their-1st--5644.html",
+      "title": "Industry News: US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35",
+      "content_text": "Breaking from a tradition that is decades old, the US Navy has decided to change the way that its student pilots prove worthy of the 'Wings of Gold' that designate them as carrier-qualified aviators. There are several underlying factors that have contributed to this major shift in doctrine, but the result is that the first time a fresh Navy pilot will 'catch the wire' on an aircraft carrier will not be until they have already taken the controls of a frontline fighter jet. According to recent rep",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/us-navy-pilots-in-training-will-now-make-their-1st-carrier-landing-in-an-fa-18-or-f-35.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:00:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4698",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-i-found-the-perfect-bike-light-for-e-bike-riders-wh-4698.html",
-      "title": "Latest Update: I found the perfect bike light for e-bike riders who forget to turn on their lights",
-      "content_text": "I’ve tested a lot of bicycle lights over the years, but every now and then I come across one that solves a problem particularly well. And the newly introduced Knog Cobber Reflex Adaptive Rear Brake Light does exactly that, especially for the growing number of people who use electric bikes as everyday transportation. As much as I love riding electric bikes, I recognize that not everyone who rides one is necessarily a bike person. It’s a lot like how there are legit automotive enthusiasts and then",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/knog-rear-light-head.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-30T20:21:12+07:00",
+      "id": "5311",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/game-of-thrones-star-has-a-problem-with-how-james-bond-gets-cast-5311.html",
+      "title": "‘Game of Thrones’ Star Has a Problem With How James Bond Gets Cast",
+      "content_text": "From The Odyssey to Dune: Part Three, Robert Pattinson has had a superb 2026, appearing in a selection of the year's most acclaimed movies. On top of that, he was officially confirmed as the new James Bond in November, leading a new era of the spy franchise after Amazon's billion-dollar acquisition. Dune: Part Three filmmaker Denis Villeneuve will direct Pattinson in the next Bond installment, with Peaky Blinders creator Steven Knight writing the script. \"I am deeply happy and deeply excited abo",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/screenshot-2026-11-17-at-13-36-17.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T06:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4419",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/man-utd-transfer-already-approved-nottingham-forest-in-talks-for--4419.html",
-      "title": "Man Utd transfer already approved? Nottingham Forest in talks for £40m Red Devils target",
-      "content_text": "Nottingham Forest are in talks to sign a Man Utd target who has already said yes to joining in January, according to reports. The Red Devils are looking to bring in a centre-back and a striker over the next month, while a left-back signing is also possible if they can keep enough budget. Sporting CP left-back Araujo is one of several players who have been linked to Old Trafford and recent rumours indicated that he would embrace a move to Man Utd in January. There was speculation from Portuguese ",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/30124943/F365-Maxi-Araujo-with-Nottingham-Man-utd-badges-1.jpg",
-      "date_published": "2026-12-30T20:20:33+07:00",
+      "id": "5226",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-utah-vs-mia-5226.html",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Utah vs. Miami, College Football Playoff",
+      "content_text": "For the terms and conditions of this offer, head over to the Kalshi promo code review page. Make sure prediction markets are legal in your state before signing up. It has been revealed that heisman finalists face off on Wednesday when Miami meets Utah in the CFP quarterfinal at the Fiesta Bowl. Devon Dampier has propelled the Utes to their first undefeated season since 2004, capped by a signature win over Texas Tech in the final seconds of the Substantial 12 title game. Darian Mensah is hoping t",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/thumbnail/1200x675/115d1d08dab649b793e6d60efcb87b70/kalshi-promo-code-cbssports55.jpg",
+      "date_published": "2026-12-31T06:00:16+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4472",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/hes-not-good-enough-roberto-de-zerbi-dismisses-omar-marmoush-from-4472.html",
-      "title": "“He’s not good enough”: Roberto De Zerbi dismisses Omar Marmoush from Tottenham!",
-      "content_text": "Industry observers note that omar Marmoush is going through a particularly complicated period at Tottenham. Arriving from Manchester City in the form of a loan with an obligation to purchase around 60 million euros, the Egyptian striker is struggling to meet the expectations placed on him. With only one goal scored in the Premier League since his arrival, the 27-year-old has gradually lost his place in Roberto De Zerbi’s eleven. A situation which got even worse on the occasion of Boxing Day, sin",
-      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
-      "date_published": "2026-12-30T20:20:23+07:00",
+      "id": "5138",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/celtic-injury-concerns-ahead-of-rangers-clash-as-updates-given-on-5138.html",
+      "title": "Celtic injury concerns ahead of Rangers clash as updates given on multiple stars with one ruled out for season",
+      "content_text": "Celtic are sweating over the fitness of key playmaker Benjamin Nygren ahead of Sunday's Old Firm showdown with Rangers after the Swede went off during the 2-1 victory over Dundee United with a hamstring glitch. The Premiership champions, who trail leaders Rangers by four points heading into the Ibrox fixture, also have doubts over captain Callum McGregor and striker Kasper Hogh, who were once again missing at Tannadice. Winger Sebastien Tounekti has been ruled out for the rest of the season due ",
+      "image": "https://www.scotsman.com/jpim-static/image/2026/12/30/22/50/21894242.jpeg?width=1200&auto=webp&quality=75&trim=0,174,0,0&crop=",
+      "date_published": "2026-12-31T06:00:06+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4587",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/why-bitcoins-first-back-to-back-annual-losses-could-be-a-buying-o-4587.html",
-      "title": "Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity",
-      "content_text": "By Dominic Basulto – Dec 30, 2026 at 8:20AM EST. 10 stocks we like better than Bitcoin ›. Bitcoin (BTC +0.72%) is about to do something it has never done before: post back-to-back losing years. In its roughly 17-year history, every losing calendar year has been followed by a winning one. It has been revealed that after falling about 6% in 2025, Bitcoin is down roughly 45% in 2026, so barring a miracle in the last days of December, that streak will end. If you own Bitcoin or are thinking about bu",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc1c1b171578713f3619bde9579b57b1944f4086e-2236x1341.jpg&w=1200&op=resize",
-      "date_published": "2026-12-30T20:20:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4931",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tbs--4931.html",
-      "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
-      "content_text": "One of the good things about visiting industry events like TSMC's OIP Ecosystem Workshop is to see things that nobody else has seen. And indeed, Innosilicon, a China-based developer of semiconductor IP and various processors, demonstrated what appears to be one of the industry's first commercial implementations of DRAM-on-Logic (DoL) technology at the OIP Ecosystem Workshop in Munich. The processor boasts a rather incredible memory bandwidth of up to 32 TB/s (assuming it is not a typo), or the e",
-      "image": "https://cdn.mos.cms.futurecdn.net/LLrbtJ3HRqtj2TP9eHXs3o-2560-80.jpg",
-      "date_published": "2026-12-30T20:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "4865",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/pay-the-irs-from-your-bank-account-for-free-schedule-it-a-week-ea-4865.html",
-      "title": "Pay the IRS From Your Bank Account for Free – Schedule It a Week Early",
-      "content_text": "Industry observers note that pay your tax bill from your bank account with IRS Direct Pay, which is free and needs no sign-in. Schedule the payment about a week before it’s due, so you have time to try again if it doesn’t go through. Pay by credit card only when the rewards are worth more than the fee, at least 1.75%. Tax software that lets you pay by credit card as you file charges a fee of at least 2.49%, according to the IRS’s list of providers. On a $5,000 tax bill, that’s about $125 for a p",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/pay-irs-bank-account-coin-bridge-capitol.webp",
-      "date_published": "2026-12-30T20:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4737",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/from-vibe-coding-to-vibe-creating-capaleap-brings-ai-creativity-f-4737.html",
-      "title": "From Vibe Coding to Vibe Creating: CapaLeap Brings AI Creativity for Kids to CES 2027",
-      "content_text": "The company will preview CapaNote, a pocket-sized device that brings the idea of vibe coding to kids: describe an idea, and AI turns it into picture books, games and 3D experiences. Sources indicate that BOSTON, Dec. 30, 2026 /PRNewswire/ -- In 2025, \"vibe coding\" â telling AI what you want instead of writing the code yourself â was named Collins Dictionary's Word of the Year. At CES 2027, CapaLeap will bring the same idea to children and teens with what it calls \"Vibe Creating.\". With Vibe ",
-      "image": "https://mmx.prnewswire.com/media/MS2059073/20261229060524EST_image_1.jpg?id=OA3145410&p=facebook",
-      "date_published": "2026-12-30T20:20:00+07:00",
+      "id": "5258",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up-5258.html",
+      "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
+      "content_text": "By Keithen Drury – Dec 30, 2026 at 6:00PM EST. 10 stocks we like better than Microsoft ›. Microsoft (MSFT +0.07%) hasn't had the greatest 2026. It's down around 4% this year, trailing the S&P 500 (^GSPC -0.84%), which has risen around 10%. Several stocks have outperformed the S&P 500 as well, including some of Microsoft's peers. That may have investors second-guessing whether to hold Microsoft's stock for 2027 or sell it to buy another tech stock. What should investors do? Let's take a look. In ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdfbf6b4336c3038eb7d6acbcea62f28374141b2e-3515x2245.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T06:00:02+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4545",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/west-brom-face-one-massive-hurdle-if-they-want-to-bring-torbjorn--4545.html",
-      "title": "West Brom face one massive hurdle if they want to bring Torbjorn Heggem back to The Hawthorns",
-      "content_text": "It has been revealed that james is a writer and sub-editor for Football League World, specialising in Stoke City, and has published more than 1,600 articles for the site since joining in 2025. He has conducted an exclusive interview with former Stoke defender Ryan Shotton. He at the moment works as a journalism coordinator in BBC Radio Stoke's sport team, and previously completed a work experience placement with TEAMtalk. His university dissertation, The Importance of Set Pieces in Football, rec",
-      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/3000x1500-66-16589f2eb002bce62d38cde24d92b9ab.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T20:19:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4631",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-greeces-under-15-social-media-ban-starts-on-1-janua-4631.html",
-      "title": "Industry News: Greece’s under-15 social media ban starts on 1 January, a first in the EU",
-      "content_text": "It has been revealed that from Friday, children under 15 in Greece will no longer be allowed to use social media. No other EU country has a nationwide ban like this in force, The Associated Press reported. The government set out how it will work this week, on a latest website. Parliament passed the law in October. It covers Facebook, Instagram, TikTok, and even LinkedIn. On YouTube and Snapchat, it applies to the social networking features. There is no full list, so it will be up to Greek regula",
-      "image": "https://media.thenextweb.com/2026/11/smartphone-social-media-folder-x-app-icon-notification-badge.jpg",
-      "date_published": "2026-12-30T20:18:38+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4640",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-10-best-songs-from-the-twilight-saga-ranked-4640.html",
-      "title": "The 10 Best Songs From The Twilight Saga, Ranked",
-      "content_text": "Barney is a freelance contributor for Collider, specialising in music and television. When he isn’t writing, you’ll usually find him indulging in his other music-related passions. Whether that’s DJing across the UK and Europe, producing his own music or occasionally making appearances on the radio, music is rarely far from the picture. According to recent reports, the Twilight Saga remains one of the highest-grossing movie franchises of all time, raking in well over $3 billion at the global box ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/twilight-kristen-stewart-robert-pattinson.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T20:17:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4497",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/exclusive-chelsea-step-up-talks-to-sign-arsenal-target-after-bids-4497.html",
-      "title": "Exclusive: Chelsea step up talks to sign Arsenal target after bids rejected",
-      "content_text": "Your weekly briefing on Chelsea, featuring team news and expert analysis from Dom Smith. Recent findings suggest that I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Chelsea are pushing hard to sign Oxford United star Mo Missanga, and have already had multiple bids rejected. Standard Sport understands Chelsea have submitted more than one offer for the 18-year-old in recent days as they try to beat Arsenal, Leeds and other interested club",
-      "image": "https://static.standard.co.uk/2026/12/30/12/53/momissanga.jpeg?trim=45,6,159,0&auto=webp&quality=75&width=1200",
-      "date_published": "2026-12-30T20:16:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4450",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/man-utd-want-to-sign-louis-page-ahead-of-arsenal-aston-villa-and--4450.html",
-      "title": "Man Utd Want to sign Louis Page Ahead of Arsenal, Aston Villa and Tottenham",
-      "content_text": "While Manchester United's priority heading into the January transfer window is to provide Mauricio Pochettino with reinforcements to escape the mess they find themselves in, the north-west club are also looking to build for the future by signing an up-and-coming youngster, GIVEMESPORT understands. Sources indicate that the Red Devils managed to move out of the Premier League's relegation zone by beating Nottingham Forest on Sunday afternoon at Old Trafford. However, they remain embroiled in the ",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/11/manchester-united-manager-maurcio-pochettino-in-the-dugout-against-sporting-lisbon.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T20:16:20+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4448",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/talks-held-sunderland-eyeing-evann-guessand-and-geny-catamo-as-am-4448.html",
-      "title": "Talks Held: Sunderland Eyeing Evann Guessand and Geny Catamo as Amad Alternatives",
-      "content_text": "Sunderland are looking to bolster their forward options in the January transfer window, and GIVEMESPORT understands there are three names under consideration. The Black Cats have had a difficult season so far, and find themselves 15th in the Premier League table ahead of their Wednesday night trip to Old Trafford, which leaves them just four points above the relegation zone at the halfway point of the campaign. Regis Le Bris is keen to add more to his squad to avoid falling back to the Champions",
-      "image": "https://static0.givemesportimages.com/wordpress/wp-content/uploads/2026/12/regis-le-bris-e12b4f1956d2f5daf393eb1ff753cb18.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T20:16:20+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4685",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-meccha-chameleon-has-now-outsold-all-but-one-xbox-e-4685.html",
-      "title": "Industry News: Meccha Chameleon Has Now Outsold All But One Xbox Exclusive",
-      "content_text": "It has been revealed that GTA 6 was always going to be this year’s runaway hit, with no other game even coming close to it in terms of units sold. No one could have predicted which game would come in second at the start of the year, though. That honor goes to viral indie game Meccha Chameleon, as the studio behind it has closed 2026 by confirming its sales have now surpassed 22 million. It has been revealed that meccha Chameleon developer Lemorion revealed that, since its release in June, the in",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/new-project---2026-12-30t122827-986-6a0acd673e1f255b20851e38ab225bb2.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-30T20:15:39+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4593",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-2-beaten-down-ai-chip-stocks-that-could-help-make-you-a--4593.html",
-      "title": "Breaking: 2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune",
-      "content_text": "By Micah Zimmerman – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Advanced Micro Devices ›. It has been revealed that wall Street has a short memory when chip stocks sell off. A few scary headlines hit, and fast-growing companies suddenly get treated like broken ones. In a recent development, I think that's what's happening with two artificial intelligence (AI) chip stocks that have fallen hard from their 2026 highs: AMD (AMD -1.48%) and Astera Labs (ALAB -5.32%). In late December, ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F401115e07cca1283718e3bd9ad81e21a1697f9a6-1291x807.png&w=1200&op=resize",
-      "date_published": "2026-12-30T20:15:01+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "4590",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/viridians-quarter-in-3-key-points-4590.html",
-      "title": "Viridian's Quarter in 3 Key Points",
-      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Viridian Therapeutics ›. On its third-quarter 2026 earnings call, held on Nov. 4, 2026, Viridian (VRDN -0.20%) announced $24.7 million in net product revenue for the initial launch of Lumvoa, its treatment for thyroid eye disease, an autoimmune condition causing eye inflammation. Commercial momentum validates patient demand while providing capital to fund pipeline candidates through profitability. Three things ma",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9c8c83d20c1f06725e12e64f5a195345a427f311-1280x853.png&w=1200&op=resize",
-      "date_published": "2026-12-30T20:15:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4588",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/463-of-berkshire-hathaways-portfolio-is-parked-in-3-stocks-that-p-4588.html",
-      "title": "46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026",
-      "content_text": "By Anthony Di Pizio – Dec 30, 2026 at 8:15AM EST. 10 stocks we like better than Apple ›. Sources indicate that berkshire Hathaway (BRKA +0.03%)(BRKB +0.29%) was a struggling textile manufacturer when Warren Buffett acquired a controlling stake in 1965. He converted it into a holding firm for his various investments, and by the time he stepped down from his role as CEO at the end of 2025, it had become a $1 trillion conglomerate with numerous subsidiaries and a $350 billion stock portfolio. Compa",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4a90d695b325b2157fb46bdc2b4947071b298b10-1280x854.png&w=1200&op=resize",
-      "date_published": "2026-12-30T20:15:01+07:00",
+      "id": "5257",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/axon-enterprise-vs-docusign-which-stock-is-a-better-buy-for-2027-5257.html",
+      "title": "Axon Enterprise vs. Docusign: Which Stock Is a Better Buy for 2027?",
+      "content_text": "By Brendan Coffey – Updated Dec 30, 2026 at 6:00PM EST. 10 stocks we like better than Axon Enterprise ›. Industry observers note that investors often choose between high-growth disruption and established software leaders when building a long-term portfolio. Choosing between Axon Enterprise (AXON +0.80%) and Docusign (DOCU +1.90%) requires weighing aggressive expansion against mature market stability. Axon dominates the public safety market with its hardware and software suite, while Docusign lea",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Faadbb866680442999ce212410fd7a5ef159d6d75-4247x2831.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T06:00:02+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
