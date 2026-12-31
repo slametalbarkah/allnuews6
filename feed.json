@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/allnuews6/feed.json",
   "items": [
     {
-      "id": "6437",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/a-cached-false-is-still-a-cache-hit-use-maphas-for-presence-6437.html",
-      "title": "A cached false is still a cache hit: use Map.has for presence",
-      "content_text": "It has been revealed that A cache lookup asks two questions: is this key present, and what value does it contain? A truthiness check combines those questions in a way that can repeat work unnecessarily. For example, this pattern does not reuse a cached zero, false, empty string, null or undefined:. In a recent development, whether those values should be cached is an application decision. If the contract permits them, presence needs an explicit check. Recent findings suggest that map.has reports ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwl8f69ncgl8kp4cderqs.png",
-      "date_published": "2026-12-31T11:33:32+07:00",
+      "id": "7233",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-best-budget-mid-priced-and-splurge-ski-pants-and-bibs-7233.html",
+      "title": "The Best Budget, Mid-Priced, and Splurge Ski Pants and Bibs",
+      "content_text": "Industry observers note that if you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. Mountain Hardwear Mythogen GTX Bib. Helly Hansen Women’s Sogn Shell Ski Pants (Women's). Strafe Summit 2L Insulated Pant (Men's). REI First Chair GTX Bibs (Women's). REI Powderbound Cargo Snow Pants (Men's). A century ago, skiers wore baggy wool trousers and wool skirts to slide downhill",
+      "image": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/budget-mid-priced-splurge-ski-pants-bibs_h.jpg",
+      "date_published": "2026-12-31T20:48:33+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6438",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/bit-manipulation-operators-tricks-and-bitmasks-explained-6438.html",
-      "title": "Bit Manipulation: Operators, Tricks and Bitmasks Explained",
-      "content_text": "First published on CodeKairo, where the figures in this lesson are animated step by step. Recent findings suggest that in short: Bit manipulation means working directly on the binary digits of an integer with the bitwise operators AND, OR, XOR, NOT and the shifts. Each operator acts on every bit of a machine word in one step, so questions such as whether bit i is set, whether n is a power of two or which value appears only once are answered in constant time per number, with O(1) extra space. Eve",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.codekairo.com%2Fapi%2Fseo%2Fcard.png%3Fpath%3D%252Froadmap%252Fbit-manipulation%26d%3D1%26v%3Dcojgxp",
-      "date_published": "2026-12-31T11:33:29+07:00",
+      "id": "7266",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/it-support-technician-in-canada-in-2027-the-35-median-is-not-the--7266.html",
+      "title": "IT Support Technician in Canada in 2027: The $35 Median Is Not the Entry Wage",
+      "content_text": "Every January I see the same salary headline shared in job groups: IT support in Ontario pays a $35-an-hour median. Then I open the actual entry-level postings and see $20, $22.50, $24 an hour. Both numbers are real. They just describe different people, and mixing them up is how a beginner budgets for a job they have not been offered yet. I am looking at this from Barrie, Ontario, with a Flutter background from Kathmandu and two Georgian College diplomas, trying to get back into IT through suppo",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsimant.com.np%2Fassets%2Fimages%2Farticle-it-support-technician-canada-2027-7a2b32.jpg",
+      "date_published": "2026-12-31T20:47:10+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6439",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/gdevelop-ladders-jump-through-platforms-in-2-minutes-the-setup-no-6439.html",
-      "title": "GDevelop Ladders & Jump-Through Platforms in 2 Minutes (The Setup Nobody Explains Right)",
-      "content_text": "Industry observers note that your platformer character can run and jump. The world is taking shape. Then you try to design a level with any vertical movement — and hit a wall. No ladder behavior in the search results. Jump-through platforms that break your entire floor. Two mechanics that should take minutes end up eating hours. Here's why that happens, and how to set both up correctly. You double-click your sprite, open Behaviors, search \"Ladder\" — nothing. So you assume you need to code climbi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsu0r8dfxajl7rigfk6fa.png",
-      "date_published": "2026-12-31T11:32:33+07:00",
+      "id": "7267",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/building-an-in-app-notification-service-a-simpler-knock-and-novu--7267.html",
+      "title": "building an in-app notification service: a simpler knock and novu alternative",
+      "content_text": "In a recent development, you've built this before. Maybe more than once. A notifications table. An unread count. A bell icon with a red dot. \"Mark all as read\". Then someone asks why the dot doesn't update until you refresh, so you add WebSockets. Then someone opens two tabs and reads a notification in one, and the other tab still indicates unread. Then product asks for browser push when the tab is closed. None of it is hard. All of it is tedious, and almost none of it changes from one app to th",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fquibsyj4le6cl9k6ou6h.png",
+      "date_published": "2026-12-31T20:46:29+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6440",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html",
-      "title": "Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange",
-      "content_text": "About this post: I wrote it with the help of an AI assistant, then reviewed it and ran every code sample on Node.js 24. I'm also on the team behind kxco-post-quantum, one of the libraries used below, but everything here works with any standards-compliant implementation, and I show Node's built-in option too. Industry observers note that if you've been ignoring \"post-quantum cryptography\" as a problem for later, this post is the 10-minute catch-up. By the end you'll have signed and verified a mes",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytvlnqesq2q713e0wf0u.png",
-      "date_published": "2026-12-31T11:32:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6442",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-daily-build-my-2026-printed-as-a-newspaper-6442.html",
-      "title": "THE DAILY BUILD: My 2026, Printed as a Newspaper",
-      "content_text": "DEV Newly introduced Year Challenge Build Submission 🎉. This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. THE DAILY BUILD — my 2026, printed as a newspaper. 2026 ended with the busiest week of my developer life: I shipped two open-source tools, merged pull requests from three external contributors in three days, and opened nine upstream pull requests across Grafana Alloy, Kubernetes docs, Elastic, and more. It has been revealed that A plain list did not feel righ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0sqbqqwpbq91wjwawzo2.png",
-      "date_published": "2026-12-31T11:32:06+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6290",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-wuthering-waves-new-tune-concord-gameplay-is-reveal-6290.html",
-      "title": "Latest Update: Wuthering Waves New Tune Concord Gameplay Is Revealed By Geoff Keighley",
-      "content_text": "Right before anyone can celebrate the newly introduced year, Wuthering Waves collaborates with Geoff Keighley to give players their first-ever look at the new gameplay that’s expected to drop in Version 4.1. According to recent reports, wuthering Waves has only just come out with its latest enhancement, “Homebound in Twilight, Scars And All”, featuring the fresh characters, Anna and Lucielle, Rover’s first glimpse at the New Federation region in Sierra Buffalo, and the amazingly robust and aerod",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/2026/12/wuthering-waves-amethyst-summoning-infinity-loop-or-mobius-strip-04c600be287d1285fb2c4c0000559ffc.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:31:59+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6445",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-is-claude-code-free-what-a-small-team-actually-pays-6445.html",
-      "title": "Latest Update: Is Claude Code free? What a small team actually pays",
-      "content_text": "Is Claude Code free? The installer is. The free Claude blueprint is not enough to run it. “Claude code free” is one of the top Claude searches in India this month, and Google’s suggestions show what people are really asking: is Claude Code free to use, is it free in VS Code, is it free with Claude Pro, is it free with Ollama. This post answers each one from Anthropic’s own pages, then works out what a small team of developers pays. Sources indicate that no. Anthropic’s pricing page has a strateg",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fbunmaska.tech%2Fog%2Fis-claude-code-free-what-a-small-team-actually-pays.png",
-      "date_published": "2026-12-31T11:31:57+07:00",
+      "id": "7269",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/i-fed-110-december-tech-articles-1m-characters-into-google-gemini-7269.html",
+      "title": "I Fed 110 December Tech Articles (1M Characters) Into Google Gemini Notebook—It Built a 2,257-Line Interactive Web App and a 5-Page Technical Manga",
+      "content_text": "What happens if you take 110 technical deep-dive articles (~990,000 Japanese characters) written over a single 31-day December marathon, bundle them into three Markdown files, and drop the entire corpus into Google's newly upgraded Gemini Notebook (https://notebook.google/, formerly NotebookLM)? I ran that exact stress test on Newly introduced Year's Eve—and the two artifacts that came out of the Studio panel genuinely floored me:. Here is a hands-on engineering breakdown—including source-bundli",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0pf94rrkjknvr49kq7vv.png",
+      "date_published": "2026-12-31T20:46:24+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6447",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/30-fixes-to-secure-your-web-app-against-ai-attackers-6447.html",
-      "title": "30 fixes to secure your web app against AI attackers",
-      "content_text": "Originally published at rajiv.me. Your web app is probably not secure. It has only been uninteresting. According to recent reports, in 2025, two researchers logged in to McDonald's hiring bot with a default password, changed one number in a request and saw other applicants' details. In your app, that record might be a customer's invoice. Start with the first question you can't confidently answer \"yes\" to:. Why now: the attacks are old. AI makes them cheap. Working out how one particular app beha",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4278t9f5049jklaq8ezs.png",
-      "date_published": "2026-12-31T11:31:38+07:00",
+      "id": "7271",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/before-you-prepay-for-ai-in-2027-price-one-finished-task-7271.html",
+      "title": "Before You Prepay for AI in 2027, Price One Finished Task",
+      "content_text": "How much does it cost your firm to process one invoice with an AI agent? If the answer is a price per seat, January is a good time to work out a better one. Sources indicate that two changes from Microsoft show why. On Friday, January 1, the list price of a Copilot Credit Capacity Pack rises from $200 to $250 per month for 25,000 credits. Microsoft notes the change affects fresh purchases and renewals, and existing commitments stay subject to their agreement terms. It is also removing education ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ysj5dmj12p11vfstm44.png",
+      "date_published": "2026-12-31T20:46:13+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6448",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/flight-replay-v20-see-where-the-rocket-actually-went-across-446-r-6448.html",
-      "title": "Flight Replay v2.0: See Where the Rocket Actually Went Across 446 Replays",
-      "content_text": "In the December 18 Flight Replay v1.0 post, I wrote about reading and verifying telemetry from public launch webcast overlays. Since then, the site has grown into a larger library with a simple purpose: see where the rocket actually went. A webcast demonstrates changing speed and altitude numbers. Flight Replay puts those readings on a 3D globe so you can follow the flight. The live library now has 446 replays:. It has been revealed that these missions now sit in the same library, so you can loo",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Finqg84256ntet9i7oqbt.png",
-      "date_published": "2026-12-31T11:31:30+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6449",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-to-crop-an-animated-gif-without-making-the-subject-wobble-6449.html",
-      "title": "How to crop an animated GIF without making the subject wobble",
-      "content_text": "A fox waves at you. As its paw moves out to the right, its head shrinks. When the paw comes back, the head grows again. You can produce that bug with a perfectly good GIF and a perfectly good function for trimming a PNG. Just run the function on every frame, then scale each result to fit the same square. The crop becomes a little camera that follows the paw. I work on ImageBranch. We have a six-frame waving fox in the sample pack for our Twitch emote resizer. It makes a useful test case because ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc7qq44j6d016crwgzsgj.png",
-      "date_published": "2026-12-31T11:31:23+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6451",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-hvac-contractors-can-use-ai-to-follow-up-after-sending-a-quot-6451.html",
-      "title": "How HVAC Contractors Can Use AI to Follow Up After Sending a Quote",
-      "content_text": "Industry observers note that you did the site visit. You measured, checked the load, priced the equipment, and sent the quote the same evening. Then nothing. No reply, no rejection, just silence — while you are back on a roof, in a crawl space, or driving to the next job. Recent findings suggest that for most HVAC and plumbing contractors, the quote is not where work is lost. The follow-up is. Customers are busy, inboxes are crowded, and a quote that sits unanswered for a week quietly turns into",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2ui9xgl2qiep0qdujndj.png",
-      "date_published": "2026-12-31T11:31:00+07:00",
+      "id": "7273",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/learning-job-queues-with-claude-not-vibe-coding-7273.html",
+      "title": "learning job queues with claude, not vibe coding",
+      "content_text": "It has been revealed that it's very tempting to use LLMs to solve the problem at hand, and that's ok if you need to get something done quickly. If your job demands that you use LLMs to finish tasks faster, that's fine too. But relying on LLMs too much can make you forget programming principles, lose the urge to learn something fresh, and miss that feeling of achievement when you finally finish a task you were stuck on for days. I use Redis job queues at work, and I always wanted to understand ho",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7vwjucbvh1niq8jgmqbe.png",
+      "date_published": "2026-12-31T20:46:12+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6233",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-cate-blanchetts-7-part-psychological-thriller-based-on-a-6233.html",
-      "title": "Breaking: Cate Blanchett’s 7-Part Psychological Thriller Based On A Bestseller Is A 10/10 Visual Masterpiece",
-      "content_text": "Cate Blanchett stars in a 7-part Apple TV psychological thriller based on a bestseller that showcases Alfonso Cuarón’s mastery of visual storytelling. This star-studded limited series is led by Blanchett (Carol), Sacha Baron Cohen (The Spy), Lesley Manville (Phantom Thread), Hoyeon (Squid Game), and more, boasting one of the best ensemble casts on Apple TV. This thriller also marks the very first television series written and directed entirely by Cuarón, the 4-time Oscar-winning filmmaker, and i",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/cate-blanchett-as-catherine-ravenscroft-in-disclaimer-57783e33fc825681eb8fd57ffaee8882.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:30:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6182",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/gilats-defense-revenue-jumps-53-in-q3-6182.html",
-      "title": "Gilat's Defense Revenue Jumps 53% in Q3",
-      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:27PM EST. 10 stocks we like better than Gilat Satellite Networks ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, Gilat Satellite Networks (GILT +0.00%) lowered its full-year revenue outlook to between $455 million and $475 million and narrowed its adjusted EBITDA guidance to $61 million to $63 million. Satellite launch delays and slower in-flight connectivity orders pushed some expected revenue into 2027. Meanwhile, defense reven",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F71c43e364d0a948f28d64eb1c0a907097dfbe1bb-4096x2160.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T11:27:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6183",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-bristow-3-things-long-term-investors-should-know-6183.html",
-      "title": "Tech Report: Bristow: 3 Things Long-Term Investors Should Know",
-      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:26PM EST. 10 stocks we like better than Bristow Group ›. Recent findings suggest that on its third-quarter 2026 earnings call, held on Nov. 4, 2026, Bristow (VTOL -0.78%) reaffirmed the midpoint of its full-year 2026 Adjusted EBITDA guidance, which measures adjusted earnings before interest, taxes, depreciation, and amortization, at $310 million. The organization's ability to maintain its full-year outlook while navigating broad aerospace supply delay",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F245f32c21e8e1fc5380c916f0f9a160abfd650a7-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T11:26:58+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6352",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hochul-mamdani-announce-19m-push-to-challenge-ice-d-6352.html",
-      "title": "Latest Update: Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
-      "content_text": "Newly introduced York City Mayor Zohran Kwame Mamdani and Gov. Kathy Hochul revealed $1.9 million Wednesday to train volunteer lawyers to challenge ICE detentions in federal court. Industry observers note that latest York City Mayor Zohran Mamdani and Gov. Kathy Hochul unveiled a joint investment in the New York Habeas Project, which the mayor's office valued at $1.9 million joint push Wednesday to train volunteer lawyers to fight U.S. Immigration and Customs Enforcement (ICE) detentions in fede",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/06/kathy-hochul-zohran-mamdani.jpeg",
-      "date_published": "2026-12-31T11:24:23+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6239",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/netflixs-28-episode-fantasy-series-has-one-of-fictions-best-magic-6239.html",
-      "title": "Netflix's 28-Episode Fantasy Series Has One Of Fiction's Best Magic Systems",
-      "content_text": "It has been revealed that the difference between a good and great fantasy TV series often comes down to its magic system. Every installment in the genre must have one, but precisely how it is structured is limited only by the imagination of the author or screenwriter. A truly excellent fantasy TV show can certainly have a simple or \"soft\" magic system, like Game of Thrones. There are also very poor projects with highly complex or \"hard\" magic systems (we will avoid examples for that one). When i",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/locke-key_t9xsmb-1-4c1cc77a98e99fb0de102a944b0d0732.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:15:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6229",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-bridgerton-is-quietly-returning-to-its-best-formula-for--6229.html",
-      "title": "Breaking: ‘Bridgerton’ Is Quietly Returning to Its Best Formula for Season 5",
-      "content_text": "Bridgerton has become one of Netflix's most prominent highlights. Since 2020, the Regency romance has released four seasons adapting Julia Quinn's eight-book series, exploring the various drama-filled entanglements of the Bridgerton siblings. The show promptly grew into a franchise, with Queen Charlotte: A Bridgerton Story marking its first spin-off, and a recently announced series about the Bridgertons' matriarch Violet (Ruth Gemmell) in her younger years is set to follow. This undeniable succe",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/bridgerton-season-5-e75a02dbae5733c33a1f833d51f454f2.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-31T11:15:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6156",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-bills-broncos-sets-all-time-streaming-christmas-nfl-6156.html",
-      "title": "Industry News: Bills-Broncos sets all-time streaming, Christmas NFL viewership records on Netflix",
-      "content_text": "According to recent reports, the Buffalo Bills' 24-20 fourth-quarter comeback win over the Denver Broncos on Christmas Day officially became the most-watched Christmas NFL game ever and the most-streamed NFL game in U.S. history, according to Netflix. Nielsen data cited in the release highlights Bills-Broncos averaged just over 36 million U.S. viewers, peaking near 42 million in the fourth quarter and drawing roughly 40 million globally on average across more than 200 countries. Including local ",
-      "image": "https://s.yimg.com/lo/mysterio/api/934d26051a49014891c7df69b1feb0f0d158f25c3dd6a2994c5968b667204157/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F23897c0e-5bb0-4f2a-9036-6203936d1b6e",
-      "date_published": "2026-12-31T11:12:10+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6185",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/summit-midstream-raises-its-2026-ebitda-guidance-6185.html",
-      "title": "Summit Midstream Raises Its 2026 EBITDA Guidance",
-      "content_text": "By The Motley Fool Team – Dec 30, 2026 at 11:11PM EST. 10 stocks we like better than Summit Midstream ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, Summit Midstream (SMC +1.54%) raised its full-year adjusted EBITDA--earnings before interest, taxes, depreciation, and amortization, adjusted for non-cash items--guidance to a range of $250 million to $260 million, up from $235 million to $255 million. The midstream gathering operator also said falling leverage is paving the w",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa164a62defd5c9a1298e91210a3e6bae2fa85dfa-2119x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T11:11:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6149",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/draymond-green-landing-spots-ranking-best-fits-for-four-time-nba--6149.html",
-      "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
-      "content_text": "The Washington Wizards are looking to expand the Anthony Davis trade to include three or even four teams, according to ESPN's Shams Charania, and Marc Stein reports that the \"working expectation\" is that the Golden State Warriors are willing to give Washington until Thursday to make it happen. This means the Wizards are trying to find a \"new home\" for Green, per Charania. In the aftermath of the trade, Jake Fischer and ESPN's Brian Windhorst both reported that the Wizards have a role in mind for",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/31/d80e24cb-abd5-43ad-a4e0-346366040300/thumbnail/1200x675/94374e200f67ba4208c9006a95b8e245/draymond-landing-spots-getty.png",
-      "date_published": "2026-12-31T11:08:55+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "6186",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-6186.html",
-      "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
-      "content_text": "By Daniel Sparks – Dec 30, 2026 at 11:08PM EST. 10 stocks we like better than Alphabet ›. When Alphabet (GOOGL -1.23%)(GOOG -1.19%) subsidiary Google introduced Gemini 4 Carbon on Oct. 28, it was the manufacturer's most capable artificial intelligence (AI) model. Just three weeks later, Google introduced Gemini 4 Neon, which has since outscored Carbon on a series of independent tests. Why bring this up? On Tuesday, Alphabet disclosed that an attacker had obtained copies of code from versions of ",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbead1e33b915a320977b10aec29937933f19267b-1290x860.jpg&w=1200&op=resize",
-      "date_published": "2026-12-31T11:08:02+07:00",
+      "id": "7274",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/why-cheap-models-cost-more-in-visual-web-design-benchmarking-deep-7274.html",
+      "title": "Why Cheap Models Cost More in Visual Web Design: Benchmarking DeepSeek vs. Claude Opus 5.6 on Real Site Builds",
+      "content_text": "When developers ask a coding agent like Claude Code, Cursor, or Codex to build a marketing website from one sentence, the code usually compiles on the first try. The failure is visual: indigo gradients, three equal-width cards, mismatched photography, and copy nobody would say aloud. While building Nibbo — a design-first CLI and remote MCP workflow that interviews the site owner, locks one visual anchor image, pulls matched parts from an open-source component library, and runs multi-viewport vis",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb2qlko0urz96nh3uhgap.png",
+      "date_published": "2026-12-31T20:45:43+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "6167",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/nfl-pro-bowl-rosters-revealed-caleb-williams-jared-goff-make-nfc--6167.html",
-      "title": "NFL Pro Bowl rosters revealed: Caleb Williams, Jared Goff make NFC cut, Joe Burrow named starter in AFC",
-      "content_text": "The NFL declared its Pro Bowl rosters Wednesday night, kicking off the latest era for the now-defunct game. After years of gimmicky Pro Bowl activities and flag football competition that replaced the actual tackle football game, there will be no competition this season among Pro Bowl honorees. It marks the first time since the introduction of the Pro Bowl in 1951 that there's no Pro Bowl competition of any kind. Sources indicate that pro Bowl rosters are now in place strictly to honor the best p",
-      "image": "https://s.yimg.com/lo/mysterio/api/cce0778448156d18c215638e4e8e810be28840abe1825e63ffcdbe6125c98b86/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F415b3280-5b37-4aff-a0ec-ae83d479a48f",
-      "date_published": "2026-12-31T11:06:31+07:00",
+      "id": "7278",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/llms-made-writing-code-faster-and-reviewing-it-harder-7278.html",
+      "title": "llms made writing code faster, and reviewing it harder",
+      "content_text": "Everyone indicates LLMs make developers faster, and for writing code they do. You describe what you want, and a few seconds later you have a feature, tests and a nice commit message. It has been revealed that but code doesn't ship once it's written. Someone has to review it. That part didn't get faster. If anything, it got a lot harder. Industry observers note that before LLMs, a 400 line PR meant someone spent a day or two writing 400 lines. The size of the PR roughly matched the effort behind ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr0i1fgkont7oq6k4ces8.png",
+      "date_published": "2026-12-31T20:45:42+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "5938",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/margaret-cho-says-she-turned-down-a-1-million-offer-from-a-very-f-5938.html",
-      "title": "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
-      "content_text": "Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” noted Cho during Season 2 of Netflix’s “The Later Daters.” “And I said no.”. Sources indicate that cho didn’t name the producer or say when she received the offer. She did, though, joke that maybe she should’ve accepted the money. “And I feel like, you know, the economy is not really do",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2288080265.jpg?w=1000&h=563&crop=1",
-      "date_published": "2026-12-31T11:06:03+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "5901",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan-5901.html",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "content_text": "Members of the Sudan Shield Forces, which fight alongside the Sudanese army, arrive in Gedaref earlier this month. An Al Jazeera cameraman has been killed in a drone strike in Sudan, near the border with Ethiopia, the news outlet says. Al-Tayeb Hassan died in an attack on the Al-Rabwa hotel in Gedaref as multiple explosions were reported across the city. \"Other rooms occupied by AJ staff were damaged, while casualties remain unconfirmed amid reports of further drone strikes,\" Al Jazeera remarked",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
-      "date_published": "2026-12-31T11:03:45+07:00",
+      "id": "7279",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-to-read-website-traffic-statistics-pv-uv-sources-and-what-act-7279.html",
+      "title": "How to Read Website Traffic Statistics: PV, UV, Sources, and What Actually Matters",
+      "content_text": "Disclosure: I built Yeji, one of the tools mentioned at the end. I'll keep the advice useful even if you choose something else. According to recent reports, website traffic numbers are easy to collect and easy to misread. A single number such as \"10,000 pageviews\" does not tell you whether a post is working, whether a launch brought the right people, or whether a page is broken. Here is a practical way to read website traffic statistics. These three numbers answer different questions:. If you co",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6pe3fzxhwi8ruodsbhmo.png",
+      "date_published": "2026-12-31T20:45:17+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6235",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-james-camerons-2-part-sci-fi-action-epic-officially-6235.html",
-      "title": "Latest Update: James Cameron’s 2-Part Sci-Fi Action Epic Officially Finds a Latest Streaming Home",
-      "content_text": "Industry observers note that for some, the Avatar franchise may be the first thing that comes to mind when considering James Cameron's greatest multipart science fiction saga. The truth, however, is that you have to leave Pandora and come back to Earth to find the director's best series. The good news is that both parts of the filmmaker's most impressive sci-fi duology — consisting of The Terminator and Terminator 2: Judgment Day — are set to migrate to Peacock beginning on January 1. As far as ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/img_0946.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T11:03:18+07:00",
+      "id": "7283",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-blank-canvas-trap-why-the-empty-chat-box-is-bad-ai-ux-and-how-7283.html",
+      "title": "The Blank Canvas Trap: Why the Empty Chat Box Is Bad AI UX (And How to Fix It)",
+      "content_text": "Why an empty input box paralyzes people, why prompt engineering makes a poor primary interface, and how to design AI experiences people adopt. Imagine walking into a car showroom. The sales representative smiles, opens the driver's door, and hands you the keys. You slide in, eager to test the vehicle, only to find the dashboard bare. No steering wheel, no speedometer, no gear selector, no turn signal stalk, no brake pedal. In their place sits a single glowing touch screen with a blinking text cu",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F86zcfgfmwnrtyedni698.jpg",
+      "date_published": "2026-12-31T20:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "7092",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/a-young-jaguar-named-seis-just-wandered-into-arizona-raising-hope-7092.html",
+      "title": "A young jaguar named Seis just wandered into Arizona, raising hopes for the species to return and thrive in the U.S.",
+      "content_text": "A young male jaguar nicknamed \"Seis\" was caught on camera in southern Arizona. He is the third spotted in 18 months, raising hopes the big cats can return to the U.S. Southwest. Industry observers note that A jaguar walked in front of a trail camera south of Tucson, Arizona, on December 21, 2026. At first, the cat was mistaken for Cinco, a jaguar already known in the area. The cat’s spots highlighted it was a different animal. He is a young male, estimated to be between 2 and 5 years old, and is",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/30205649/6307-jaguar-pantanal.jpg",
+      "date_published": "2026-12-31T20:45:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6326",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/xrp-price-prediction-oi-down-by-89-but-there-may-be-good-news-in--6326.html",
-      "title": "XRP price prediction — OI down by 89%, but there may be good news in 2027!",
-      "content_text": "XRP has been trending south on the price charts since late October. At the time of writing, it was trading 11.6% below its 50-day moving average and 31% below its 100-day moving average, which were at $0.855 and $1.10, respectively. A sizeable distance between moving averages and market price is evidence of the strong wave of selling and bearish momentum seen since November. According to AMBCrypto, the Open Interest has been in steady decline, with spot taker demand deeply negative too. It has b",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/XRP-Featured-4-e1798635069272.webp",
-      "date_published": "2026-12-31T11:00:36+07:00",
+      "id": "7287",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/ai-invoice-receipt-triage-for-small-businesses-structured-pdf-ext-7287.html",
+      "title": "AI Invoice & Receipt Triage for Small Businesses: Structured PDF Extraction Into Accounting With Human Approval",
+      "content_text": "Every month-end, thousands of small businesses still run the same manual finance fire drill: vendor PDFs arrive in three different inboxes, receipts sit in founders' WhatsApp chats, and an ops manager or bookkeeper spends half a day downloading attachments, typing invoice numbers and VAT totals into Xero, QuickBooks, or a reconciliation sheet, and chasing approvals over Slack. Industry observers note that traditional OCR tools struggle the moment a vendor changes their PDF layout, sends a screen",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7xydqn496gm2lb1vgbzq.png",
+      "date_published": "2026-12-31T20:44:36+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "6928",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/less-uncertainty-faster-negotiations-sourcingai-brings-ai-to-glob-6928.html",
+      "title": "Less Uncertainty, Faster Negotiations: SourcingAI Brings AI to Global Procurement",
+      "content_text": "NANJING, China, Dec. 31, 2026 /PRNewswire/ -- For independent retailer Emma Carter, finding suppliers of dog beds was the easy part. SourcingAI identified more than 300 potential suppliers based on her product requirements. The challenge was determining which ones could meet her specific needs and managing multiple conversations without a dedicated sourcing team. SourcingAI, a global sourcing AI partner, helps buyers manage these conversations through its AI Negotiation Agent, which identifies g",
+      "image": "https://mmx.prnewswire.com/media/MS2059739/image1.jpg?id=OA3147453&p=facebook",
+      "date_published": "2026-12-31T20:44:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "6939",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-postalannex-in-santa-clara-ca-celebrates-20-years-ser-6939.html",
+      "title": "Tech Report: PostalAnnex in Santa Clara, CA Celebrates 20 Years Serving the Local Community with Long-time Owners",
+      "content_text": "Annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Essential Shipping and Office Services. SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to recognize the 20-year anniversary of PostalAnnex in Santa Clara, CA with Chuck and Vivian Kim serving as owners. Since opening in 2006, the location has served as a resource for local residents and businesses, providing conven",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T20:43:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6347",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/media-predicts-massive-charging-chaos-over-holidays-6347.html",
-      "title": "Media Predicts Massive Charging Chaos Over Holidays",
-      "content_text": "Leading up to the Christmas holidays in Australia, mainstream media headlines screamed about “chaos” for EV drivers as they attempted to charge their cars. According to recent reports, this is what EV owners attempting to charge were expected to face! The reality proved to be: busy but coping; short queues if any at all. Industry observers note that let’s check the headlines. They ranged from the mild ABC: “EV charging queues forecast as record uptake collides with holiday traffic” … to the Murd",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/holiday-chaos-EV-charging-down-under.jpg",
-      "date_published": "2026-12-31T10:59:44+07:00",
+      "id": "6935",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-handle-with-care-packaging-store-in-oakland-ca-cele-6935.html",
+      "title": "Latest Update: Handle With Care Packaging Store in Oakland, CA Celebrates 40 Years Serving the Local Community with Long-time Owner",
+      "content_text": "In a recent development, annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Freight Shipping and Crating Franchise Footprint. It has been revealed that SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and freight shipping services industries, is proud to recognize the 40-year anniversary of Handle With Care Packaging Store in Oakland, CA with Darren Armor serving as owner for the past 25 years. Since openin",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-31T20:43:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6241",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/clint-eastwood-revealed-a-side-of-him-we-never-saw-in-this-50s-we-6241.html",
-      "title": "Clint Eastwood Revealed a Side of Him We Never Saw in This ’50s Western Series",
-      "content_text": "With the news of Clint Eastwood's passing, folks are likely rushing to revisit his greatest performances in Western pictures like Unforgiven and The Good, the Bad and the Ugly. Those more inclined to television have probably already binged several episodes of Rawhide in the star's honor. But if you're looking for a short Western where Eastwood tackles a more unconventional role, we'd steer you in a different direction toward Maverick. Eastwood only ever appeared on the program once, but \"Duel at",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/a-fistful-of-dollars-1964-2.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T10:59:18+07:00",
+      "id": "6626",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-many-fans-middlesbrough-are-set-to-bring-to-sunderland-confir-6626.html",
+      "title": "How many fans Middlesbrough are set to bring to Sunderland confirmed",
+      "content_text": "Benedict is an EFL-accredited writer and sub-editor for Football League World, covering all three divisions with a particular focus on Birmingham City and Hull City. He graduated from the University of Wolverhampton in September 2024 with a 2:1 in Multimedia Journalism, before completing an MA in Sports Journalism at Coventry University in 2025, achieving a Merit. He has been part of the FLW team since May 2023, publishing more than 3,500 articles, and has held EFL accreditation since the 2024/2",
+      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/12/middlesbrough-fans-vs-preston-north-end-42c6937f8a7e4321001eae133bc9dc59.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T20:42:31+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "6223",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/pedro-pascal-fires-back-at-online-haters-mocking-box-office-bomb-6223.html",
-      "title": "Pedro Pascal Fires Back at Online ‘Haters’ Mocking Box Office Bomb",
-      "content_text": "Pedro Pascal had choice words for online trolls mocking the box office numbers of Tony Gilroy‘s drama Behemoth!, starring Pascal as a former child prodigy and current professional cellist at a crossroads in his life. In a recent development, the film fell significantly short of expectations — grossing only $9 million globally following its Dec. 4 release against a production budget estimated at $36 million. Despite the disappointing box office performance, the film has garnered three Golden Glob",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/pedro-pascal-behemoth-haters.jpg?w=1600&h=900&crop=1",
-      "date_published": "2026-12-31T10:56:35+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "6245",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-apple-tvs-ambitious-3-season-sci-fi-adaptation-is-a-6245.html",
-      "title": "Latest Update: Apple TV's Ambitious 3-Season Sci-Fi Adaptation Is An Outstanding Achievement In Worldbuilding",
-      "content_text": "Some of the greatest sci-fi adaptations accurately translate their source material to the screen with little to no changes. However, not every great adaptation is loyal to its source material. One of the best sci-fi highlights of our time, which is all set to return with another season on Apple TV, surprisingly falls in the latter category as it brilliantly evolves its books' worldbuilding for the screen. Recent findings suggest that isaac Asimov's stories have always been challenging to adapt. ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/17b161b5-a8fa-4be4-9f7f-8d7a1dec9fd2.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-31T10:54:51+07:00",
+      "id": "6716",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/9to5mac-product-of-the-year-iphone-duo-6716.html",
+      "title": "9to5Mac Product of the Year: iPhone Duo",
+      "content_text": "Industry observers note that apple’s 2026 was wildly busy, with the launch of the MacBook Neo, iPhone Duo, HomeView, iPhone 18 Pro, and much more. As the year comes to a close, it’s time to look back and determine what stood out above the rest. Here’s why we’ve decided to crown the iPhone Duo as this year’s 9to5Mac Product of the Year. I think it comes down to the fact that the iPhone Duo is the most exciting iPhone in years. I’ve been using it every day since October, and it’s the most fun I’ve",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2026-12-31T20:42:15+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
+      ]
+    },
+    {
+      "id": "6521",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/man-utd-reach-firm-verdict-on-signing-fikayo-tomori-in-january-as-6521.html",
+      "title": "Man Utd reach firm verdict on signing Fikayo Tomori in January as offer made for ex-Chelsea star",
+      "content_text": "Fabrizio Romano has revealed whether Manchester United initiative to sign former Chelsea star Fikayo Tomori from AC Milan in January. Tomori is among a host of centre-backs linked with Man Utd ahead of the January transfer window. Man Utd are reportedly prioritising a centre-back, left-back and striker in January, and 29-year-old Tomori could be a handy signing due to his experience at the top level. The England international has made 224 appearances for AC Milan since joining from Chelsea, but ",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/31132340/Fikayo-Tomori-with-Man-utd-badge-1.jpg",
+      "date_published": "2026-12-31T20:39:49+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6721",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/we-officially-ranked-the-20-best-classic-rock-albums-of-all-time-6721.html",
+      "title": "We Officially Ranked the 20 Best Classic Rock Albums of All Time",
+      "content_text": "It has been revealed that rock and roll was born in America in the 1950s thanks to icons like Chuck Berry, but in the 1960s the music genre exploded and moved across oceans. Whether it was a more poppy Brit rock sound, hard rock, punk, folk, or something harder to define, rock ruled the radio airwaves for decades. Perhaps it's no longer as popular as it once was, but what it has been will never die. Some great classic rock bands and their most influential albums are just as in demand today by yo",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/pet-sounds-1966-album-cover.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T20:39:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "7048",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/my-top-10-hotel-stays-in-2026-7048.html",
+      "title": "My Top 10 Hotel Stays In 2026",
+      "content_text": "As a reminder, this is not a top-10 all-time list, but only covers hotels I personally stayed at in 2026. Sources indicate that and just to be clear, I didn’t stay at many hotels this year. Despite no longer holding Globalist status with World of Hyatt, seven of my 10 favorite hotels this year were Hyatt properties. Old habits die hard, I suppose, but I continue to find tremendous value in World of Hyatt points and greatly appreciate the ability to utilize Guest of Honor awards. But I think the ",
+      "image": "https://liveandletsfly.com/wp-content/uploads/2026/12/Adero-Scottsdale-1.jpeg",
+      "date_published": "2026-12-31T20:39:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "7286",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-i-send-html-email-and-you-probably-should-too-7286.html",
+      "title": "Breaking: I send HTML email, and you probably should, too",
+      "content_text": "Plain text only, wrapped at 72 characters: these rules made sense once, but they don’t fit the way people use email today. I think we should send simple, well-structured HTML by default, expect every mail client to display it properly, even in a terminal, and include plain text only for backwards compatibility. Sources indicate that remember that dude in college who belittled everyone for sending mail with\nOutlook Express, just because they didn’t know any better? Yeah, that asshole\nwas me. In a",
+      "image": "https://roblillack.net/_astro/outlook-express._Q7H3ZlC_Zy0h19.webp",
+      "date_published": "2026-12-31T20:38:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "7303",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-viral-bts-fan-responds-after-quitting-job-for-concert-7303.html",
+      "title": "Tech Report: Viral BTS fan responds after quitting job for concert as boss wouldn’t give her day off",
+      "content_text": "A woman from Indonesia has gone viral after claiming she quit her job because her boss would not let her have the day off to attend a BTS concert. According to recent reports, these days, if you want to get to a concert, there are plenty of hoops to jump through. Buying tickets can be a nightmare if it’s a big artist, and that’s before you consider possibly needing time off work or having to book some travel. In the case of a BTS fan from Indonesia, she has made waves on social media after her s",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/31/Viral-BTS-fan-responds-after-quitting-job-for-concert-as-boss-wouldnt-give-her-day-off.jpg",
+      "date_published": "2026-12-31T20:37:44+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6523",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/haaland-rice-and-fernandes-among-every-premier-league-club8217s-s-6523.html",
+      "title": "Haaland, Rice and Fernandes among every Premier League club&#8217;s standout players of 2026",
+      "content_text": "We have come to the end of 2026 so we’ve picked the one best player from each Premier League club over the course of the year. With full seasons tending to spread over two seasons, annual performance can often go unnoticed – not here – but with the upcoming year here, we’ve picked out the 20 best players for their respective clubs in 2026. We’ve already identified 2026’s biggest disappointments…. Arsenal – Declan Rice\nYou’re probably looking at one of David Raya, Martin Odegaard or Declan Rice a",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/31101143/every-pl-club-best-player-2026.jpg",
+      "date_published": "2026-12-31T20:37:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6753",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/well-well-well-turns-out-robert-pattinson-was-asked-about-bond-16-6753.html",
+      "title": "Well, Well, Well, Turns Out Robert Pattinson Was Asked About Bond 16 Years Ago",
+      "content_text": "The internet certainly exploded last month when we finally learned that Robert Pattinson would be the next man to play James Bond in the upcoming, as-yet-untitled James Bond 26. Since the announcement of Pattinson-as-Bond, we’ve been awash in memes and jokes about how many roles the Dune: Part Three star is playing. It turns out, he was asked 16 years ago about the role of Bond, a full decade and a half before it was even a possibility. His answer is pretty spot on, too. In a recent development,",
+      "image": "https://cdn.mos.cms.futurecdn.net/8hDRDhKZHfHHcnETJ7U7DG-2000-80.jpg",
+      "date_published": "2026-12-31T20:37:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6943",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-made-in-chinacoms-ai-mode-expands-access-to-chinese-6943.html",
+      "title": "Industry News: Made-in-China.com's AI Mode Expands Access to Chinese Manufacturing",
+      "content_text": "Image-based search, natural language processing and personalized recommendations help buyers overcome challenges in product identification, small-batch sourcing and custom manufacturing. Sources indicate that NANJING, China, Dec. 31, 2026 /PRNewswire/ -- Product knowledge, sourcing experience and familiarity with supplier markets have long given businesses an advantage in international procurement. Artificial intelligence is beginning to narrow that gap. Made-in-China.com, a leading global B2B e",
+      "image": "https://mmx.prnewswire.com/media/MS2059737/Made-in-China-com-1.jpg?id=OA3147451&p=facebook",
+      "date_published": "2026-12-31T20:36:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "6942",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/path-to-keyes-launches-website-and-free-mortgage-readiness-audit--6942.html",
+      "title": "Path To Keyes Launches Website and Free Mortgage Readiness Audit for Tri-State Homebuyers Turned Down for a Mortgage",
+      "content_text": "Founded by a woman who rebuilt her own life after homelessness, the fresh tri-state tech giant helps declined applicants become mortgage-ready, and loan officers preserve their pipeline. NEW YORK, Dec. 31, 2026 /PRNewswire/ -- Path To Keyes LLC, a new mortgage-readiness credit coaching organization serving New York, New Jersey, and Connecticut â and one the tri-state financial industry is already buzzing about â unveiled its Free Mortgage Readiness Audit, a no-cost review showing turned-down",
+      "image": "https://mmx.prnewswire.com/media/MS2059428/Jenna-Carella-Founder-Path-To-Keyes-LLC.jpg?id=OA3146549&p=facebook",
+      "date_published": "2026-12-31T20:36:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6681",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-sp-500-isnt-as-passive-as-most-investors-think-heres-what-hap-6681.html",
+      "title": "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+      "content_text": "By David Dierking – Dec 31, 2026 at 8:35AM EST. 10 stocks we like better than S&P 500 Index ›. According to recent reports, millions of investors own the S&P 500 (^GSPC -0.84%) index because they simply want to own the U.S. stock market without having to pick stocks. Most people do this through one of four ETFs: the Vanguard S&P 500 ETF (VOO -0.89%), the iShares Core S&P 500 ETF (IVV -0.88%), the State Street SPDR S&P 500 ETF (SPY -0.91%), and the State Street SPDR Portfolio S&P 500 ETF (SPYM -0",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6587aa1a5b3d57c3034ce1dc340af7e0057f04e9-2120x1414.jpg&w=1200&op=resize",
+      "date_published": "2026-12-31T20:35:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6717",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/claudes-mac-app-sent-chat-titles-to-an-outside-firm-researcher-no-6717.html",
+      "title": "Claude’s Mac app sent chat titles to an outside firm, researcher notes",
+      "content_text": "In a recent development, claude’s Mac app sent the titles of private chats to Sift, an outside manufacturer that checks for fraud, AI researcher David Bellamy wrote on X early on Thursday, European time. He has published one saved request, with the title of one chat. It does not hold any messages. Sift received “the plaintext titles of my private conversations which describe personal health queries and other sensitive topics”, Bellamy wrote. Bellamy notes that he found hundreds of background req",
+      "image": "https://media.thenextweb.com/2026/12/claude-website-homepage-thinking-partner-screen.jpg",
+      "date_published": "2026-12-31T20:34:22+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "7226",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/court-reverses-order-forbidding-brother-from-mentioning-his-siste-7226.html",
+      "title": "Court Reverses Order Forbidding Brother from Mentioning His Sister Online",
+      "content_text": "From Hardy v. Head, decided yesterday by Georgia Court of Appeals Judge Brian Epps, joined by Chief Judge Trenton Brown and Judge Amanda Mercier:. Hardy and Head are brother and sister. Following the death of their father, Head was named executor of the father's estate. Tensions ran high during the probate court proceedings. Head claimed Hardy took pictures of her in court, which he then posted on social media. Head further alleged that Hardy posted defamatory remarks about her on social media a",
+      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2021/11/reason-logo-featured-placeholder.jpg.webp",
+      "date_published": "2026-12-31T20:33:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "6740",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/every-movie-franchise-that-came-to-an-end-in-2026-6740.html",
+      "title": "Every Movie Franchise That Came To An End In 2026",
+      "content_text": "According to recent reports, the movie industry and culture need franchises, and while many found a way to continue in 2026, some notable ones also ended. The year has been another clear reminder of how the biggest IP can support a studio's slate when done correctly. 2026 is filled with genres ranging from action to sci-fi to horror that show there are still great financial reasons to mine certain properties for new adventures. Industry observers note that super Mario and Toy Story both became $",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-atreidest-giving-a-deathly-stare-in-dune-3.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-31T20:30:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
       ]
     }
   ]
