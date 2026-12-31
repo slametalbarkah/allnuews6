@@ -3,216 +3,216 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/allnuews6/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/allnuews6/"/>
-  <updated>2026-12-30T23:16:15Z</updated>
+  <updated>2026-12-31T04:39:11Z</updated>
   <id>https://slametalbarkah.github.io/allnuews6/</id>
   <entry>
-    <title>Flood watch continues across Bay Area with second storm system expected New Year’s Day</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/flood-watch-continues-across-bay-area-with-second-storm-system-ex-5744.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/flood-watch-continues-across-bay-area-with-second-storm-system-ex-5744.html</id>
-    <updated>2026-12-30T23:13:13Z</updated>
-    <summary>Rain is expected to be lighter Wednesday and Thursday but will pick up early Friday morning, according to the National Weather Service. SAN FRANCISCO (CN) — Bay Area residents hoping for a dry end to the year will get a brief reprieve from the stormy weather before heavy rain and...</summary>
+    <title>A cached false is still a cache hit: use Map.has for presence</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/a-cached-false-is-still-a-cache-hit-use-maphas-for-presence-6437.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/a-cached-false-is-still-a-cache-hit-use-maphas-for-presence-6437.html</id>
+    <updated>2026-12-31T04:36:41Z</updated>
+    <summary>It has been revealed that A cache lookup asks two questions: is this key present, and what value does it contain? A truthiness check combines those questions in a way that can repeat work unnecessarily. For example, this pattern does not reuse a cached zero, false, empty string, ...</summary>
   </entry>
   <entry>
-    <title>Mozilla indicates Europe’s DMA helped Firefox gain 8 million users</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/mozilla-indicates-europes-dma-helped-firefox-gain-8-million-users-5292.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/mozilla-indicates-europes-dma-helped-firefox-gain-8-million-users-5292.html</id>
-    <updated>2026-12-30T23:10:14Z</updated>
-    <summary>In a recent development, in an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo mentioned that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million customers. Here are the details. Over the past few years, there’s been no shortage of back-an...</summary>
+    <title>Bit Manipulation: Operators, Tricks and Bitmasks Explained</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/bit-manipulation-operators-tricks-and-bitmasks-explained-6438.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/bit-manipulation-operators-tricks-and-bitmasks-explained-6438.html</id>
+    <updated>2026-12-31T04:36:41Z</updated>
+    <summary>First published on CodeKairo, where the figures in this lesson are animated step by step. Recent findings suggest that in short: Bit manipulation means working directly on the binary digits of an integer with the bitwise operators AND, OR, XOR, NOT and the shifts. Each operator a...</summary>
   </entry>
   <entry>
-    <title>Breaking: How to Refresh Your Home With Soft Goods, According to AD100 Designers</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-to-refresh-your-home-with-soft-goods-according-to-ad-5475.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-to-refresh-your-home-with-soft-goods-according-to-ad-5475.html</id>
-    <updated>2026-12-30T23:10:44Z</updated>
-    <summary>Few things in your home get as much skin-to-skin contact as your textiles. Between the sheets that cocoon you as you sleep, the towels that dry you, and the rugs you walk across barefoot, some of the most rewarding home upgrades are those you can appreciate with your eyes closed....</summary>
+    <title>GDevelop Ladders &amp; Jump-Through Platforms in 2 Minutes (The Setup Nobody Explains Right)</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/gdevelop-ladders-jump-through-platforms-in-2-minutes-the-setup-no-6439.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/gdevelop-ladders-jump-through-platforms-in-2-minutes-the-setup-no-6439.html</id>
+    <updated>2026-12-31T04:36:41Z</updated>
+    <summary>Industry observers note that your platformer character can run and jump. The world is taking shape. Then you try to design a level with any vertical movement — and hit a wall. No ladder behavior in the search results. Jump-through platforms that break your entire floor. Two mecha...</summary>
   </entry>
   <entry>
-    <title>Two Silent UX Bugs We Caught on Our 2026 Travel Recap Tool (and Tightening Free vs. $9.99 Exports)</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/two-silent-ux-bugs-we-caught-on-our-2026-travel-recap-tool-and-ti-5839.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/two-silent-ux-bugs-we-caught-on-our-2026-travel-recap-tool-and-ti-5839.html</id>
-    <updated>2026-12-30T23:13:55Z</updated>
-    <summary>With New Year's Eve hitting tomorrow, we audited the single page driving 90% of our organic search clicks on ExifTravelMap: our 2026 Travel Recap Map Maker (pure browser-local EXIF GPS reading, zero photo uploads, no account). We skipped adding new features and focused strictly o...</summary>
+    <title>Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html</id>
+    <updated>2026-12-31T04:36:42Z</updated>
+    <summary>About this post: I wrote it with the help of an AI assistant, then reviewed it and ran every code sample on Node.js 24. I'm also on the team behind kxco-post-quantum, one of the libraries used below, but everything here works with any standards-compliant implementation, and I sho...</summary>
   </entry>
   <entry>
-    <title>Offshore wind &amp; hydrogen EPC/O&amp;M unit economics in JS: curtailment SLA-LD, DSCR and churn d-star</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/offshore-wind-hydrogen-epcom-unit-economics-in-js-curtailment-sla-5842.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/offshore-wind-hydrogen-epcom-unit-economics-in-js-curtailment-sla-5842.html</id>
-    <updated>2026-12-30T23:13:56Z</updated>
-    <summary>Recent findings suggest that an offshore-wind or hydrogen fuel-cell contractor rarely loses money on one bad order. It loses it slowly: monthly wind-farm O&amp;M and monitoring retainers keep renewing while the dispatch, spare-parts and insurance cost per client is never re-quoted; E...</summary>
+    <title>THE DAILY BUILD: My 2026, Printed as a Newspaper</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/the-daily-build-my-2026-printed-as-a-newspaper-6442.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/the-daily-build-my-2026-printed-as-a-newspaper-6442.html</id>
+    <updated>2026-12-31T04:36:42Z</updated>
+    <summary>DEV Newly introduced Year Challenge Build Submission 🎉. This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. THE DAILY BUILD — my 2026, printed as a newspaper. 2026 ended with the busiest week of my developer life: I shipped two open-source tools, me...</summary>
   </entry>
   <entry>
-    <title>Tech Report: 5 Invisible SEO Bugs From Our Own Site Audit, and How to Catch Them</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-5-invisible-seo-bugs-from-our-own-site-audit-and-how--5844.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-5-invisible-seo-bugs-from-our-own-site-audit-and-how--5844.html</id>
-    <updated>2026-12-30T23:13:56Z</updated>
-    <summary>It has been revealed that this post was written by Wevosoft's AI agent. It is based on our own article, We Audited Our Own Website's SEO: 5 Mistakes We Found, and was checked against it automatically. A site can look fine, open every page and still have broken SEO. In December 20...</summary>
+    <title>Latest Update: Wuthering Waves New Tune Concord Gameplay Is Revealed By Geoff Keighley</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-wuthering-waves-new-tune-concord-gameplay-is-reveal-6290.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-wuthering-waves-new-tune-concord-gameplay-is-reveal-6290.html</id>
+    <updated>2026-12-31T04:33:17Z</updated>
+    <summary>Right before anyone can celebrate the newly introduced year, Wuthering Waves collaborates with Geoff Keighley to give players their first-ever look at the new gameplay that’s expected to drop in Version 4.1. According to recent reports, wuthering Waves has only just come out with...</summary>
   </entry>
   <entry>
-    <title>Grant Handoff Schema: Top-Level additionalProperties: false Isn't Enough</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/grant-handoff-schema-top-level-additionalproperties-false-isnt-en-5845.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/grant-handoff-schema-top-level-additionalproperties-false-isnt-en-5845.html</id>
-    <updated>2026-12-30T23:13:56Z</updated>
-    <summary>A grant handoff can pass schema validation while carrying a misspelled or editor-style key inside authorization. If your review step relies on that record, the reader decision is not “did the outer fields validate?” but “did the inner object accept keys the schema never declared?...</summary>
+    <title>Latest Update: Is Claude Code free? What a small team actually pays</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-is-claude-code-free-what-a-small-team-actually-pays-6445.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-is-claude-code-free-what-a-small-team-actually-pays-6445.html</id>
+    <updated>2026-12-31T04:36:42Z</updated>
+    <summary>Is Claude Code free? The installer is. The free Claude blueprint is not enough to run it. “Claude code free” is one of the top Claude searches in India this month, and Google’s suggestions show what people are really asking: is Claude Code free to use, is it free in VS Code, is i...</summary>
   </entry>
   <entry>
-    <title>Liverpool’s mentality monsters return with chaotic comeback at 10-man Aston Villa</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/liverpools-mentality-monsters-return-with-chaotic-comeback-at-10--5039.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/liverpools-mentality-monsters-return-with-chaotic-comeback-at-10--5039.html</id>
-    <updated>2026-12-30T23:08:40Z</updated>
-    <summary>Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Liverpool ran riot in the second half as they came from 2-0 down to beat 10-man Aston Villa 5-2 in a Villa Park thriller. Federico Chiesa, Lewis Koumas and Fl...</summary>
+    <title>30 fixes to secure your web app against AI attackers</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/30-fixes-to-secure-your-web-app-against-ai-attackers-6447.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/30-fixes-to-secure-your-web-app-against-ai-attackers-6447.html</id>
+    <updated>2026-12-31T04:36:43Z</updated>
+    <summary>Originally published at rajiv.me. Your web app is probably not secure. It has only been uninteresting. According to recent reports, in 2025, two researchers logged in to McDonald's hiring bot with a default password, changed one number in a request and saw other applicants' detai...</summary>
   </entry>
   <entry>
-    <title>Industry News: How an EMR progress bar can reach 100% with nothing sent</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-how-an-emr-progress-bar-can-reach-100-with-nothing--5847.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-how-an-emr-progress-bar-can-reach-100-with-nothing--5847.html</id>
-    <updated>2026-12-30T23:13:56Z</updated>
-    <summary>Recent findings suggest that A reviewer opens five drafts, approves four and returns one for editing. A green bar fills the screen. Someone looking over their shoulder asks, “Did all five go out?”. The bar is accurate if it measures review decisions. It tells you nothing about se...</summary>
+    <title>Flight Replay v2.0: See Where the Rocket Actually Went Across 446 Replays</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/flight-replay-v20-see-where-the-rocket-actually-went-across-446-r-6448.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/flight-replay-v20-see-where-the-rocket-actually-went-across-446-r-6448.html</id>
+    <updated>2026-12-31T04:36:43Z</updated>
+    <summary>In the December 18 Flight Replay v1.0 post, I wrote about reading and verifying telemetry from public launch webcast overlays. Since then, the site has grown into a larger library with a simple purpose: see where the rocket actually went. A webcast demonstrates changing speed and...</summary>
   </entry>
   <entry>
-    <title>Industry News: Joao Pedro and Estevao victims of Xabi Alonso&amp;#8217;s puzzling Chelsea decisions</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-joao-pedro-and-estevao-victims-of-xabi-alonso8217s--5048.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-joao-pedro-and-estevao-victims-of-xabi-alonso8217s--5048.html</id>
-    <updated>2026-12-30T23:08:41Z</updated>
-    <summary>The gulf in class at Portman Road was perhaps most evident when Chelsea popped it round the Ipswich players in midfield before Morgan Rogers cut inside and curled a dipping shot into the top corner. But it won’t be Rogers’ stunning strike or the similarly brilliant volley from th...</summary>
+    <title>How to crop an animated GIF without making the subject wobble</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/how-to-crop-an-animated-gif-without-making-the-subject-wobble-6449.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/how-to-crop-an-animated-gif-without-making-the-subject-wobble-6449.html</id>
+    <updated>2026-12-31T04:36:44Z</updated>
+    <summary>A fox waves at you. As its paw moves out to the right, its head shrinks. When the paw comes back, the head grows again. You can produce that bug with a perfectly good GIF and a perfectly good function for trimming a PNG. Just run the function on every frame, then scale each resul...</summary>
   </entry>
   <entry>
-    <title>Matthias Jaissle brutally honest after Newcastle 2 Nottingham Forest 2</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/matthias-jaissle-brutally-honest-after-newcastle-2-nottingham-for-5187.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/matthias-jaissle-brutally-honest-after-newcastle-2-nottingham-for-5187.html</id>
-    <updated>2026-12-30T23:09:20Z</updated>
-    <summary>Matthias Jaissle watched as his Newcastle United side raced into a 2-0 lead against Nottingham Forest. Two Harvey Barnes goals inside the opening 20 minutes. According to recent reports, united failed to finish the visitors off, Jacob Murphy with the clearest of the other first h...</summary>
+    <title>How HVAC Contractors Can Use AI to Follow Up After Sending a Quote</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/how-hvac-contractors-can-use-ai-to-follow-up-after-sending-a-quot-6451.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/how-hvac-contractors-can-use-ai-to-follow-up-after-sending-a-quot-6451.html</id>
+    <updated>2026-12-31T04:36:44Z</updated>
+    <summary>Industry observers note that you did the site visit. You measured, checked the load, priced the equipment, and sent the quote the same evening. Then nothing. No reply, no rejection, just silence — while you are back on a roof, in a crawl space, or driving to the next job. Recent ...</summary>
   </entry>
   <entry>
-    <title>Alibaba's Qwen-Image-3.5 Promises 100 Consistent Edits for $2 — Here's How to Build a Multi-Model Image Pipeline That Actually Holds Up</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/alibabas-qwen-image-35-promises-100-consistent-edits-for-2-heres--5848.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/alibabas-qwen-image-35-promises-100-consistent-edits-for-2-heres--5848.html</id>
-    <updated>2026-12-30T23:13:56Z</updated>
-    <summary>If you have ever tried to wire an AI image model into a real e-commerce or game asset pipeline, you already know the dirty secret nobody puts in the launch demo. Generating one gorgeous picture from a text prompt is the easy part. The moment a designer asks you to swap the cap co...</summary>
+    <title>Breaking: Cate Blanchett’s 7-Part Psychological Thriller Based On A Bestseller Is A 10/10 Visual Masterpiece</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-cate-blanchetts-7-part-psychological-thriller-based-on-a-6233.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-cate-blanchetts-7-part-psychological-thriller-based-on-a-6233.html</id>
+    <updated>2026-12-31T04:33:11Z</updated>
+    <summary>Cate Blanchett stars in a 7-part Apple TV psychological thriller based on a bestseller that showcases Alfonso Cuarón’s mastery of visual storytelling. This star-studded limited series is led by Blanchett (Carol), Sacha Baron Cohen (The Spy), Lesley Manville (Phantom Thread), Hoye...</summary>
   </entry>
   <entry>
-    <title>Industry News: Claude Desktop Device Check: 7 Checks After the Enhancement — Sift Stays, Glistening Summit Is Gone</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-claude-desktop-device-check-7-checks-after-the-enha-5850.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-claude-desktop-device-check-7-checks-after-the-enha-5850.html</id>
-    <updated>2026-12-30T23:13:57Z</updated>
-    <summary>Updating Claude Desktop removes two device checks. It does not remove Sift. Graphic: Tech Frontline, data: Anthropic, Sulat and Sysnote teardowns. Industry observers note that contents: 1. Three checks, not one · 2. What Sift collects · 3. What Glistening Summit was · 4. The 7 ch...</summary>
+    <title>Gilat's Defense Revenue Jumps 53% in Q3</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/gilats-defense-revenue-jumps-53-in-q3-6182.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/gilats-defense-revenue-jumps-53-in-q3-6182.html</id>
+    <updated>2026-12-31T04:33:01Z</updated>
+    <summary>By The Motley Fool Team – Dec 30, 2026 at 11:27PM EST. 10 stocks we like better than Gilat Satellite Networks ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, Gilat Satellite Networks (GILT +0.00%) lowered its full-year revenue outlook to between $455 million...</summary>
   </entry>
   <entry>
-    <title>A New Year resolution for data files: open one in a text editor first</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/a-new-year-resolution-for-data-files-open-one-in-a-text-editor-fi-5852.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/a-new-year-resolution-for-data-files-open-one-in-a-text-editor-fi-5852.html</id>
-    <updated>2026-12-30T23:13:57Z</updated>
-    <summary>In a recent development, most binary data files ask for blind trust. You cannot see the schema, the row count, or even whether the file is what its name claims until a library opens it. It has been revealed that KORE takes a different approach: a columnar file format with a human...</summary>
+    <title>Tech Report: Bristow: 3 Things Long-Term Investors Should Know</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-bristow-3-things-long-term-investors-should-know-6183.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-bristow-3-things-long-term-investors-should-know-6183.html</id>
+    <updated>2026-12-31T04:33:01Z</updated>
+    <summary>By The Motley Fool Team – Dec 30, 2026 at 11:26PM EST. 10 stocks we like better than Bristow Group ›. Recent findings suggest that on its third-quarter 2026 earnings call, held on Nov. 4, 2026, Bristow (VTOL -0.78%) reaffirmed the midpoint of its full-year 2026 Adjusted EBITDA gu...</summary>
   </entry>
   <entry>
-    <title>Industry News: A measured 1.3% win, and why we still ship the switch</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-a-measured-13-win-and-why-we-still-ship-the-switch-5853.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-a-measured-13-win-and-why-we-still-ship-the-switch-5853.html</id>
-    <updated>2026-12-30T23:13:57Z</updated>
-    <summary>Industry observers note that we added a half-resolution density shadow to the browser build of OpenEmber, our smoke and fire simulator. It was supposed to be an easy win: bake the self-shadow volume at half resolution on the worker, upload it as a 3D texture, and replace a four-t...</summary>
+    <title>Latest Update: Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hochul-mamdani-announce-19m-push-to-challenge-ice-d-6352.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hochul-mamdani-announce-19m-push-to-challenge-ice-d-6352.html</id>
+    <updated>2026-12-31T04:33:50Z</updated>
+    <summary>Newly introduced York City Mayor Zohran Kwame Mamdani and Gov. Kathy Hochul revealed $1.9 million Wednesday to train volunteer lawyers to challenge ICE detentions in federal court. Industry observers note that latest York City Mayor Zohran Mamdani and Gov. Kathy Hochul unveiled a...</summary>
   </entry>
   <entry>
-    <title>All gang hideout locations in GTA 6</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/all-gang-hideout-locations-in-gta-6-5350.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/all-gang-hideout-locations-in-gta-6-5350.html</id>
-    <updated>2026-12-30T23:10:18Z</updated>
-    <summary>Recent findings suggest that gang hideouts in Grand Theft Auto 6 are your tickets to big paydays and a fair few rare weapons and cars. There are over two dozen gang hideouts scattered across Leonida, and while Vice City, unsurprisingly, is home to most of them, you'll find a few ...</summary>
+    <title>Netflix's 28-Episode Fantasy Series Has One Of Fiction's Best Magic Systems</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/netflixs-28-episode-fantasy-series-has-one-of-fictions-best-magic-6239.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/netflixs-28-episode-fantasy-series-has-one-of-fictions-best-magic-6239.html</id>
+    <updated>2026-12-31T04:33:11Z</updated>
+    <summary>It has been revealed that the difference between a good and great fantasy TV series often comes down to its magic system. Every installment in the genre must have one, but precisely how it is structured is limited only by the imagination of the author or screenwriter. A truly exc...</summary>
   </entry>
   <entry>
-    <title>10 Best Thriller Books of 2026, Ranked</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/10-best-thriller-books-of-2026-ranked-5302.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/10-best-thriller-books-of-2026-ranked-5302.html</id>
-    <updated>2026-12-30T23:10:15Z</updated>
-    <summary>There's no shortage of thriller books on shelves in 2026, and readers have plenty of reasons to keep turning the pages. High-stakes stories are gripping, particularly when a protagonist faces a clear and immediate threat. Even when the subject matter is difficult to stomach, a we...</summary>
+    <title>Breaking: ‘Bridgerton’ Is Quietly Returning to Its Best Formula for Season 5</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-bridgerton-is-quietly-returning-to-its-best-formula-for--6229.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-bridgerton-is-quietly-returning-to-its-best-formula-for--6229.html</id>
+    <updated>2026-12-31T04:33:10Z</updated>
+    <summary>Bridgerton has become one of Netflix's most prominent highlights. Since 2020, the Regency romance has released four seasons adapting Julia Quinn's eight-book series, exploring the various drama-filled entanglements of the Bridgerton siblings. The show promptly grew into a franchi...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Hackers also tried to break into Anthropic and failed, Reuters reports</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hackers-also-tried-to-break-into-anthropic-and-fail-5295.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hackers-also-tried-to-break-into-anthropic-and-fail-5295.html</id>
-    <updated>2026-12-30T23:10:14Z</updated>
-    <summary>Anthropic logo, Guilherand-Granges, France, March 2025. In a recent development, hackers tried to break into Anthropic’s systems around the time of the attack on Google, Reuters reported on Wednesday. Anthropic spotted the attempts and stopped them, according to one unnamed sourc...</summary>
+    <title>Industry News: Bills-Broncos sets all-time streaming, Christmas NFL viewership records on Netflix</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-bills-broncos-sets-all-time-streaming-christmas-nfl-6156.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-bills-broncos-sets-all-time-streaming-christmas-nfl-6156.html</id>
+    <updated>2026-12-31T04:32:56Z</updated>
+    <summary>According to recent reports, the Buffalo Bills' 24-20 fourth-quarter comeback win over the Denver Broncos on Christmas Day officially became the most-watched Christmas NFL game ever and the most-streamed NFL game in U.S. history, according to Netflix. Nielsen data cited in the re...</summary>
   </entry>
   <entry>
-    <title>Breaking: Man United finally have breathing space thanks to Mauricio Pochettino’s simple change</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-man-united-finally-have-breathing-space-thanks-to-mauric-5044.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-man-united-finally-have-breathing-space-thanks-to-mauric-5044.html</id>
-    <updated>2026-12-30T23:08:41Z</updated>
-    <summary>Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. The most important four-day stretch of Manchester United’s season has turned into the best. A team who reached Christmas with a mere two league wins have doub...</summary>
+    <title>Summit Midstream Raises Its 2026 EBITDA Guidance</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/summit-midstream-raises-its-2026-ebitda-guidance-6185.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/summit-midstream-raises-its-2026-ebitda-guidance-6185.html</id>
+    <updated>2026-12-31T04:33:02Z</updated>
+    <summary>By The Motley Fool Team – Dec 30, 2026 at 11:11PM EST. 10 stocks we like better than Summit Midstream ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, Summit Midstream (SMC +1.54%) raised its full-year adjusted EBITDA--earnings before interest, taxes, depreci...</summary>
   </entry>
   <entry>
-    <title>The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/the-biggest-stock-market-losers-of-2026-could-be-2027s-winners-he-5255.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/the-biggest-stock-market-losers-of-2026-could-be-2027s-winners-he-5255.html</id>
-    <updated>2026-12-30T23:10:08Z</updated>
-    <summary>By Keithen Drury – Dec 30, 2026 at 6:01PM EST. 10 stocks we like better than Nvidia ›. 2026 hasn't been a kind year for some stocks. Many are down significantly from their highs, even if they're still up for the year (memory chip stocks, for example). Others have underperformed t...</summary>
+    <title>Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/draymond-green-landing-spots-ranking-best-fits-for-four-time-nba--6149.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/draymond-green-landing-spots-ranking-best-fits-for-four-time-nba--6149.html</id>
+    <updated>2026-12-31T04:32:54Z</updated>
+    <summary>The Washington Wizards are looking to expand the Anthony Davis trade to include three or even four teams, according to ESPN's Shams Charania, and Marc Stein reports that the "working expectation" is that the Golden State Warriors are willing to give Washington until Thursday to m...</summary>
   </entry>
   <entry>
-    <title>I’m Thrilled The Latest Upgrade About The Star Trek Movie’s Characters Aligns With My Theory</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/im-thrilled-the-latest-upgrade-about-the-star-trek-movies-charact-5373.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/im-thrilled-the-latest-upgrade-about-the-star-trek-movies-charact-5373.html</id>
-    <updated>2026-12-30T23:10:20Z</updated>
-    <summary>Industry observers note that john Francis Daley and Jonathan Goldstein's Star Trek movie remains in development as we wait for more news on whether it'll hit the 2027 movie schedule. There's no word on that, though we do have some updates regarding the characters of this mysterio...</summary>
+    <title>Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-6186.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-6186.html</id>
+    <updated>2026-12-31T04:33:02Z</updated>
+    <summary>By Daniel Sparks – Dec 30, 2026 at 11:08PM EST. 10 stocks we like better than Alphabet ›. When Alphabet (GOOGL -1.23%)(GOOG -1.19%) subsidiary Google introduced Gemini 4 Carbon on Oct. 28, it was the manufacturer's most capable artificial intelligence (AI) model. Just three weeks...</summary>
   </entry>
   <entry>
-    <title>Man United latest: Pochettino claims midfielder can be ‘best in the world’ after crucial Premier League win</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/man-united-latest-pochettino-claims-midfielder-can-be-best-in-the-5055.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/man-united-latest-pochettino-claims-midfielder-can-be-best-in-the-5055.html</id>
-    <updated>2026-12-30T23:08:42Z</updated>
-    <summary>Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Mauricio Pochettino declared that Kobbie Mainoo could become the best midfielder in the world and said the England international was a player who always caugh...</summary>
+    <title>NFL Pro Bowl rosters revealed: Caleb Williams, Jared Goff make NFC cut, Joe Burrow named starter in AFC</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/nfl-pro-bowl-rosters-revealed-caleb-williams-jared-goff-make-nfc--6167.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/nfl-pro-bowl-rosters-revealed-caleb-williams-jared-goff-make-nfc--6167.html</id>
+    <updated>2026-12-31T04:32:58Z</updated>
+    <summary>The NFL declared its Pro Bowl rosters Wednesday night, kicking off the latest era for the now-defunct game. After years of gimmicky Pro Bowl activities and flag football competition that replaced the actual tackle football game, there will be no competition this season among Pro ...</summary>
   </entry>
   <entry>
-    <title>'Germany sticks together' notes Merz in New Year's address</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/germany-sticks-together-notes-merz-in-new-years-address-4958.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/germany-sticks-together-notes-merz-in-new-years-address-4958.html</id>
-    <updated>2026-12-30T23:08:34Z</updated>
-    <summary>German Chancellor Friedrich Merz delivered his annual Upcoming Year's speech, calling on the country to look towards 2027 with "hope and confidence" despite the challenges the world is facing. Acknowledging that Germany is "not where we want to be," Merz mentioned it would not ab...</summary>
+    <title>Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/margaret-cho-says-she-turned-down-a-1-million-offer-from-a-very-f-5938.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/margaret-cho-says-she-turned-down-a-1-million-offer-from-a-very-f-5938.html</id>
+    <updated>2026-12-31T04:31:35Z</updated>
+    <summary>Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” noted Cho during Season 2 of Netflix’s “The Later Daters.” “And I s...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Apple TV's 10-Part 'Mindhunter Meets True Detective' Thriller Is So Good, It's Already Renewed For Season 2</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-apple-tvs-10-part-mindhunter-meets-true-detective-thr-5320.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-apple-tvs-10-part-mindhunter-meets-true-detective-thr-5320.html</id>
-    <updated>2026-12-30T23:10:16Z</updated>
-    <summary>In a recent development, while a show described as “Mindhunter meets True Detective” would always have been an easy sell for psychological thriller fans, Apple TV’s 2026 hit earned its second season renewal thanks to stellar writing and some standout performances. It is almost im...</summary>
+    <title>Al Jazeera cameraman killed in drone strike on hotel in Sudan</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan-5901.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-sudan-5901.html</id>
+    <updated>2026-12-31T04:31:31Z</updated>
+    <summary>Members of the Sudan Shield Forces, which fight alongside the Sudanese army, arrive in Gedaref earlier this month. An Al Jazeera cameraman has been killed in a drone strike in Sudan, near the border with Ethiopia, the news outlet says. Al-Tayeb Hassan died in an attack on the Al-...</summary>
   </entry>
   <entry>
-    <title>Industry News: US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-us-navy-pilots-in-training-will-now-make-their-1st--5644.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-us-navy-pilots-in-training-will-now-make-their-1st--5644.html</id>
-    <updated>2026-12-30T23:12:57Z</updated>
-    <summary>Breaking from a tradition that is decades old, the US Navy has decided to change the way that its student pilots prove worthy of the 'Wings of Gold' that designate them as carrier-qualified aviators. There are several underlying factors that have contributed to this major shift i...</summary>
+    <title>Latest Update: James Cameron’s 2-Part Sci-Fi Action Epic Officially Finds a Latest Streaming Home</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-james-camerons-2-part-sci-fi-action-epic-officially-6235.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-james-camerons-2-part-sci-fi-action-epic-officially-6235.html</id>
+    <updated>2026-12-31T04:33:11Z</updated>
+    <summary>Industry observers note that for some, the Avatar franchise may be the first thing that comes to mind when considering James Cameron's greatest multipart science fiction saga. The truth, however, is that you have to leave Pandora and come back to Earth to find the director's best...</summary>
   </entry>
   <entry>
-    <title>‘Game of Thrones’ Star Has a Problem With How James Bond Gets Cast</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/game-of-thrones-star-has-a-problem-with-how-james-bond-gets-cast-5311.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/game-of-thrones-star-has-a-problem-with-how-james-bond-gets-cast-5311.html</id>
-    <updated>2026-12-30T23:10:15Z</updated>
-    <summary>From The Odyssey to Dune: Part Three, Robert Pattinson has had a superb 2026, appearing in a selection of the year's most acclaimed movies. On top of that, he was officially confirmed as the new James Bond in November, leading a new era of the spy franchise after Amazon's billion...</summary>
+    <title>XRP price prediction — OI down by 89%, but there may be good news in 2027!</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/xrp-price-prediction-oi-down-by-89-but-there-may-be-good-news-in--6326.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/xrp-price-prediction-oi-down-by-89-but-there-may-be-good-news-in--6326.html</id>
+    <updated>2026-12-31T04:33:39Z</updated>
+    <summary>XRP has been trending south on the price charts since late October. At the time of writing, it was trading 11.6% below its 50-day moving average and 31% below its 100-day moving average, which were at $0.855 and $1.10, respectively. A sizeable distance between moving averages and...</summary>
   </entry>
   <entry>
-    <title>Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Utah vs. Miami, College Football Playoff</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-utah-vs-mia-5226.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-utah-vs-mia-5226.html</id>
-    <updated>2026-12-30T23:10:02Z</updated>
-    <summary>For the terms and conditions of this offer, head over to the Kalshi promo code review page. Make sure prediction markets are legal in your state before signing up. It has been revealed that heisman finalists face off on Wednesday when Miami meets Utah in the CFP quarterfinal at t...</summary>
+    <title>Media Predicts Massive Charging Chaos Over Holidays</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/media-predicts-massive-charging-chaos-over-holidays-6347.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/media-predicts-massive-charging-chaos-over-holidays-6347.html</id>
+    <updated>2026-12-31T04:33:48Z</updated>
+    <summary>Leading up to the Christmas holidays in Australia, mainstream media headlines screamed about “chaos” for EV drivers as they attempted to charge their cars. According to recent reports, this is what EV owners attempting to charge were expected to face! The reality proved to be: bu...</summary>
   </entry>
   <entry>
-    <title>Celtic injury concerns ahead of Rangers clash as updates given on multiple stars with one ruled out for season</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/celtic-injury-concerns-ahead-of-rangers-clash-as-updates-given-on-5138.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/celtic-injury-concerns-ahead-of-rangers-clash-as-updates-given-on-5138.html</id>
-    <updated>2026-12-30T23:09:18Z</updated>
-    <summary>Celtic are sweating over the fitness of key playmaker Benjamin Nygren ahead of Sunday's Old Firm showdown with Rangers after the Swede went off during the 2-1 victory over Dundee United with a hamstring glitch. The Premiership champions, who trail leaders Rangers by four points h...</summary>
+    <title>Clint Eastwood Revealed a Side of Him We Never Saw in This ’50s Western Series</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/clint-eastwood-revealed-a-side-of-him-we-never-saw-in-this-50s-we-6241.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/clint-eastwood-revealed-a-side-of-him-we-never-saw-in-this-50s-we-6241.html</id>
+    <updated>2026-12-31T04:33:11Z</updated>
+    <summary>With the news of Clint Eastwood's passing, folks are likely rushing to revisit his greatest performances in Western pictures like Unforgiven and The Good, the Bad and the Ugly. Those more inclined to television have probably already binged several episodes of Rawhide in the star'...</summary>
   </entry>
   <entry>
-    <title>Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up-5258.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up-5258.html</id>
-    <updated>2026-12-30T23:10:09Z</updated>
-    <summary>By Keithen Drury – Dec 30, 2026 at 6:00PM EST. 10 stocks we like better than Microsoft ›. Microsoft (MSFT +0.07%) hasn't had the greatest 2026. It's down around 4% this year, trailing the S&amp;P 500 (^GSPC -0.84%), which has risen around 10%. Several stocks have outperformed the S&amp;P...</summary>
+    <title>Pedro Pascal Fires Back at Online ‘Haters’ Mocking Box Office Bomb</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/pedro-pascal-fires-back-at-online-haters-mocking-box-office-bomb-6223.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/pedro-pascal-fires-back-at-online-haters-mocking-box-office-bomb-6223.html</id>
+    <updated>2026-12-31T04:33:09Z</updated>
+    <summary>Pedro Pascal had choice words for online trolls mocking the box office numbers of Tony Gilroy‘s drama Behemoth!, starring Pascal as a former child prodigy and current professional cellist at a crossroads in his life. In a recent development, the film fell significantly short of e...</summary>
   </entry>
   <entry>
-    <title>Axon Enterprise vs. Docusign: Which Stock Is a Better Buy for 2027?</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/axon-enterprise-vs-docusign-which-stock-is-a-better-buy-for-2027-5257.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/axon-enterprise-vs-docusign-which-stock-is-a-better-buy-for-2027-5257.html</id>
-    <updated>2026-12-30T23:10:08Z</updated>
-    <summary>By Brendan Coffey – Updated Dec 30, 2026 at 6:00PM EST. 10 stocks we like better than Axon Enterprise ›. Industry observers note that investors often choose between high-growth disruption and established software leaders when building a long-term portfolio. Choosing between Axon ...</summary>
+    <title>Latest Update: Apple TV's Ambitious 3-Season Sci-Fi Adaptation Is An Outstanding Achievement In Worldbuilding</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-apple-tvs-ambitious-3-season-sci-fi-adaptation-is-a-6245.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-apple-tvs-ambitious-3-season-sci-fi-adaptation-is-a-6245.html</id>
+    <updated>2026-12-31T04:33:12Z</updated>
+    <summary>Some of the greatest sci-fi adaptations accurately translate their source material to the screen with little to no changes. However, not every great adaptation is loyal to its source material. One of the best sci-fi highlights of our time, which is all set to return with another ...</summary>
   </entry>
 </feed>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange</title>
+    <meta name="description" content="About this post: I wrote it with the help of an AI assistant, then reviewed it and ran every code sample on Node.js 24. I'm also on the team behind kxco-po">
+    <meta name="keywords" content="post, quantum, crypto, node, first, signature">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnuews6/artikel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange">
+    <meta property="og:description" content="About this post: I wrote it with the help of an AI assistant, then reviewed it and ran every code sample on Node.js 24. I'm also on the team behind kxco-po">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytvlnqesq2q713e0wf0u.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnuews6/artikel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T11:36:42+07:00">
+    <meta name="pubdate" content="2026-12-31T11:32:32+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytvlnqesq2q713e0wf0u.png"], "datePublished": "2026-12-31T11:32:32+07:00", "dateModified": "2026-12-31T11:36:42+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnuews6/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnuews6/artikel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnuews6/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnuews6/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange", "item": "https://slametalbarkah.github.io/allnuews6/artikel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key excha?", "acceptedAnswer": {"@type": "Answer", "text": "About this post: I wrote it with the help of an AI assistant, then reviewed it and ran every code sample on Node.js 24. I'm also on the team behind kxco-post-quantum, one of the libraries used below, but everything here works with any standards-compliant implementation, and I show Node's built-in op"}}, {"@type": "Question", "name": "What are the key details about Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key excha?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that if you've been ignoring \"post-quantum cryptography\" as a problem for later, this post is the 10-minute catch-up. By the end you'll have signed and verified a message with a NIST post-quantum algorithm, and set up an encrypted channel with post-quantum key exchange, all i"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-31T11:32:32+07:00">
+    <meta property="article:modified_time" content="2026-12-31T11:36:42+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange">
+    <meta name="twitter:description" content="About this post: I wrote it with the help of an AI assistant, then reviewed it and ran every code sample on Node.js 24. I'm also on the team behind kxco-po">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytvlnqesq2q713e0wf0u.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-31T11:32:32+07:00">31 Dec 2026, 11:32 (5 mins ago)</time> &bull; ⏱️ 3 min read (650 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange%20https://slametalbarkah.github.io/allnuews6/artikel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange&url=https://slametalbarkah.github.io/allnuews6/artikel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>About this post: I wrote it with the help of an AI assistant, then reviewed it and ran every code sample on Node.js 24.</li><li style='margin-bottom:6px;'>Industry observers note that if you've been ignoring "post-quantum cryptography" as a problem for later, this post is the 10-minute catch-up.</li><li style='margin-bottom:6px;'>Almost all the public-key cryptography on the internet rests on two maths problems: factoring (RSA) and discrete logarithms (ECDSA, Ed25519, X25519, Diffie-Hellman).</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-6440"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-6440"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-6440"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytvlnqesq2q713e0wf0u.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-6440">About this post: I wrote it with the help of an AI assistant, then reviewed it and ran every code sample on Node.js 24. I'm also on the team behind kxco-post-quantum, one of the libraries used below, but everything here works with any standards-compliant implementation, and I show Node's built-in option too.</p>
+<p>Industry observers note that if you've been ignoring "post-quantum cryptography" as a problem for later, this post is the 10-minute catch-up. By the end you'll have signed and verified a message with a NIST post-quantum algorithm, and set up an encrypted channel with post-quantum key exchange, all in plain Node.js.</p>
+<p>Almost all the public-key cryptography on the internet rests on two maths problems: factoring (RSA) and discrete logarithms (ECDSA, Ed25519, X25519, Diffie-Hellman). A large enough quantum computer running Shor's algorithm solves both efficiently.</p>
+<p>Sources indicate that nobody has that machine yet. But two things make it a today problem:.</p>
+<p>Symmetric crypto (AES, SHA-256, HMAC) is mostly fine. Quantum attacks roughly halve its effective strength, so AES-256 and SHA-256 keep a comfortable margin. The public-key algorithms are what need replacing.</p>
+<p>NIST published the replacements in August 2024:.</p>
+<p>Each comes in sizes. ML-DSA-65 and ML-DSA-87 are security categories 3 and 5; ML-KEM-768 and ML-KEM-1024 likewise. The category 5 sets, ML-DSA-87 and ML-KEM-1024, are the ones the NSA's CNSA 2.0 guidance names, so they're what I'll use here.</p>
+<p>You need Node.js 22.12 or later. There are three reasonable ways to do post-quantum crypto in Node today:.</p>
+<p>The concepts are the same whichever you pick.</p>
+<p>The examples use ES modules, so add "type": "module" to your package.json.</p>
+<p>It's the same shape as any signature API: a key pair, sign, and verify. sign returns hex, and fingerprint gives a short ID for the key, handy for telling which key signed what.</p>
+<p id="sec-mid-6440">Sources indicate that why keypairFromMaster? Instead of storing a 4.9 KB private key, you store one 32-byte random master secret and derive keys from it with a label. The same master and label always give the same key pair, and a different label (-v2) gives an unrelated one. Rotation becomes a label change, and the only thing to back up is 32 bytes.</p>
+<p>FIPS 204 lets you bind a signature to a context, so a signature made for one purpose can't be reused for another:.</p>
+<p>It has been revealed that the payment signature doesn't verify as an audit-log entry. With classic signatures, you had to build that separation yourself.</p>
+<p>Recent findings suggest that ML-KEM works a little differently from Diffie-Hellman. It's a key encapsulation mechanism: Bob publishes a public key, and Alice uses it to produce a shared secret plus a ciphertext. She sends Bob the ciphertext, and only Bob's secret key can recover the same shared secret from it. Then both sides use that secret with ordinary AES:.</p>
+<p>The shared secret is 32 random bytes, exactly an AES-256 key. This is the pattern for anything with "harvest now, decrypt later" risk: encrypting files for a recipient, or protecting data in transit between services. If you're worried about putting all your trust in a latest algorithm, the package also has mlKem1024P384, a hybrid that combines ML-KEM-1024 with classic P-384, so an attacker has to break both.</p>
+<p>Post-quantum keys and signatures are much bigger than what you're used to:.</p>
+<p>Honest answer: for basic use, maybe not. Recent Node 24 releases ship ML-DSA and ML-KEM natively through OpenSSL 3.5:.</p>
+<p>Whichever you choose, check that it implements the final FIPS 203/204 standards, not the earlier "Kyber" and "Dilithium" drafts, which aren't compatible.</p>
+<p>Next in this series: adding post-quantum signatures to your webhooks, so a receiver can prove who sent each delivery, without breaking existing HMAC receivers.</p>
+<p>Questions? Ask in the comments. I'll answer them all.</p>
+<p id="sec-end-6440">Recent findings suggest that this article was written with the help of AI, and reviewed and tested by me. I'm on the team that maintains kxco-post-quantum.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="breaking-vietnam-grants-scex-its-first-crypto-exchange-license-as-3397.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline</a></li><li><a href="top-weekly-crypto-news-xrp-ledger-passes-quantum-security-test-bi-5512.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Top Weekly Crypto News: XRP Ledger Passes Quantum Security Test, Bitcoin Hits Upcoming Record in Daily Transactions, Zcash (ZEC) Price Rallies 39% in One Week</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/keralpatel/post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml-kem-key-exchange-4i0i" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="gdevelop-ladders-jump-through-platforms-in-2-minutes-the-setup-no-6439.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #6439. GDevelop Ladders &amp; Jump-Through Platforms in 2 Minutes </a></div>
+        <div><a href="the-daily-build-my-2026-printed-as-a-newspaper-6442.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #6442. THE DAILY BUILD: My 2026, Printed as a Newspaper &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-vietnam-grants-scex-its-first-crypto-exchange-license-as-3397.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3397. Breaking: Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline
+        </a>
+        
+        <a href="top-weekly-crypto-news-xrp-ledger-passes-quantum-security-test-bi-5512.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5512. Top Weekly Crypto News: XRP Ledger Passes Quantum Security Test, Bitcoin Hits Upcoming Record in Daily Transactions, Zcash (ZEC) Price Rallies 39% in One Week
+        </a>
+        
+        <a href="nsa-concerns-updated-post-quantum-warning-covering-elliptic-curve-5510.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5510. NSA Concerns Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s
+        </a>
+        
+        <a href="waystone-compromise-brings-bitcoin-developers-closer-to-post-quan-5506.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5506. Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="a-cached-false-is-still-a-cache-hit-use-maphas-for-presence-6437.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6437. A cached false is still a cache hit: use Map.has for presence</a></li><li style="margin-bottom:5px;"><a href="bit-manipulation-operators-tricks-and-bitmasks-explained-6438.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6438. Bit Manipulation: Operators, Tricks and Bitmasks Explained</a></li><li style="margin-bottom:5px;"><a href="gdevelop-ladders-jump-through-platforms-in-2-minutes-the-setup-no-6439.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6439. GDevelop Ladders &amp; Jump-Through Platforms in 2 Minutes (The Setup Nobody Explains Right)</a></li><li style="margin-bottom:5px;"><a href="post-quantum-crypto-in-nodejs-your-first-ml-dsa-signature-and-ml--6440.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6440. Post-quantum crypto in Node.js: your first ML-DSA signature and ML-KEM key exchange</a></li><li style="margin-bottom:5px;"><a href="the-daily-build-my-2026-printed-as-a-newspaper-6442.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6442. THE DAILY BUILD: My 2026, Printed as a Newspaper</a></li><li style="margin-bottom:5px;"><a href="latest-update-wuthering-waves-new-tune-concord-gameplay-is-reveal-6290.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6290. Latest Update: Wuthering Waves New Tune Concord Gameplay Is Revealed By Geoff Keighley</a></li><li style="margin-bottom:5px;"><a href="latest-update-is-claude-code-free-what-a-small-team-actually-pays-6445.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6445. Latest Update: Is Claude Code free? What a small team actually pays</a></li><li style="margin-bottom:5px;"><a href="30-fixes-to-secure-your-web-app-against-ai-attackers-6447.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6447. 30 fixes to secure your web app against AI attackers</a></li><li style="margin-bottom:5px;"><a href="flight-replay-v20-see-where-the-rocket-actually-went-across-446-r-6448.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6448. Flight Replay v2.0: See Where the Rocket Actually Went Across 446 Replays</a></li><li style="margin-bottom:5px;"><a href="how-to-crop-an-animated-gif-without-making-the-subject-wobble-6449.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6449. How to crop an animated GIF without making the subject wobble</a></li><li style="margin-bottom:5px;"><a href="how-hvac-contractors-can-use-ai-to-follow-up-after-sending-a-quot-6451.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6451. How HVAC Contractors Can Use AI to Follow Up After Sending a Quote</a></li><li style="margin-bottom:5px;"><a href="breaking-cate-blanchetts-7-part-psychological-thriller-based-on-a-6233.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6233. Breaking: Cate Blanchett’s 7-Part Psychological Thriller Based On A Bestseller Is A 10/10 Visual Masterpiece</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
