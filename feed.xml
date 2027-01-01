@@ -8,233 +8,218 @@
     <link>https://slametalbarkah.github.io/allnuews6/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:09:49 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 06:09:49 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:55:43 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 11:55:43 +0700</pubDate>
     
         <item>
-            <title>Breaking: PHP 8.2 is out of support, and with it 50.7% of WordPress sites. Who still patches yours?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-php-82-is-out-of-support-and-with-it-507-of-wordpress-si-8465.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-php-82-is-out-of-support-and-with-it-507-of-wordpress-si-8465.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:04:27 +0700</pubDate>
-            <description>In a recent development, wordPress.org figures read on December 31, 2026, 23:04 UTC. They move a little every day. Dates and packages by distribution checked on December 31, 2026, at about 14:10 UTC. In a recent development, short answer: December 31, 2026 is the last day of secu...</description>
+            <title>Test Social Campaign Links Before Sending Traffic to Your Store</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/test-social-campaign-links-before-sending-traffic-to-your-store-8984.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/test-social-campaign-links-before-sending-traffic-to-your-store-8984.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:51:45 +0700</pubDate>
+            <description>A campaign URL can work on desktop and lose its tracking parameters in a social app, after a redirect, or when the storefront switches markets. Check the landing page, redirect path, and attribution event for each placement before launch. In a recent development, the fixture in t...</description>
         </item>
         <item>
-            <title>How to use Docker Compose secrets when Node doesn't run as root</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-8473.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-8473.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:01:15 +0700</pubDate>
-            <description>According to recent reports, docker Compose secrets put a value in a file at /run/secrets/, where a container can read it. Whether your app can read it depends on the file's mode and on the machine. Keep the files 0644 inside a 0700 folder and a non-root Node process can read the...</description>
+            <title>MonkeyAI Model Editor: Build Fixtures for Missing Grant Lists</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-build-fixtures-for-missing-grant-lists-8987.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-build-fixtures-for-missing-grant-lists-8987.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:51:36 +0700</pubDate>
+            <description>In a recent development, if you are writing QA fixtures for the MonkeyAI model editor, a single "empty grants" case is not enough. The editor treats each authorization list independently and reads enabled separately, so a useful fixture set separates three inputs: groupIds, membe...</description>
         </item>
         <item>
-            <title>Breaking: $500M at risk? Ethereum researcher warns privacy protocol users to ‘evacuate’</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-500m-at-risk-ethereum-researcher-warns-privacy-protocol--7748.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-500m-at-risk-ethereum-researcher-warns-privacy-protocol--7748.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:53 +0700</pubDate>
-            <description>In a recent development, ethereum Foundation researcher Justin Drake has issued a warning that cryptocurrency holdings of almost $500 million in privacy-focused protocols may be vulnerable. This, due to a possible flaw in the cryptographic technology securing these platforms. It ...</description>
+            <title>MonkeyAI Model Toggle: Check for Grant-List Drift</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-toggle-check-for-grant-list-drift-8990.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-toggle-check-for-grant-list-drift-8990.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:50:40 +0700</pubDate>
+            <description>Changing only enabled on a team model looks like a single-field edit. In MonkeyAI's model editor, it can also change the shape of the authorization object. The editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds, substitutes [] when either list...</description>
         </item>
         <item>
-            <title>Website Hosting Checklist for New Bloggers</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/website-hosting-checklist-for-new-bloggers-8475.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/website-hosting-checklist-for-new-bloggers-8475.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:43 +0700</pubDate>
-            <description>Originally published on geekblender.com. In a recent development, A website hosting checklist helps you choose a reliable plan before you launch your first blog. Start with the service your site needs, not the biggest discount or the most expensive package. For practical search a...</description>
+            <title>Clearing Grant Lists Is Not Disabling a MonkeyAI Model</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/clearing-grant-lists-is-not-disabling-a-monkeyai-model-8992.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/clearing-grant-lists-is-not-disabling-a-monkeyai-model-8992.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:50:21 +0700</pubDate>
+            <description>A plausible shortcut when reviewing a model-access ticket is to treat the grant lists as an on/off switch. In MonkeyAI's model editor, enabled is separate from the group and member grant lists. A ticket that indicates "deactivate this model" while only clearing those lists can th...</description>
         </item>
         <item>
-            <title>Microsoft's 15 AI Warnings for 2027 vs Its $45.2B Data-Center Ledger: Safety Alarm or Tollbooth?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/microsofts-15-ai-warnings-for-2027-vs-its-452b-data-center-ledger-8478.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/microsofts-15-ai-warnings-for-2027-vs-its-452b-data-center-ledger-8478.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:30 +0700</pubDate>
-            <description>Stacking Mustafa Suleyman's Dec 29 '15 Predictions for AI in 2027' beside Microsoft's $45.2B Q1 capex and $677B backlog to unpack the Safety Tollbooth, 3 builder rules, and Public Bet #13. Industry observers note that forty eight hours before twenty twenty seven began, Microsoft ...</description>
+            <title>Industry News: Enabled but No Listed Grantee: Check a Model Editor by Hand</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-enabled-but-no-listed-grantee-check-a-model-editor--8995.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-enabled-but-no-listed-grantee-check-a-model-editor--8995.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:48:21 +0700</pubDate>
+            <description>A hypothetical support ticket is familiar in self-hosted AI workspaces: an admin sees a model's enabled toggle on and says the model is available; the member cannot find it. One checkable cause is not a broken client: the editor can show the model as enabled while listing no auth...</description>
         </item>
         <item>
-            <title>Industry News: No Gangster Series Does Visuals &amp; Style Like The BBC's 36-Episode Crime Epic</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-no-gangster-series-does-visuals-style-like-the-bbcs-7572.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-no-gangster-series-does-visuals-style-like-the-bbcs-7572.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:22 +0700</pubDate>
-            <description>While a lot of gangster shows are all style and no substance, one iconic BBC series managed to marry both in an incredible six-season run. Gangster shows can vary in tone, setting, and style from lavish period dramas like Boardwalk Empire to gritty, grounded, and pointedly un-gla...</description>
+            <title>The Greatest Sci-Fi Movie of the ’90s (and Its Terrible Sequels) Are Finally Coming to Netflix</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/the-greatest-sci-fi-movie-of-the-90s-and-its-terrible-sequels-are-8723.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/the-greatest-sci-fi-movie-of-the-90s-and-its-terrible-sequels-are-8723.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:48:18 +0700</pubDate>
+            <description>In a recent development, the ‘90s were a miraculous time, filled with unselfconscious action movies. There was no subject matter too niche or strange, and some of the most out-of-this-world was Men in Black. The 1997 Will Smith vehicle started a franchise, even if the sequels did...</description>
         </item>
         <item>
-            <title>The 7 Oldest United States Air Force Bases &amp; Their Strategic Roles</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/the-7-oldest-united-states-air-force-bases-their-strategic-roles-7846.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/the-7-oldest-united-states-air-force-bases-their-strategic-roles-7846.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:21 +0700</pubDate>
-            <description>In a recent development, the United States Air Force was only recently surpassed by the Space Force in 2019, making it the youngest of the Department of Defense's (DOD) service branches. Branching off from the US Army in 1947, it began as the US Army Air Corps in 1926. The Air Fo...</description>
+            <title>Breaking: Star Wars Meets Godzilla in This 131-Minute Sci-Fi Epic Masterpiece</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-star-wars-meets-godzilla-in-this-131-minute-sci-fi-epic--8719.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-star-wars-meets-godzilla-in-this-131-minute-sci-fi-epic--8719.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:48:18 +0700</pubDate>
+            <description>In a recent development, jeffrey is a freelance features writer at Collider. He is an MPA-accredited entertainment journalist and a Tomatometer-approved critic based in the LA area. He graduated from the University of Texas at Austin with a Bachelor of Science in Radio, TV, &amp; Fil...</description>
         </item>
         <item>
-            <title>‘Ted Lasso’ and ‘Silo’ Can’t Match Apple TV’s Near-Perfect 2026 Hit</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/ted-lasso-and-silo-cant-match-apple-tvs-near-perfect-2026-hit-7571.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/ted-lasso-and-silo-cant-match-apple-tvs-near-perfect-2026-hit-7571.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:18 +0700</pubDate>
-            <description>2026 is coming to a close, and it was a fine year for Apple TV. The streaming service, which is still behind giants like HBO Max, Netflix, and Prime Video, is earning plaudits for its high-quality series, many of which made their way into the cultural zeitgeist this year. Streami...</description>
+            <title>MonkeyAI Model Editor: Enabled Flag and Grant Lists Are Separate</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-enabled-flag-and-grant-lists-are-separate-8996.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-enabled-flag-and-grant-lists-are-separate-8996.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:48:07 +0700</pubDate>
+            <description>Sources indicate that an admin who wants to stop a team model from being used often faces a small but consequential choice: switch enabled off, clear the member and group authorization lists, or do both. Those edits are not interchangeable in the editor state, and the editor stat...</description>
         </item>
         <item>
-            <title>What a Manual WCAG Audit Checks on Websites and Web Apps</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/what-a-manual-wcag-audit-checks-on-websites-and-web-apps-8485.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/what-a-manual-wcag-audit-checks-on-websites-and-web-apps-8485.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:12 +0700</pubDate>
-            <description>In a manual WCAG audit, a person uses your website or web app with only a keyboard, with a screen reader, at higher zoom levels and on different screen sizes. The tester completes whole tasks and records each barrier against the Web Content Accessibility Guidelines (WCAG). Automa...</description>
+            <title>Modernising insurance policy servicing without replacing the core system</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/modernising-insurance-policy-servicing-without-replacing-the-core-8998.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/modernising-insurance-policy-servicing-without-replacing-the-core-8998.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:48:06 +0700</pubDate>
+            <description>By Sukanya Dey, Content Team at Neutrinos. It has been revealed that A customer who changes address expects to update their insurer once. Inside the insurer, that request may arrive through a web form, a call centre or a broker email. An employee then opens the policy administrat...</description>
         </item>
         <item>
-            <title>The Skynet Alibi: A Year of AI Doomaganda</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/the-skynet-alibi-a-year-of-ai-doomaganda-8491.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/the-skynet-alibi-a-year-of-ai-doomaganda-8491.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:08 +0700</pubDate>
-            <description>Personal opinion by Krystal Neely (Kode_Animator). STOP LETTING THEM DRIVE THE FUCKING NARRATIVE. On December 26 I was bitching to Mega, my ChatGPT assistant, about how much AI doom hype we’d been fed all year. She proceeded to explain what twelve months of that would sound like ...</description>
+            <title>GitHub redirect URI 1 February 2027: fix sign-in</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/github-redirect-uri-1-february-2027-fix-sign-in-9001.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/github-redirect-uri-1-february-2027-fix-sign-in-9001.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:47:49 +0700</pubDate>
+            <description>If your app lets people sign in with GitHub, check the address GitHub sends them back to. GitHub redirect URI 1 February 2027 is the date GitHub starts rejecting OAuth authorization requests that use a redirect URI containing a URL fragment, so a callback with a # in it can break...</description>
         </item>
         <item>
-            <title>Why dolphins keep getting stranded on Cape Cod, one of the world’s hotspots for mass strandings</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/why-dolphins-keep-getting-stranded-on-cape-cod-one-of-the-worlds--7862.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/why-dolphins-keep-getting-stranded-on-cape-cod-one-of-the-worlds--7862.html</guid>
-            <pubDate>Fri, 01 Jan 2027 06:00:00 +0700</pubDate>
-            <description>Industry observers note that why does Cape Cod experience so many mass dolphin strandings? Discover how tides, coastal geography and social bonds put entire groups at risk. Sources indicate that every year, rescuers on Cape Cod race across mudflats to reach dolphins left stranded...</description>
+            <title>2026...</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/2026-9002.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/2026-9002.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:47:39 +0700</pubDate>
+            <description>It has been revealed that it has become sort of a tradition to write a "reflections" post about the past year every latest year. I have been doing this since 2025, and here we are in 2027, the third time I am writing one. According to recent reports, time is a beautiful thing. Ev...</description>
         </item>
         <item>
-            <title>Datadog confirms leaked employee credentials gave hackers access to partner accounts</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/datadog-confirms-leaked-employee-credentials-gave-hackers-access--7787.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/datadog-confirms-leaked-employee-credentials-gave-hackers-access--7787.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:59:21 +0700</pubDate>
-            <description>UPDATED 17:59 EST / DECEMBER 31 2026. Observability and security platform organization Datadog Inc. today confirmed that the leaked credentials of an employee gave hackers access to accounts belonging to a small number of its partners. Citing The Information, which first broke th...</description>
+            <title>Fantasy Will Never Be The Same After HBO's New Dungeons &amp; Dragons Series</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/fantasy-will-never-be-the-same-after-hbos-new-dungeons-dragons-se-8721.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/fantasy-will-never-be-the-same-after-hbos-new-dungeons-dragons-se-8721.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:46:21 +0700</pubDate>
+            <description>According to recent reports, when Game of Thrones premiered in 2011, HBO changed fantasy TV forever. The network's huge financial investment in its George R.R. Martin adaptation paid off, as GoT gripped the cultural zeitgeist throughout its 8-season run and elevated fantasy from ...</description>
         </item>
         <item>
-            <title>Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/shakira-thalia-chayanne-and-more-latin-artists-share-their-wishes-7341.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/shakira-thalia-chayanne-and-more-latin-artists-share-their-wishes-7341.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:55:40 +0700</pubDate>
-            <description>With just hours left before 2026 comes to an end, multiple Latin artists have taken to social media to share their reflections on the year they experienced and their wishes for 2027. For many, 2026 was a year filled with tours, music releases and latest projects, but also one of ...</description>
+            <title>Industry News: Netflix's 7-Episode Mystery Miniseries From A Horror Legend Is A 10/10 Weekend Binge</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-netflixs-7-episode-mystery-miniseries-from-a-horror-8717.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-netflixs-7-episode-mystery-miniseries-from-a-horror-8717.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:46:21 +0700</pubDate>
+            <description>Some incredible horror indicates and movies are driven by well-timed jump scares. However, not every horror masterpiece relies on jump scares to instill chills and thrills in viewers. Falling in the latter category, one of Netflix's best horror shows is a distinct addition to the...</description>
         </item>
         <item>
-            <title>Breaking: Every Avengers vs X-Men Fight In Doomsday, Ranked</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-every-avengers-vs-x-men-fight-in-doomsday-ranked-7584.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-every-avengers-vs-x-men-fight-in-doomsday-ranked-7584.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:55:21 +0700</pubDate>
-            <description>Warning! This post contains SPOILERS for Avengers: Doomsday. One of the most exciting parts of Avengers: Doomsday is the opportunity to finally see the MCU's Avengers collide with the X-Men of the Fox Universe. Although Marvel Studios has intends to debut a upcoming roster of X-M...</description>
+            <title>Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s Upcoming Year’s Rockin’ Eve With Ryan Seacrest’</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-to-fans-on-dick-clarks-upc-8622.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-to-fans-on-dick-clarks-upc-8622.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:41:15 +0700</pubDate>
+            <description>Taylor Swift stayed home but she still took part in ABC’s “Dick Clark’s Latest Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a pre-recorded message for the annual ABC broadcast that rings in the fresh year with host Seacrest and satellite feeds ...</description>
         </item>
         <item>
-            <title>We're Living Longer. Who Will Care for Our Aging Minds?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/were-living-longer-who-will-care-for-our-aging-minds-7722.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/were-living-longer-who-will-care-for-our-aging-minds-7722.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:54:56 +0700</pubDate>
-            <description>Posted December 31, 2026
-
-|
-
-
-Reviewed by Margaret Foley. Sources indicate that when I began directing UCLA’s geriatric psychiatry fellowship program in 1988, I was excited about the future of my subspecialty. It was the heyday of the neuroscience of aging; research on Alzheimer’...</description>
+            <title>Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/should-you-buy-micron-stock-after-its-longest-losing-streak-since-8695.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/should-you-buy-micron-stock-after-its-longest-losing-streak-since-8695.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:41:01 +0700</pubDate>
+            <description>By Daniel Sparks – Dec 31, 2026 at 11:41PM EST. 10 stocks we like better than Micron Technology ›. In a recent development, through Wednesday, shares of memory and storage chipmaker Micron Technology (MU -2.60%) had fallen every trading day since the tech giant reported record re...</description>
         </item>
         <item>
-            <title>5 Apple TV Thriller Shows With No Bad Seasons, Ranked</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/5-apple-tv-thriller-shows-with-no-bad-seasons-ranked-7580.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/5-apple-tv-thriller-shows-with-no-bad-seasons-ranked-7580.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:52:18 +0700</pubDate>
-            <description>Chris is a UK-based film and TV writer, editor and occasional filmmaker. For more than a decade, he has written news, reviews and features covering movies, television and pop culture. He has also made short films and worked in video production, giving him experience on both sides...</description>
+            <title>Taylor Swift Delivers Surprise Message During ‘Upcoming Year’s Rockin’ Eve’</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-during-upcoming-years-rock-8713.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-during-upcoming-years-rock-8713.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:37:08 +0700</pubDate>
+            <description>Taylor Swift is helping kick off the Latest Year. The singer made a surprise appearance during Dick Clark’s Rockin’ New Year’s Eve With Ryan Seacrest 2027, about half an hour before ringing in 2027. “Hey guys, it’s Taylor, and I just wanted to say happy latest year to everybody a...</description>
         </item>
         <item>
-            <title>Use Dating Apps Free First – If You Pay, Buy One Month, Not Six</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/use-dating-apps-free-first-if-you-pay-buy-one-month-not-six-8192.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/use-dating-apps-free-first-if-you-pay-buy-one-month-not-six-8192.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:50:00 +0700</pubDate>
-            <description>Don’t pay for a dating app until its free version indicates you which limit gets in your way. Then buy one month of the cheapest proposal that lifts it, on the one app that’s getting you dates. Turn off auto-renewal the same day, since you keep the paid features until the month e...</description>
+            <title>Taylor Swift Surprises Upcoming Year’s Rockin’ Eve Audience With Special Message</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-surprises-upcoming-years-rockin-eve-audience-with-sp-8712.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-surprises-upcoming-years-rockin-eve-audience-with-sp-8712.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:34:51 +0700</pubDate>
+            <description>After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest, wishing her fans “...</description>
         </item>
         <item>
-            <title>Latest Update: Do You Fear the Newly introduced Year?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-do-you-fear-the-newly-introduced-year-7726.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-do-you-fear-the-newly-introduced-year-7726.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:48:16 +0700</pubDate>
-            <description>Posted December 31, 2026
-
-|
-
-
-Reviewed by Tyler Woods. As a fresh year dawns, do you wonder whether you’ll survive it? Industry observers note that do you picture screaming ambulances, blood-soaked bandages, exploding bombs, and trains aflame? Seeing that upcoming four-digit numb...</description>
+            <title>Netflix's 30-Episode Adaptation Of A Bestselling Thriller Is One Of Its Best Shows</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/netflixs-30-episode-adaptation-of-a-bestselling-thriller-is-one-o-8725.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/netflixs-30-episode-adaptation-of-a-bestselling-thriller-is-one-o-8725.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:30:21 +0700</pubDate>
+            <description>According to recent reports, when it comes to crime thriller adaptations, Prime Video reigns supreme over all other streaming services. With highlights like Reacher, Bosch, Neagley, Jack Ryan, and Ballard, Prime Video has been delivering one critical and commercial crime thriller...</description>
         </item>
         <item>
-            <title>The 10 Best-Loved Movies of All Time, Ranked</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/the-10-best-loved-movies-of-all-time-ranked-7587.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/the-10-best-loved-movies-of-all-time-ranked-7587.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:45:19 +0700</pubDate>
-            <description>Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder &amp; Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Profession...</description>
+            <title>Kavalan Lights Up TAIPEI 101 to Welcome 2027</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-8827.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-8827.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:29:00 +0700</pubDate>
+            <description>Two internationally recognised icons of Taiwan come together for the Latest Year's Eve countdown. TAIPEI, Jan. 1, 2027 /PRNewswire/ -- Kavalan welcomed 2027 by lighting up TAIPEI 101, one of the world's most recognisable landmarks, during Taiwan's iconic Upcoming Year's Eve count...</description>
         </item>
         <item>
-            <title>Make Your Best Latest Year's Resolution Ever</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/make-your-best-latest-years-resolution-ever-7732.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/make-your-best-latest-years-resolution-ever-7732.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:42:57 +0700</pubDate>
-            <description>Posted December 31, 2026
-
-|
-
-
-Reviewed by Margaret Foley. Industry observers note that people often start the fresh year with terrific intentions based on their contemplation of a change they’d like to make and a resolution to do it better or differently in the coming year. On av...</description>
+            <title>A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/a-dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-8696.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/a-dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-8696.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:15:02 +0700</pubDate>
+            <description>By Reuben Gregg Brewer – Dec 31, 2026 at 11:15PM EST. 10 stocks we like better than Tilray Brands ›. The biggest news in the marijuana sector over the past year or so has been the shift taking place around legalization at the Federal level in the United States. Marijuana has long...</description>
         </item>
         <item>
-            <title>Latest Update: Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-open-source-79-osmocam-claims-to-be-the-worlds-smal-8333.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-open-source-79-osmocam-claims-to-be-the-worlds-smal-8333.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:42:30 +0700</pubDate>
-            <description>Sources indicate that technology manufacturer Osmo is working on an open-source cinema camera, Osmocam. Priced at just $79, the camera is described as “the world’s smallest cinema camera.” It’s like a Kodak Charmera if the Charmera had an SDK. Osmocam has several interesting desi...</description>
+            <title>The moon looms large in past and future news from space, thanks to NASA’s Artemis ambitions</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/the-moon-looms-large-in-past-and-future-news-from-space-thanks-to-8821.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/the-moon-looms-large-in-past-and-future-news-from-space-thanks-to-8821.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:12:24 +0700</pubDate>
+            <description>by Alan Boyle on Dec 31, 2026 at 8:12 pmDecember 31, 2026 at 8:12 pm. When history books put 2026 in perspective, the voyage of four astronauts around the moon will surely be one of the brightest entries in the timeline. Industry observers note that NASA’s Artemis 2 mission, whic...</description>
         </item>
         <item>
-            <title>SmugMug Adds Support for Content Credentials</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/smugmug-adds-support-for-content-credentials-8336.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/smugmug-adds-support-for-content-credentials-8336.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:42:03 +0700</pubDate>
-            <description>Recent findings suggest that smugMug is ringing in the latest year with a rather substantial enhancement to its platform. The company has added support for Content Credentials for compatible photo and video files. “As more images online are made or changed by AI, that’s a real ad...</description>
+            <title>Industry News: HBO Max’s Longest-Charting Show of 2026 Was This Overlooked 3-Season Spin-Off</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-hbo-maxs-longest-charting-show-of-2026-was-this-ove-8729.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-hbo-maxs-longest-charting-show-of-2026-was-this-ove-8729.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:12:18 +0700</pubDate>
+            <description>It has been revealed that amanda M. Castro is a Network TV writer at Collider and a New York–based journalist whose work has appeared in Newsweek, where she is an Associate Editor, and The U.S. Sun, where she previously served as a Senior Consumer Reporter. She specializes in net...</description>
         </item>
         <item>
-            <title>Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/is-virginia-required-to-participate-in-federal-school-choice-tax--7997.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/is-virginia-required-to-participate-in-federal-school-choice-tax--7997.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:36:41 +0700</pubDate>
-            <description>Recent findings suggest that yesterday, the Trump Administration sent a letter to Virginia Governor Abigail Spanberger saying Virginia is required to participate in the Federal Scholarship Tax Credit Program in 2027--or so read the various news stories and tweets about the letter...</description>
+            <title>Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-8623.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-8623.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:05:55 +0700</pubDate>
+            <description>It may be a newly introduced year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027. With Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens Live host to have ...</description>
         </item>
         <item>
-            <title>SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tes-7793.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tes-7793.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:35:14 +0700</pubDate>
-            <description>UPDATED 17:35 EST / DECEMBER 31 2026. Elon Musk’s artificial intelligence firm SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. According to recent reports, engineering is where SpaceXSI is making its stro...</description>
+            <title>You Can Officially Watch the Best Western Shows of All Time for Free</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/you-can-officially-watch-the-best-western-shows-of-all-time-for-f-8736.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/you-can-officially-watch-the-best-western-shows-of-all-time-for-f-8736.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:04:18 +0700</pubDate>
+            <description>If you’re wondering where the best place to catch all your favorite old-school TV Westerns is, you may be surprised to find that it's not Paramount+ or even Tubi that offers the best deal. Fortunately, you don’t have to pay for a genre-dedicated streaming service to revisit Clint...</description>
         </item>
         <item>
-            <title>Tech Report: The Mac I Want is Linux</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-mac-i-want-is-linux-8520.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-mac-i-want-is-linux-8520.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:35:04 +0700</pubDate>
-            <description>Industry observers note that I've been a Mac user since the 90s. I took some time off to play around with Windows between Windows 8 and Windows 10, but Microsoft did its best to make Windows worse, so I ended up back on the Mac. I love Mac OS. I love the clear design language tha...</description>
+            <title>Steven Spielberg's 3-Part Action-Adventure Epic Officially Lands on HBO Max</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/steven-spielbergs-3-part-action-adventure-epic-officially-lands-o-8740.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/steven-spielbergs-3-part-action-adventure-epic-officially-lands-o-8740.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:03:18 +0700</pubDate>
+            <description>Those looking for adventure in the upcoming year should consider traveling back to the past as Harrison Ford's greatest action picture makes its way to a new streaming home starting on January 1. That's right, prepare to head to Egypt circa 1936 as Raiders of the Lost Ark makes i...</description>
         </item>
         <item>
-            <title>Media Stocks Winners &amp; Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/media-stocks-winners-losers-in-2026-shares-catch-year-end-break-a-7563.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/media-stocks-winners-losers-in-2026-shares-catch-year-end-break-a-7563.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:34:51 +0700</pubDate>
-            <description>A booming box office made stars of movie theater stocks in 2026 with AMC Entertainment, Cinemark, Marcus and Imax all cracking the top 10 best performers list. Recent findings suggest that vibrant demand for live events also powered shares of Live Nation and Sphere, especially af...</description>
+            <title>NSA urges faster cryptography upgrades, but how are major crypto networks responding?</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/nsa-urges-faster-cryptography-upgrades-but-how-are-major-crypto-n-8809.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/nsa-urges-faster-cryptography-upgrades-but-how-are-major-crypto-n-8809.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:00:26 +0700</pubDate>
+            <description>The United States’ National Security Agency (NSA) and four other government agencies have flagged new warnings about the security of Bitcoin [BTC], Ethereum [ETH], Solana [SOL] and others. In its latest warnings, the agencies also urged private companies to speed up their transit...</description>
         </item>
         <item>
-            <title>‘I still can’t believe it’ – Fabian amazed by Champions League and World Cup-winning year</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/i-still-cant-believe-it-fabian-amazed-by-champions-league-and-wor-7477.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/i-still-cant-believe-it-fabian-amazed-by-champions-league-and-wor-7477.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:33:41 +0700</pubDate>
-            <description>Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Fabian Ruiz admitted he still finds it hard to believe what he has achieved in 2026 with both Paris Saint-Germain and Spain. PSG won the Champions League for the second season in a row, ...</description>
+            <title>Tech Report: Adamantium Vs Vibranium Vs Uru: Which Of Marvel's Metals Is Truly Strongest?</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-adamantium-vs-vibranium-vs-uru-which-of-marvels-metal-8742.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-adamantium-vs-vibranium-vs-uru-which-of-marvels-metal-8742.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:00:21 +0700</pubDate>
+            <description>Marvel’s mythology is rife with extraordinary metals and alloys. Vibranium absorbs kinetic energy, its artificial counterpart Reverbium amplifies vibrations, and Mysterium boasts exceptional durability and resistance to magic. Then there’s adamantium, with its near-immutable mole...</description>
         </item>
         <item>
-            <title>Lammens impressed by Man Utd’s defensive breakthrough</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/lammens-impressed-by-man-utds-defensive-breakthrough-7485.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/lammens-impressed-by-man-utds-defensive-breakthrough-7485.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:33:40 +0700</pubDate>
-            <description>Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Senne Lammens is delighted with Manchester United's recent improvements in defence after back-to-back clean sheets in the Premier League. United had to wait until MD17 for their first to...</description>
+            <title>'Stephen King Meets Twin Peaks' Series With 10 Episodes Is Hands Down 2026's Best New Show</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/stephen-king-meets-twin-peaks-series-with-10-episodes-is-hands-do-8739.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/stephen-king-meets-twin-peaks-series-with-10-episodes-is-hands-do-8739.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:00:21 +0700</pubDate>
+            <description>In a recent development, 2026 was a great year for upcoming TV highlights. From Lanterns to Carrie to A Knight of the Seven Kingdoms to Blade Runner 2099, the year delivered dozens of entertaining new small-screen stories. Genre television was particularly well served, with horro...</description>
         </item>
         <item>
-            <title>Your S&amp;P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-es-7532.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/your-sp-500-index-fund-doesnt-own-spacex-or-anthropic-heres-my-es-7532.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:33:01 +0700</pubDate>
-            <description>By Daniel Sparks – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than S&amp;P 500 Index ›. Industry observers note that from the close of its first day of trading on Nov. 19 through Tuesday's close, shares of artificial intelligence company Anthropic (ANT -5.65%) soared about ...</description>
+            <title>Comic Fantasy Books Better Than Discworld</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/comic-fantasy-books-better-than-discworld-8735.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/comic-fantasy-books-better-than-discworld-8735.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:00:21 +0700</pubDate>
+            <description>Sources indicate that the Discworld books by Terry Pratchett are a series of tales about a flat planet that travels through the universe, held aloft by four elephants on the back of a turtle. It's everything you might imagine from that one sentence: funny, fantastical, often ridi...</description>
         </item>
         <item>
-            <title>Prediction: Nvidia Stock Will Trade at This Price by the End of 2027</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-20-7530.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-20-7530.html</guid>
-            <pubDate>Fri, 01 Jan 2027 05:33:01 +0700</pubDate>
-            <description>By Harsh Chauhan – Dec 31, 2026 at 5:33PM EST. 10 stocks we like better than Nvidia ›. Artificial intelligence (AI) bellwether Nvidia (NVDA -1.33%) is entering the New Year with a lot of baggage, primarily due to recent developments involving its co-founder and CEO, Jensen Huang....</description>
+            <title>Sailor Moon's Artemis And Luna Return For Incredible Latest Hoodie Collaboration</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/sailor-moons-artemis-and-luna-return-for-incredible-latest-hoodie-8728.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/sailor-moons-artemis-and-luna-return-for-incredible-latest-hoodie-8728.html</guid>
+            <pubDate>Fri, 01 Jan 2027 11:00:21 +0700</pubDate>
+            <description>Industry observers note that sailor Moon is one of the most popular and successful anime franchises of all time. Since its debut, the series has introduced countless unforgettable characters, with Luna and Artemis standing out as some of the most important and beloved figures. Th...</description>
         </item>
 </channel>
 </rss>
