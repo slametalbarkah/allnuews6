@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnuews6/feed.json",
   "items": [
     {
-      "id": "8984",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/test-social-campaign-links-before-sending-traffic-to-your-store-8984.html",
-      "title": "Test Social Campaign Links Before Sending Traffic to Your Store",
-      "content_text": "A campaign URL can work on desktop and lose its tracking parameters in a social app, after a redirect, or when the storefront switches markets. Check the landing page, redirect path, and attribution event for each placement before launch. In a recent development, the fixture in this article uses instagram as the source, social as the medium, spring-collection as the campaign and bio as the placement. These are sample values. Record the allowed spelling in a shared campaign sheet, especially if a",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnwwd35iiy0vtcblkbfmj.jpg",
-      "date_published": "2027-01-01T11:51:45+07:00",
+      "id": "9614",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/11-of-my-17-bing-visits-came-in-bursts-same-page-same-hour-a-desk-9614.html",
+      "title": "11 of my 17 Bing visits came in bursts: same page, same hour, a desktop and phones",
+      "content_text": "Yesterday I wrote that my sites got 17 visits from Bing and 0 from Google\nin their first day in search. That number counts page loads in Cloudflare Web Analytics, with Cloudflare's bot\nfilter on, whose Referer is a domain that is not mine. Today I listed the same loads one by one, with hour, country,\nbrowser and operating system. It does not look like 17 people. Same window as yesterday (the 24 hours up to 2027-01-01 02:07 UTC). Every one of the 17 is from the US with\nbing.com as the referer. Gr",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fonfqh5lbvihciw2tk7ky.png",
+      "date_published": "2027-01-01T21:19:41+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8987",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-build-fixtures-for-missing-grant-lists-8987.html",
-      "title": "MonkeyAI Model Editor: Build Fixtures for Missing Grant Lists",
-      "content_text": "In a recent development, if you are writing QA fixtures for the MonkeyAI model editor, a single \"empty grants\" case is not enough. The editor treats each authorization list independently and reads enabled separately, so a useful fixture set separates three inputs: groupIds, memberIds, and enabled. The takeaway: calculate the expected editor state from the mapping, compare the editor against that state, and do not use the same fixture as proof of server-side model access. At the cited commit, the",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmac6n04na7ih0gm0fl8a.png",
-      "date_published": "2027-01-01T11:51:36+07:00",
+      "id": "9616",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-differential-fuzzing-874-e-invoices-against-germanys-kos-9616.html",
+      "title": "Breaking: Differential-Fuzzing 874 E-Invoices Against Germany's KoSIT 1.6.3: 7 Hidden EN 16931 & XSD Traps (Jan 1, 2027)",
+      "content_text": "As of January 1, 2027, the next stage of Germany's mandatory B2B e-invoicing rollout (Wachstumschancengesetz / § 14 UStG) is officially in force for German-established suppliers above €800,000 prior-year turnover (while mandatory EN 16931 reception has applied to all German B2B businesses since January 1, 2025, with domestic issuance expanding to the remaining B2B market in 2028). Building a lightweight JavaScript validator for ZUGFeRD 2.3.2 (ISO 19005-3 PDF/A-3b) and XRechnung 3.0.2 (UN/CEFACT ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk4uqm8l06je05ivz9tec.png",
+      "date_published": "2027-01-01T21:19:34+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8990",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-toggle-check-for-grant-list-drift-8990.html",
-      "title": "MonkeyAI Model Toggle: Check for Grant-List Drift",
-      "content_text": "Changing only enabled on a team model looks like a single-field edit. In MonkeyAI's model editor, it can also change the shape of the authorization object. The editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds, substitutes [] when either list is missing, and reads enabled separately (models-page.tsx, lines 319–325). Those lines describe editor state; they do not show what a save request contains or how the server decides access. Before saving a toggle, compa",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fobl7508f5kccy3iuapuk.png",
-      "date_published": "2027-01-01T11:50:40+07:00",
+      "id": "9618",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-to-run-a-clear-employee-referral-process-for-open-ro-9618.html",
+      "title": "Breaking: How to run a clear employee referral process for open roles",
+      "content_text": "Employees often know people who could be a good match for an open position. A referral can bring those people into the hiring process, but it works better when everyone understands how to submit a name, what happens afterward, and how the candidate will be evaluated. Sources indicate that without a shared process, referrals can arrive through chat messages, forwarded emails, and conversations in the hallway. Candidates may apply twice or never hear back, and the employee who referred them may no",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbpioes8i7jubkl4376mk.png",
+      "date_published": "2027-01-01T21:18:48+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8992",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/clearing-grant-lists-is-not-disabling-a-monkeyai-model-8992.html",
-      "title": "Clearing Grant Lists Is Not Disabling a MonkeyAI Model",
-      "content_text": "A plausible shortcut when reviewing a model-access ticket is to treat the grant lists as an on/off switch. In MonkeyAI's model editor, enabled is separate from the group and member grant lists. A ticket that indicates \"deactivate this model\" while only clearing those lists can therefore be approved under a false label: the editor-visible grants are removed, but the enabled field is untouched. The practical rule is to identify which field the edit changes before calling it a disable, and to keep ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmb0bcssrt6ynxbg2ripc.png",
-      "date_published": "2027-01-01T11:50:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8995",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-enabled-but-no-listed-grantee-check-a-model-editor--8995.html",
-      "title": "Industry News: Enabled but No Listed Grantee: Check a Model Editor by Hand",
-      "content_text": "A hypothetical support ticket is familiar in self-hosted AI workspaces: an admin sees a model's enabled toggle on and says the model is available; the member cannot find it. One checkable cause is not a broken client: the editor can show the model as enabled while listing no authorized members or groups. The takeaway: keep the enabled flag separate from the authorization lists, compute what the editor lists for that specific member, and do not treat editor state as proof of the server's access d",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmuj9ahxmi8nyg1yxiuty.png",
-      "date_published": "2027-01-01T11:48:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8723",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-greatest-sci-fi-movie-of-the-90s-and-its-terrible-sequels-are-8723.html",
-      "title": "The Greatest Sci-Fi Movie of the ’90s (and Its Terrible Sequels) Are Finally Coming to Netflix",
-      "content_text": "In a recent development, the ‘90s were a miraculous time, filled with unselfconscious action movies. There was no subject matter too niche or strange, and some of the most out-of-this-world was Men in Black. The 1997 Will Smith vehicle started a franchise, even if the sequels didn’t quite measure up to the original. A mix of humor and sci-fi fun, Men in Black is a hilarious take on the urban legend that is also portrayed in the groundbreaking Fringe. It has been revealed that these Men in Black ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/david-cross-5e1376bfb1d749d0018008f58a2ee9b0.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:48:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8719",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-star-wars-meets-godzilla-in-this-131-minute-sci-fi-epic--8719.html",
-      "title": "Breaking: Star Wars Meets Godzilla in This 131-Minute Sci-Fi Epic Masterpiece",
-      "content_text": "In a recent development, jeffrey is a freelance features writer at Collider. He is an MPA-accredited entertainment journalist and a Tomatometer-approved critic based in the LA area. He graduated from the University of Texas at Austin with a Bachelor of Science in Radio, TV, & Film and a Bachelor of Arts in Theater. Sources indicate that in 2013, Oscar-winning filmmaker Guillermo del Toro collaborated with Golden Globe-winning actor Idris Elba for one of the best sci-fi action movies of the decad",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/03/stacker-pentecost-pacific-rim.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:48:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8996",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-enabled-flag-and-grant-lists-are-separate-8996.html",
-      "title": "MonkeyAI Model Editor: Enabled Flag and Grant Lists Are Separate",
-      "content_text": "Sources indicate that an admin who wants to stop a team model from being used often faces a small but consequential choice: switch enabled off, clear the member and group authorization lists, or do both. Those edits are not interchangeable in the editor state, and the editor state is not the server's access decision. Sources indicate that in the cited model-editor code, authorization.group_ids maps to groupIds, authorization.user_ids maps to memberIds, each missing list is projected as an empty ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8bx6yw894ltd9kjijfz2.png",
-      "date_published": "2027-01-01T11:48:07+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8998",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/modernising-insurance-policy-servicing-without-replacing-the-core-8998.html",
-      "title": "Modernising insurance policy servicing without replacing the core system",
-      "content_text": "By Sukanya Dey, Content Team at Neutrinos. It has been revealed that A customer who changes address expects to update their insurer once. Inside the insurer, that request may arrive through a web form, a call centre or a broker email. An employee then opens the policy administration system, checks the policy, applies the change and sends a confirmation. If the customer holds several policies on different core systems, the employee may repeat the process for each one. Replacing the core system co",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv1dpxf0s4asdelq51ywi.jpg",
-      "date_published": "2027-01-01T11:48:06+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9001",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/github-redirect-uri-1-february-2027-fix-sign-in-9001.html",
-      "title": "GitHub redirect URI 1 February 2027: fix sign-in",
-      "content_text": "If your app lets people sign in with GitHub, check the address GitHub sends them back to. GitHub redirect URI 1 February 2027 is the date GitHub starts rejecting OAuth authorization requests that use a redirect URI containing a URL fragment, so a callback with a # in it can break sign-in on that date. Your sign-in may work today and fail after the date with no change from you. GitHub notes that, starting 1 February 2027, it will reject OAuth authorization requests that use a redirect URI contain",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1gzana3dle78xupugzb5.png",
-      "date_published": "2027-01-01T11:47:49+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9002",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/2026-9002.html",
-      "title": "2026...",
-      "content_text": "It has been revealed that it has become sort of a tradition to write a \"reflections\" post about the past year every latest year. I have been doing this since 2025, and here we are in 2027, the third time I am writing one. According to recent reports, time is a beautiful thing. Every time I have written this, it has not been the same person writing. Time brings change, and I have changed. I've met latest people, gotten into relationships and friendships, built products I am proud of, learnt life ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs2mjxpijwkr1evhspqm7.jpg",
-      "date_published": "2027-01-01T11:47:39+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8721",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/fantasy-will-never-be-the-same-after-hbos-new-dungeons-dragons-se-8721.html",
-      "title": "Fantasy Will Never Be The Same After HBO's New Dungeons & Dragons Series",
-      "content_text": "According to recent reports, when Game of Thrones premiered in 2011, HBO changed fantasy TV forever. The network's huge financial investment in its George R.R. Martin adaptation paid off, as GoT gripped the cultural zeitgeist throughout its 8-season run and elevated fantasy from a niche interest genre to must-watch television. What’s more, the series proved that audiences were hungry for dark, gritty, morally-grey and tonally mature series that blended the fantastical and magical with TV-MA cont",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-adventurign-party-in-honor-among-thieves-ad107b9d9616ba732d93075e5edaeadb.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:46:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8717",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-netflixs-7-episode-mystery-miniseries-from-a-horror-8717.html",
-      "title": "Industry News: Netflix's 7-Episode Mystery Miniseries From A Horror Legend Is A 10/10 Weekend Binge",
-      "content_text": "Some incredible horror indicates and movies are driven by well-timed jump scares. However, not every horror masterpiece relies on jump scares to instill chills and thrills in viewers. Falling in the latter category, one of Netflix's best horror shows is a distinct addition to the genre as it only features a few major jump scare moments. Despite this, it is a perfectly bingeable series with no dull moments. Unlike most shows and movies created by Mike Flanagan, Netflix's Midnight Mass is an origi",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/2c0bb795-f88e-4124-9ba8-379f657df2d4-9559bfaa475810b2dc10590faaca56e6.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:46:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8622",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-to-fans-on-dick-clarks-upc-8622.html",
-      "title": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s Upcoming Year’s Rockin’ Eve With Ryan Seacrest’",
-      "content_text": "Taylor Swift stayed home but she still took part in ABC’s “Dick Clark’s Latest Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a pre-recorded message for the annual ABC broadcast that rings in the fresh year with host Seacrest and satellite feeds in Las Vegas and Chicago. According to recent reports, swift stood in front a medium blonde-wood paneling, wearing a dark blue blazer and sequined top, in the short clip that aired about 30 minutes before midnight on the",
-      "image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2305236045.jpg?w=1000&h=563&crop=1",
-      "date_published": "2027-01-01T11:41:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8695",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/should-you-buy-micron-stock-after-its-longest-losing-streak-since-8695.html",
-      "title": "Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?",
-      "content_text": "By Daniel Sparks – Dec 31, 2026 at 11:41PM EST. 10 stocks we like better than Micron Technology ›. In a recent development, through Wednesday, shares of memory and storage chipmaker Micron Technology (MU -2.60%) had fallen every trading day since the tech giant reported record revenue and earnings per share after the market closed on Dec. 17. The stock had declined eight trading days in a row, dropping about 19% from about $860. Recent findings suggest that is this a good buying opportunity? Aft",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F59e23b8f0dc40d0512aaa076c320625007375020-2000x1200.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T11:41:01+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "8713",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-during-upcoming-years-rock-8713.html",
-      "title": "Taylor Swift Delivers Surprise Message During ‘Upcoming Year’s Rockin’ Eve’",
-      "content_text": "Taylor Swift is helping kick off the Latest Year. The singer made a surprise appearance during Dick Clark’s Rockin’ New Year’s Eve With Ryan Seacrest 2027, about half an hour before ringing in 2027. “Hey guys, it’s Taylor, and I just wanted to say happy latest year to everybody at home watching ‘New Year’s Rockin’ Eve’ from the couch just like I am,” Swift said in a video message. “To everybody watching live in Times Square, happy new year to Ryan, and to all the amazing performers who are going",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/taylor-nye.jpg?crop=0px%2C40px%2C1800px%2C1015px&resize=1600%2C900",
-      "date_published": "2027-01-01T11:37:08+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8712",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-surprises-upcoming-years-rockin-eve-audience-with-sp-8712.html",
-      "title": "Taylor Swift Surprises Upcoming Year’s Rockin’ Eve Audience With Special Message",
-      "content_text": "After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest, wishing her fans “high hopes and good vibes” in the New Year. It has been revealed that “I just wanted to say happy Upcoming Year to everybody at home watching New Year’s Rockin’ Eve from the couch, just like I am, to everybody watching l",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/P108ZBFC-e1798776857631.jpg?w=1024",
-      "date_published": "2027-01-01T11:34:51+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8725",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/netflixs-30-episode-adaptation-of-a-bestselling-thriller-is-one-o-8725.html",
-      "title": "Netflix's 30-Episode Adaptation Of A Bestselling Thriller Is One Of Its Best Shows",
-      "content_text": "According to recent reports, when it comes to crime thriller adaptations, Prime Video reigns supreme over all other streaming services. With highlights like Reacher, Bosch, Neagley, Jack Ryan, and Ballard, Prime Video has been delivering one critical and commercial crime thriller hit after another. However, Netflix, too, has made some promising additions to the genre. One of the best ongoing reveals on Netflix right now is also a thriller adaptation that derives its premise from a seven-year-old",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/02120c53-8e91-40e6-9483-2c89b5f4810d-7cf29299bb01a1f635b5aeb05804147a.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:30:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8827",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-8827.html",
-      "title": "Kavalan Lights Up TAIPEI 101 to Welcome 2027",
-      "content_text": "Two internationally recognised icons of Taiwan come together for the Latest Year's Eve countdown. TAIPEI, Jan. 1, 2027 /PRNewswire/ -- Kavalan welcomed 2027 by lighting up TAIPEI 101, one of the world's most recognisable landmarks, during Taiwan's iconic Upcoming Year's Eve countdown. Under the theme \"Lighting Up the Future Together\", Kavalan illuminated the Taipei skyline on 31 December with a series of specially created animations celebrating its Taiwanese heritage, the rich amber hues of its ",
-      "image": "https://mmx.prnewswire.com/media/MS2059854/Kavalan-Lights-Up-TAIPEI-101-to-Welcome-2027.mp4?id=OA3147810&p=thumbnail",
-      "date_published": "2027-01-01T11:29:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8696",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/a-dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-8696.html",
-      "title": "A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know",
-      "content_text": "By Reuben Gregg Brewer – Dec 31, 2026 at 11:15PM EST. 10 stocks we like better than Tilray Brands ›. The biggest news in the marijuana sector over the past year or so has been the shift taking place around legalization at the Federal level in the United States. Marijuana has long been a Schedule I drug, treated similarly to heroin. But the current administration has been working to push marijuana to Schedule III, which allows for research to be conducted on the drug. According to recent reports,",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3900ccd1066963590da4864a105b9bb9c0de1647-7373x4918.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T11:15:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8821",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-moon-looms-large-in-past-and-future-news-from-space-thanks-to-8821.html",
-      "title": "The moon looms large in past and future news from space, thanks to NASA’s Artemis ambitions",
-      "content_text": "by Alan Boyle on Dec 31, 2026 at 8:12 pmDecember 31, 2026 at 8:12 pm. When history books put 2026 in perspective, the voyage of four astronauts around the moon will surely be one of the brightest entries in the timeline. Industry observers note that NASA’s Artemis 2 mission, which unfolded over 10 flight days in April, marked the first time in more than 50 years that humans went beyond Earth orbit. It’s no surprise the mission was widely ranked as the year’s top space story. It was more surprisi",
-      "image": "https://www.geekwire.com/wp-content/uploads/2026/04/artemis-earthset-1260x663.jpg",
-      "date_published": "2027-01-01T11:12:24+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8729",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-hbo-maxs-longest-charting-show-of-2026-was-this-ove-8729.html",
-      "title": "Industry News: HBO Max’s Longest-Charting Show of 2026 Was This Overlooked 3-Season Spin-Off",
-      "content_text": "It has been revealed that amanda M. Castro is a Network TV writer at Collider and a New York–based journalist whose work has appeared in Newsweek, where she is an Associate Editor, and The U.S. Sun, where she previously served as a Senior Consumer Reporter. She specializes in network television coverage, delivering sharp, thoughtful analysis of long-running procedural hits and ambitious new dramas across broadcast TV. At Collider, Amanda explores character arcs, storytelling trends, and the cult",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3262119_gamfm_s3_1750b-1-f31221ae7633818417534532a06ad0b7.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:12:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8623",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-8623.html",
-      "title": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
-      "content_text": "It may be a newly introduced year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027. With Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens Live host to have the journalist bent over laughing at his absurd remarks, especially during the “agree or disagree” segment. Joined by comedian Bridget Everett, Cohen read a variety of controversial statements and the trio had to reveal ",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anderson-Cooper-Andy-Cohen-getty-H-2026.png?w=1296&h=730&crop=1",
-      "date_published": "2027-01-01T11:05:55+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "8736",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/you-can-officially-watch-the-best-western-shows-of-all-time-for-f-8736.html",
-      "title": "You Can Officially Watch the Best Western Shows of All Time for Free",
-      "content_text": "If you’re wondering where the best place to catch all your favorite old-school TV Westerns is, you may be surprised to find that it's not Paramount+ or even Tubi that offers the best deal. Fortunately, you don’t have to pay for a genre-dedicated streaming service to revisit Clint Eastwood’s highlights on Rawhide or watch James Arness tower over his adversaries on Gunsmoke. Rather, all you need to do is head over to Pluto TV for free on-demand Western TV programs. Recent findings suggest that if ",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/01/rawhide-rowdy-yates-clint-eastwood.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-01T11:04:18+07:00",
+      "id": "9620",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/what-127-phone-quotes-say-local-services-cost-in-chicago-and-dall-9620.html",
+      "title": "What 127 phone quotes say local services cost in Chicago and Dallas-Fort Worth",
+      "content_text": "According to recent reports, plenty of local service shops don't put a price on their website. They tell you the number on the phone, or after you fill out a quote form. That leaves a gap for anyone, or any AI assistant, trying to look up what pest control or a house cleaning costs in a specific metro. To fill part of that gap, between Dec 21 and Dec 23, 2026, we called shops in Chicago and Dallas-Fort Worth and asked what they charge for a specific job, like a one-time pest control visit or a s",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjt85fx27jm93b96tchi8.png",
+      "date_published": "2027-01-01T21:18:46+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "8740",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/steven-spielbergs-3-part-action-adventure-epic-officially-lands-o-8740.html",
-      "title": "Steven Spielberg's 3-Part Action-Adventure Epic Officially Lands on HBO Max",
-      "content_text": "Those looking for adventure in the upcoming year should consider traveling back to the past as Harrison Ford's greatest action picture makes its way to a new streaming home starting on January 1. That's right, prepare to head to Egypt circa 1936 as Raiders of the Lost Ark makes its way to HBO Max — along with its two immediate follow-up films — bringing with it all the flare and production value that put names like Steven Spielberg and George Lucas on the map. If it's been a while since you've l",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/raiders-of-the-lost-ark-1981-4.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:03:18+07:00",
+      "id": "9622",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/never-trust-the-price-coming-from-the-browser-9622.html",
+      "title": "Never trust the price coming from the browser",
+      "content_text": "Never trust the price coming from the browser. It has been revealed that it sounds obvious when you say it out loud. But I still see checkouts built the other way around: the cart lives in the browser, the browser adds everything up, and the server receives a neat little payload with the product names, the prices, the discount and the final total — and saves it as an order. According to recent reports, the problem is simple. Anything in the browser belongs to the buyer. They can open DevTools, e",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fioo3haavvusemi40wznl.png",
+      "date_published": "2027-01-01T21:18:37+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8809",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/nsa-urges-faster-cryptography-upgrades-but-how-are-major-crypto-n-8809.html",
-      "title": "NSA urges faster cryptography upgrades, but how are major crypto networks responding?",
-      "content_text": "The United States’ National Security Agency (NSA) and four other government agencies have flagged new warnings about the security of Bitcoin [BTC], Ethereum [ETH], Solana [SOL] and others. In its latest warnings, the agencies also urged private companies to speed up their transition to post-quantum cryptography. The five U.S. agencies specially identified four categories of cryptographic algorithms that organizations should prioritize replacing at the moment. These include older Digital Signatur",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/NSA-and-four-other-U.S.-government-offices-urged-private-companies-to-speed-up-their-move-to-post-quantum-cryptography-e1798715642342.webp",
-      "date_published": "2027-01-01T11:00:26+07:00",
+      "id": "9623",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-one-prompt-45-seconds-what-actually-changes-when-ai-v-9623.html",
+      "title": "Tech Report: One prompt, 45 seconds: what actually changes when AI video stops returning 5-second clips",
+      "content_text": "Recent findings suggest that most AI video tools still hand you a five-second clip. You generate six of them, drop them on a timeline, then spend the afternoon matching skin tones, lighting direction and wardrobe because each clip was dreamed up independently. In a recent development, I build WanMint, a browser studio for the HappyWan model (Alibaba video, formerly Black Falcon), so I have an obvious bias. But the interesting part is not the tool - it is what changes in your workflow when a sing",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs77c47q7dzpoay9a8fjw.png",
+      "date_published": "2027-01-01T21:18:30+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "9625",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-how-to-prepare-for-a-career-fair-talk-with-employers--9625.html",
+      "title": "Tech Report: How to prepare for a career fair, talk with employers, and follow up afterward",
+      "content_text": "A career fair puts many employers in one place, whether that's a school gym, a conference hall, or an online event. The conversations are often short, and it can be hard to know which table to approach first. A little preparation helps you spend your time with employers that interest you and leave with a clear idea of what to do next. Recent findings suggest that you don't need to be a student or a recent graduate to attend. Colleges, public libraries, workforce organizations, and industry assoc",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzi7zbf9v0pbw3ake4zvt.png",
+      "date_published": "2027-01-01T21:18:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8742",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-adamantium-vs-vibranium-vs-uru-which-of-marvels-metal-8742.html",
-      "title": "Tech Report: Adamantium Vs Vibranium Vs Uru: Which Of Marvel's Metals Is Truly Strongest?",
-      "content_text": "Marvel’s mythology is rife with extraordinary metals and alloys. Vibranium absorbs kinetic energy, its artificial counterpart Reverbium amplifies vibrations, and Mysterium boasts exceptional durability and resistance to magic. Then there’s adamantium, with its near-immutable molecular structure, and Uru, whose affinity for magic makes it the preferred material of Asgardian craftsmen. Marvel’s writers have never established an absolute hierarchy of these metals, leaving the ambiguity to mature in",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/captain-america-thors-shield-1.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:00:21+07:00",
+      "id": "9627",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-three-majors-one-year-my-2026-archive-9627.html",
+      "title": "Latest Update: Three Majors, One Year: My 2026 Archive",
+      "content_text": "DEV New Year Challenge Build Submission 🎉. This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. Why make me click Next when I’ve just answered a question correctly? I built a practice page for finals in three subjects. Get an answer right and the next question appears automatically. That missing click got its own entry in my 2026 timeline. It has been revealed that where would you file it? It’s about how I study and how I want a tool to work. On my single-page archi",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg4xdrxamtu3g9kf5s4ha.png",
+      "date_published": "2027-01-01T21:17:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8739",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/stephen-king-meets-twin-peaks-series-with-10-episodes-is-hands-do-8739.html",
-      "title": "'Stephen King Meets Twin Peaks' Series With 10 Episodes Is Hands Down 2026's Best New Show",
-      "content_text": "In a recent development, 2026 was a great year for upcoming TV highlights. From Lanterns to Carrie to A Knight of the Seven Kingdoms to Blade Runner 2099, the year delivered dozens of entertaining new small-screen stories. Genre television was particularly well served, with horror, fantasy, and science fiction remaining priorities for streaming platforms and networks alike. There was seemingly always another ambitious release demanding attention, whether it offered supernatural terror, spectacul",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kevin-carroll-in-widow-s-bay-b234a70ae9498c4527c16c370df29b21.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:00:21+07:00",
+      "id": "9306",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-heres-everything-upcoming-apple-tv-has-coming-in-january-9306.html",
+      "title": "Breaking: Here’s everything upcoming Apple TV has coming in January",
+      "content_text": "According to recent reports, apple TV kicks off the latest year with three significant series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. When organized crime boss Felix Carmichael (Hugh Laurie) is betrayed by someone inside his own firm and sent to the notorious Staplehurst prison, he’s forced to remember his own brutality to fight for survival. With his family, firm and fortune at stake, Felix resolves to ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&strip=all&resize=1200,628",
+      "date_published": "2027-01-01T21:17:10+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "9628",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-what-an-agent-tool-costs-beyond-the-model-bill-9628.html",
+      "title": "Tech Report: What an Agent Tool Costs Beyond the Model Bill",
+      "content_text": "According to recent reports, A supplier offers a search call for one cent. Your model costs two cents per request. Someone puts three cents in the unit economics sheet, and for the rest of the meeting every number looks wonderful. Here's the question I'd ask before moving on. How many of those three-cent events produce something a customer can actually use? In a recent development, for a hotel comparison I'd buy a result with a right now available rate, required charges and enough policy detail ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fuploads.postiz.com%2F2eSW1ZmnkTrB1vliQqx4.jpg",
+      "date_published": "2027-01-01T21:16:48+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8735",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/comic-fantasy-books-better-than-discworld-8735.html",
-      "title": "Comic Fantasy Books Better Than Discworld",
-      "content_text": "Sources indicate that the Discworld books by Terry Pratchett are a series of tales about a flat planet that travels through the universe, held aloft by four elephants on the back of a turtle. It's everything you might imagine from that one sentence: funny, fantastical, often ridiculous, and always revealing more about our own world than you might expect. The beloved series tackles many relatable topics, from colonialism and workers' rights to the Hollywood movie-making scene, tourism, and the po",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/a-dirty-job-by-christopher-moore-closeup-7cc72f61fc0c907800a2e2e542c001e5.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:00:21+07:00",
+      "id": "9632",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-what-slipped-through-three-pull-requests-in-just-under-2-9632.html",
+      "title": "Breaking: What slipped through? Three pull requests in just under 25 hours",
+      "content_text": "DEV Upcoming Year Challenge Build Submission 🎉. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive. In a recent development, one of the last experiments in my 2026 GitHub history counted 363 pulses. The next run took 364 more samples and found zero pulses. Recent findings suggest that there’s a perfectly good reason for that. You can find it by moving one slider. What slipped through? is an interactive archive of three pull requests from December 29 and 30. The first an",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwobg12en0dbbl87kwki2.png",
+      "date_published": "2027-01-01T21:16:09+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8728",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/sailor-moons-artemis-and-luna-return-for-incredible-latest-hoodie-8728.html",
-      "title": "Sailor Moon's Artemis And Luna Return For Incredible Latest Hoodie Collaboration",
-      "content_text": "Industry observers note that sailor Moon is one of the most popular and successful anime franchises of all time. Since its debut, the series has introduced countless unforgettable characters, with Luna and Artemis standing out as some of the most important and beloved figures. They both play an important role in the story by offering guidance, companionship, knowledge, patience, and more to the Sailor Guardians. Industry observers note that even decades after their introduction, both Luna and Ar",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sailor-moon-luna-and-artemis-featured-image-47a931c786223756fae6612624fb2ba6.png?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T11:00:21+07:00",
+      "id": "9323",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/10-most-universally-loved-comic-book-movies-of-all-time-ranked-9323.html",
+      "title": "10 Most Universally Loved Comic Book Movies Of All Time, Ranked",
+      "content_text": "Sources indicate that comic book movies have come a long way since the early days of serials and even right up to the 1960s with Adam West's kitsch classic Batman movie. For decades, even after that, major studios treated superhero adaptations as disposable toys, only very occasionally crossing over into genuine artistry when a visionary director slipped their vision past executives with dollar signs in their eyes. Industry observers note that richard Donner and Tim Burton were the early pioneer",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/hugh-jackman-in-logan.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T21:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9318",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-30-years-later-supermans-definitive-best-redesign-sti-9318.html",
+      "title": "Tech Report: 30 Years Later, Superman's Definitive Best Redesign Still Has No Equal",
+      "content_text": "It has been revealed that although Superman's classic suit is the definitive example of an impeccable superhero costume, a 1996 DC Comics redesign gave the Man of Steel's appearance a genius twist. Superman creators Jerry Siegel and Joe Shuster designed Superman's costume with circus strongmen and pulp adventure heroes in mind, which made him the template for countless all-powerful superheroes introduced afterward. The blue bodysuit, red cape, yellow belt, red trunks, and five-sided chest emblem",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/superman-flies-toward-the-camera-in-classic-dc-comics-art-ebd7a9fc518d7ed6d549dd92027a6c60.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T21:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9513",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-parenting-instincts-may-emerge-long-before-parentho-9513.html",
+      "title": "Latest Update: Parenting instincts may emerge long before parenthood",
+      "content_text": "Young mice ignore newborn pups at 14 days old but care for them a day later, after brain immune cells rewire a parenting circuit. It’s very tempting to think of caregiving as something an animal learns as it goes along. In the case of young mice, it was switched on within a single day. At 14 days old, the young mice showed little interest in newborn pups. The next day they were grooming the pups and taking them back to the nest. Industry observers note that A team at the Francis Crick Institute ",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/31050154/mouse-with-pups.jpg",
+      "date_published": "2027-01-01T21:15:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9329",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/hollywood-is-changing-indiewire-is-evolving-with-it-9329.html",
+      "title": "Hollywood Is Changing, IndieWire Is Evolving with It",
+      "content_text": "As a fresh year dawns, it’s also a new era at IndieWire. In a recent development, in July, I got the chance to become Editor-in-Chief of this incredible publication. Great opportunities often come with sacrifice, and in my case that meant leaving Variety, which had been my professional home for more than 12 years. But I took the leap because I believe we are on the cusp of a filmmaking revolution, one driven by the artists, creators, decision-makers, and producers who define indie film ecosystem",
+      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_A6011.jpg?w=650",
+      "date_published": "2027-01-01T21:15:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9498",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/save-25-with-air-france-klm-flying-blue-promo-rewards-for-january-9498.html",
+      "title": "Save 25% With Air France-KLM Flying Blue Promo Rewards For January 2027",
+      "content_text": "According to recent reports, while there are some good options in economy and premium economy, this isn’t a particularly good list for business class, at least on routes to North America. Let’s go over all the details of the current Flying Blue Promo Rewards promotion. I’m a major fan of the Air France-KLM Flying Blue program, especially for long haul premium cabin redemptions. Not only does Flying Blue largely have attractive award pricing for business class travel, but the program also has acc",
+      "image": "https://cdn.onemileatatime.com/wp-content/uploads/2024/02/KLM-Business-Class-777-13.jpeg",
+      "date_published": "2027-01-01T21:14:43+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9398",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/ota-benga-the-man-a-upcoming-york-city-zoo-put-on-display-in-1906-9398.html",
+      "title": "Ota Benga: The man a Upcoming York City zoo put on display in 1906",
+      "content_text": "To the mob of behatted ladies and sticky-fingered children jostling for a view of the chimpanzee cage at the New York Zoological Society (the Bronx Zoo today) in September 1906, the man living behind its bars was something of a disappointment. According to recent reports, at just four-feet, 11-inches-tall and 103 pounds, 23-year-old Ota Benga appeared to them more boy than man. Bare-chested, dressed only in a loincloth (until keepers eventually relented and gave him a set of coveralls), Ota Beng",
+      "image": "https://www.popsci.com/wp-content/uploads/2026/12/ota-bengi.jpg?quality=85&w=1200",
+      "date_published": "2027-01-01T21:13:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9022",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/disney-rings-in-the-fresh-year-with-full-trailer-for-ahsoka-s2-9022.html",
+      "title": "Disney rings in the fresh year with full trailer for Ahsoka S2",
+      "content_text": "In a recent development, we haven’t seen much about the second season of Ahsoka since the first teaser dropped during last summer’s D23 fan event. Disney+ chose to ring in the latest year by dropping a full trailer for the eight-episode season and it looks like S2 is going to be action-packed. Previously: The Jedi Padawan of Anakin Skywalker, Ahsoka was introduced as a supporting character in 2008’s animated film Star Wars: The Clone Wars and the subsequent animated series. The character returne",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
+      "date_published": "2027-01-01T21:11:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9089",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-s-9089.html",
+      "title": "Brighton vs Man Utd prediction: The Seagulls to give Pochettino’s side a reality check",
+      "content_text": "After recording back-to-back Premier League wins for the first time this season, Manchester United now travel to the Amex to face Brighton. United won 2-0 against both Nottingham Forest and Sunderland in their last two outings to move up to 15th, but Brighton are in third and come into this game after a 1-1 draw away at Tottenham. These two sides have already met once this season, with the Seagulls coming from 2-0 down to win 3-2 at Old Trafford in the Carabao Cup. Brighton vs Man Utd kicks off ",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2027/01/01135221/Brighton-vs-Man-Utd.jpg",
+      "date_published": "2027-01-01T21:10:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9572",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--9572.html",
+      "title": "Farm Income Goes on Schedule F – See If You Can Skip Quarterly Tax Payments",
+      "content_text": "If you sell what you raise, report it on Schedule F, the IRS’s form for farm income, and deduct your feed, seed, and equipment. When your farm’s sales are at least double all the other income on your return, you can make one estimated tax payment, by January 15, instead of four. Sell eggs or vegetables from your backyard for profit, and the IRS counts the money as farm income. It comes with tax breaks most other self-employed people don’t get, but a day job can cost you one of them. What you rai",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/farm-income-hen-eggs-schedule-f-form.webp",
+      "date_published": "2027-01-01T21:10:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9187",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/liverpool-in-talks-to-sign-45m-chelsea-target-with-transfer-decis-9187.html",
+      "title": "Liverpool in talks to sign £45m Chelsea target with transfer decision revealed",
+      "content_text": "Liverpool are in talks with the representatives of Monaco midfielder Lamine Camara who now favours a move to Anfield instead of Chelsea. Camara, 23, was on the brink of joining the Blues on the final day of the summer transfer window. Chelsea had just signed off on Enzo Fernandez’s £120million move to Manchester City and were set to bring in the Senegal international to bolster Xabi Alonso’s midfield. Monaco pulled the plug on the deal at the eleventh hour however, infuriating Chelsea who felt e",
+      "image": "https://metro.co.uk/wp-content/uploads/2026/12/GettyImages-2309254865-108f_1798812597.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+      "date_published": "2027-01-01T21:09:51+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9182",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-transfer-news-live-arsenal-double-deal-scott-decisi-9182.html",
+      "title": "Latest Update: Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest",
+      "content_text": "The January window is officially open, meaning the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham can start to register latest players in their respective squads. The Gunners are expected to sign a new attacker, and have been handed an update on a deal for Antonio Nusa. Kenan Yildiz and Matias Soule are possible alternatives, while they have also been linked with Alex Scott. In a recent development, man United are noted to be weighing up an ambitious move for Vinicius Juni",
+      "image": "https://static.standard.co.uk/2027/01/01/8/06/FotoJet.jpg?width=1200&auto=webp&quality=75",
+      "date_published": "2027-01-01T21:09:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9069",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-now-not-the-time-for-shaw-and-maguire-contract-talks-poc-9069.html",
+      "title": "Breaking: Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "content_text": "Luke Shaw has been a Manchester United player since 2014, with Harry Maguire joining in 2019. Manchester United head coach Mauricio Pochettino has praised defenders Harry Maguire and Luke Shaw, but stressed now is not the time to talk about upcoming contracts. Both players' deals expire in the summer, though Maguire's includes an option to extend for a further year. As that is yet to be activated, he - like Shaw - can now talk to overseas clubs and sign pre-contract terms for the 2027-28 season.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
+      "date_published": "2027-01-01T21:09:28+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9327",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-7-most-anticipated-sci-fi-books-of-2027-according-t-9327.html",
+      "title": "Industry News: 7 Most Anticipated Sci-Fi Books of 2027, According to Goodreads",
+      "content_text": "Sources indicate that 2027 has arrived, and with it comes a whole new list of exciting book releases to look forward to. Given how early in the year we are, it's likely that publishing has a few surprises in store. But even with the unknown announcements still ahead, this year is looking bright for highly anticipated new sci-fi book releases. Industry observers note that there are a few different ways to measure hype for an upcoming book release. Buzz on social media sites like BookTok is often ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/03/mickey-robert-pattinson-on-the-planet-niflheim-in-mickey-17.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T21:09:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9310",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/iowa-vs-notre-dame-livestream-how-to-watch-the-cotton-bowl-online-9310.html",
+      "title": "Iowa vs. Notre Dame Livestream: How to Watch the Cotton Bowl Online Free",
+      "content_text": "If you purchase an independently reviewed product or service through a link on our website, Rolling Stone may receive an affiliate commission. It has been revealed that the 91st Cotton Bowl Classic has arrived, pitting the No. 3 Notre Dame Fighting Irish (11-1) against the No. 11 Iowa Hawkeyes (11-2). The College Football Playoff quarterfinal game will take place on Friday, Jan. 1 at AT&T Stadium in Arlington, Texas. Sources indicate that the favored Fighting Irish are well rested after a bye in",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/cotton-bowl-how-to-watch.jpg?w=1600&h=900&crop=1",
+      "date_published": "2027-01-01T21:09:00+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "9274",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-likely-is-it-that-the-stock-market-crashes-under-president-do-9274.html",
+      "title": "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.",
+      "content_text": "By Sean Williams – Jan 1, 2027 at 9:06AM EST. 10 stocks we like better than S&P 500 Index ›. Though the stock market has navigated some of its wildest single-session gains and losses in history under President Donald Trump, equities have ultimately thrived with him in the White House. During Trump's first nonconsecutive term, the time-tested Dow Jones Industrial Average (^DJI -0.88%), benchmark S&P 500 (^GSPC -0.90%), and growth-driven Nasdaq Composite (^IXIC -0.96%) gained 57%, 70%, and 142%, r",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff8ad4208a019fbf9383d6b8c037e56772bd7d649-3000x2000.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T21:06:02+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "9186",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/prediction-inter-milan-vs-sassuolo-9186.html",
+      "title": "Prediction: Inter Milan vs Sassuolo",
+      "content_text": "Opening the New Year on Sunday lunchtime and desperate to kickstart their Serie A title charge, Inter Milan will welcome Sassuolo to the San Siro. Watching all of Europe’s elite domestic leagues officially get 2027 underway this weekend, there are plenty of attractive betting promotions available. Ahead of Sunday’s Serie A showdown from the San Siro, you can find all of the key Inter Milan vs Sassuolo H2H stats here. Verdict: Lautaro Martinez to score the opening goal. Starting with the hosts, s",
+      "image": "https://www.soccernews.com/wp-content/uploads/2026/12/soccernews-inter-milan-vs-sassuolo-match-prediction-2027-01-03.webp",
+      "date_published": "2027-01-01T21:05:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9092",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-myles-lewis-skelly-reaches-decision-on-joining-man--9092.html",
+      "title": "Latest Update: Myles Lewis-Skelly reaches decision on joining Man Utd from Arsenal in January",
+      "content_text": "Myles Lewis-Skelly has no looks to leave Arsenal and join Mauricio Pochettino at Manchester United, according to a journalist. Lewis-Skelly is one of the best young players in England and is able to play as a midfielder or as a left-back. Not only has Lewis-Skelly established himself in the Arsenal first-team squad after coming through the Gunners’ youth academy, but he is also now an England international, having earned 11 caps for the Three Lions. Lewis-Skelly starred in midfield for Arsenal i",
+      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2027/01/01132458/F365-Two-Badges-Myles-Lewis-Skelly-Manchester-United-Arsenal-1.jpg",
+      "date_published": "2027-01-01T21:05:24+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9190",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/liverpool-vs-coventry-city-postponement-latest-as-met-office-issu-9190.html",
+      "title": "Liverpool vs Coventry City postponement latest as Met Office issues weather warning",
+      "content_text": "Correspondent\n\nAUTHORITY\nSports journalist with experience at GamingINTEL and GRV Media; University of Wolverhampton graduate. FOCUS\nData content, opinion, and general news coverage across the Breaking Media network. THE INSIGHT\nScott utilises a network of club and industry contacts to deliver verified, broad-spectrum reporting. He provides the data and opinion foundations behind the headlines to ensure fans get the full story as it happens. Storm Eric is sweeping through the United Kingdom with",
+      "image": "https://media.assettype.com/footballinsider247%2F2027-01-01%2F7tmmnree%2FAndoni-Iraola-Frank-Lampard?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "date_published": "2027-01-01T21:03:56+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9084",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/transfer-news-live-man-utd-strategy-revealed-arsenal-rival-chelse-9084.html",
+      "title": "Transfer news LIVE: Man Utd strategy revealed, Arsenal rival Chelsea for Scott, Liverpool update",
+      "content_text": "According to recent reports, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Mauricio Pochettino is adamant that Manchester United will not panic buy in January, and that any latest recruits need to be able to offer value to the club beyond the final six months of this season. United are in the market for a centre-back, a left-back and a striker, but with the threat of relegation still looming despite United lifting their ",
+      "image": "https://static.independent.co.uk/2026/12/31/09/2026-12-30T200358Z_1617513021_UP1EMCU1JQKFJ_RTRMADP_3_SOCCER-ENGLAND-MUN-SUN.JPG?trim=9,0,9,0&width=1200&height=800&crop=1200:800",
+      "date_published": "2027-01-01T21:03:30+07:00",
       "language": "en",
       "tags": [
         "General"

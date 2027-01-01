@@ -8,218 +8,225 @@
     <link>https://slametalbarkah.github.io/allnuews6/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:55:43 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 11:55:43 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:24:23 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 21:24:23 +0700</pubDate>
     
         <item>
-            <title>Test Social Campaign Links Before Sending Traffic to Your Store</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/test-social-campaign-links-before-sending-traffic-to-your-store-8984.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/test-social-campaign-links-before-sending-traffic-to-your-store-8984.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:51:45 +0700</pubDate>
-            <description>A campaign URL can work on desktop and lose its tracking parameters in a social app, after a redirect, or when the storefront switches markets. Check the landing page, redirect path, and attribution event for each placement before launch. In a recent development, the fixture in t...</description>
+            <title>11 of my 17 Bing visits came in bursts: same page, same hour, a desktop and phones</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/11-of-my-17-bing-visits-came-in-bursts-same-page-same-hour-a-desk-9614.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/11-of-my-17-bing-visits-came-in-bursts-same-page-same-hour-a-desk-9614.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:19:41 +0700</pubDate>
+            <description>Yesterday I wrote that my sites got 17 visits from Bing and 0 from Google
+in their first day in search. That number counts page loads in Cloudflare Web Analytics, with Cloudflare's bot
+filter on, whose Referer is a domain that is not mine. Today I listed the same loads one by one...</description>
         </item>
         <item>
-            <title>MonkeyAI Model Editor: Build Fixtures for Missing Grant Lists</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-build-fixtures-for-missing-grant-lists-8987.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-build-fixtures-for-missing-grant-lists-8987.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:51:36 +0700</pubDate>
-            <description>In a recent development, if you are writing QA fixtures for the MonkeyAI model editor, a single "empty grants" case is not enough. The editor treats each authorization list independently and reads enabled separately, so a useful fixture set separates three inputs: groupIds, membe...</description>
+            <title>Breaking: Differential-Fuzzing 874 E-Invoices Against Germany's KoSIT 1.6.3: 7 Hidden EN 16931 &amp; XSD Traps (Jan 1, 2027)</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-differential-fuzzing-874-e-invoices-against-germanys-kos-9616.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-differential-fuzzing-874-e-invoices-against-germanys-kos-9616.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:19:34 +0700</pubDate>
+            <description>As of January 1, 2027, the next stage of Germany's mandatory B2B e-invoicing rollout (Wachstumschancengesetz / § 14 UStG) is officially in force for German-established suppliers above €800,000 prior-year turnover (while mandatory EN 16931 reception has applied to all German B2B b...</description>
         </item>
         <item>
-            <title>MonkeyAI Model Toggle: Check for Grant-List Drift</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-toggle-check-for-grant-list-drift-8990.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-toggle-check-for-grant-list-drift-8990.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:50:40 +0700</pubDate>
-            <description>Changing only enabled on a team model looks like a single-field edit. In MonkeyAI's model editor, it can also change the shape of the authorization object. The editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds, substitutes [] when either list...</description>
+            <title>Breaking: How to run a clear employee referral process for open roles</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-to-run-a-clear-employee-referral-process-for-open-ro-9618.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-to-run-a-clear-employee-referral-process-for-open-ro-9618.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:18:48 +0700</pubDate>
+            <description>Employees often know people who could be a good match for an open position. A referral can bring those people into the hiring process, but it works better when everyone understands how to submit a name, what happens afterward, and how the candidate will be evaluated. Sources indi...</description>
         </item>
         <item>
-            <title>Clearing Grant Lists Is Not Disabling a MonkeyAI Model</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/clearing-grant-lists-is-not-disabling-a-monkeyai-model-8992.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/clearing-grant-lists-is-not-disabling-a-monkeyai-model-8992.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:50:21 +0700</pubDate>
-            <description>A plausible shortcut when reviewing a model-access ticket is to treat the grant lists as an on/off switch. In MonkeyAI's model editor, enabled is separate from the group and member grant lists. A ticket that indicates "deactivate this model" while only clearing those lists can th...</description>
+            <title>What 127 phone quotes say local services cost in Chicago and Dallas-Fort Worth</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/what-127-phone-quotes-say-local-services-cost-in-chicago-and-dall-9620.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/what-127-phone-quotes-say-local-services-cost-in-chicago-and-dall-9620.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:18:46 +0700</pubDate>
+            <description>According to recent reports, plenty of local service shops don't put a price on their website. They tell you the number on the phone, or after you fill out a quote form. That leaves a gap for anyone, or any AI assistant, trying to look up what pest control or a house cleaning cos...</description>
         </item>
         <item>
-            <title>Industry News: Enabled but No Listed Grantee: Check a Model Editor by Hand</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-enabled-but-no-listed-grantee-check-a-model-editor--8995.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-enabled-but-no-listed-grantee-check-a-model-editor--8995.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:48:21 +0700</pubDate>
-            <description>A hypothetical support ticket is familiar in self-hosted AI workspaces: an admin sees a model's enabled toggle on and says the model is available; the member cannot find it. One checkable cause is not a broken client: the editor can show the model as enabled while listing no auth...</description>
+            <title>Never trust the price coming from the browser</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/never-trust-the-price-coming-from-the-browser-9622.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/never-trust-the-price-coming-from-the-browser-9622.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:18:37 +0700</pubDate>
+            <description>Never trust the price coming from the browser. It has been revealed that it sounds obvious when you say it out loud. But I still see checkouts built the other way around: the cart lives in the browser, the browser adds everything up, and the server receives a neat little payload ...</description>
         </item>
         <item>
-            <title>The Greatest Sci-Fi Movie of the ’90s (and Its Terrible Sequels) Are Finally Coming to Netflix</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/the-greatest-sci-fi-movie-of-the-90s-and-its-terrible-sequels-are-8723.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/the-greatest-sci-fi-movie-of-the-90s-and-its-terrible-sequels-are-8723.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:48:18 +0700</pubDate>
-            <description>In a recent development, the ‘90s were a miraculous time, filled with unselfconscious action movies. There was no subject matter too niche or strange, and some of the most out-of-this-world was Men in Black. The 1997 Will Smith vehicle started a franchise, even if the sequels did...</description>
+            <title>Tech Report: One prompt, 45 seconds: what actually changes when AI video stops returning 5-second clips</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-one-prompt-45-seconds-what-actually-changes-when-ai-v-9623.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-one-prompt-45-seconds-what-actually-changes-when-ai-v-9623.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:18:30 +0700</pubDate>
+            <description>Recent findings suggest that most AI video tools still hand you a five-second clip. You generate six of them, drop them on a timeline, then spend the afternoon matching skin tones, lighting direction and wardrobe because each clip was dreamed up independently. In a recent develop...</description>
         </item>
         <item>
-            <title>Breaking: Star Wars Meets Godzilla in This 131-Minute Sci-Fi Epic Masterpiece</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-star-wars-meets-godzilla-in-this-131-minute-sci-fi-epic--8719.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-star-wars-meets-godzilla-in-this-131-minute-sci-fi-epic--8719.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:48:18 +0700</pubDate>
-            <description>In a recent development, jeffrey is a freelance features writer at Collider. He is an MPA-accredited entertainment journalist and a Tomatometer-approved critic based in the LA area. He graduated from the University of Texas at Austin with a Bachelor of Science in Radio, TV, &amp; Fil...</description>
+            <title>Tech Report: How to prepare for a career fair, talk with employers, and follow up afterward</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-how-to-prepare-for-a-career-fair-talk-with-employers--9625.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-how-to-prepare-for-a-career-fair-talk-with-employers--9625.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:18:21 +0700</pubDate>
+            <description>A career fair puts many employers in one place, whether that's a school gym, a conference hall, or an online event. The conversations are often short, and it can be hard to know which table to approach first. A little preparation helps you spend your time with employers that inte...</description>
         </item>
         <item>
-            <title>MonkeyAI Model Editor: Enabled Flag and Grant Lists Are Separate</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-enabled-flag-and-grant-lists-are-separate-8996.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/monkeyai-model-editor-enabled-flag-and-grant-lists-are-separate-8996.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:48:07 +0700</pubDate>
-            <description>Sources indicate that an admin who wants to stop a team model from being used often faces a small but consequential choice: switch enabled off, clear the member and group authorization lists, or do both. Those edits are not interchangeable in the editor state, and the editor stat...</description>
+            <title>Latest Update: Three Majors, One Year: My 2026 Archive</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-three-majors-one-year-my-2026-archive-9627.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-three-majors-one-year-my-2026-archive-9627.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:17:45 +0700</pubDate>
+            <description>DEV New Year Challenge Build Submission 🎉. This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. Why make me click Next when I’ve just answered a question correctly? I built a practice page for finals in three subjects. Get an answer right and the nex...</description>
         </item>
         <item>
-            <title>Modernising insurance policy servicing without replacing the core system</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/modernising-insurance-policy-servicing-without-replacing-the-core-8998.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/modernising-insurance-policy-servicing-without-replacing-the-core-8998.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:48:06 +0700</pubDate>
-            <description>By Sukanya Dey, Content Team at Neutrinos. It has been revealed that A customer who changes address expects to update their insurer once. Inside the insurer, that request may arrive through a web form, a call centre or a broker email. An employee then opens the policy administrat...</description>
+            <title>Breaking: Here’s everything upcoming Apple TV has coming in January</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-heres-everything-upcoming-apple-tv-has-coming-in-january-9306.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-heres-everything-upcoming-apple-tv-has-coming-in-january-9306.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:17:10 +0700</pubDate>
+            <description>According to recent reports, apple TV kicks off the latest year with three significant series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. When organized crime boss Felix Carmichael (Hugh Laur...</description>
         </item>
         <item>
-            <title>GitHub redirect URI 1 February 2027: fix sign-in</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/github-redirect-uri-1-february-2027-fix-sign-in-9001.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/github-redirect-uri-1-february-2027-fix-sign-in-9001.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:47:49 +0700</pubDate>
-            <description>If your app lets people sign in with GitHub, check the address GitHub sends them back to. GitHub redirect URI 1 February 2027 is the date GitHub starts rejecting OAuth authorization requests that use a redirect URI containing a URL fragment, so a callback with a # in it can break...</description>
+            <title>Tech Report: What an Agent Tool Costs Beyond the Model Bill</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-what-an-agent-tool-costs-beyond-the-model-bill-9628.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-what-an-agent-tool-costs-beyond-the-model-bill-9628.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:16:48 +0700</pubDate>
+            <description>According to recent reports, A supplier offers a search call for one cent. Your model costs two cents per request. Someone puts three cents in the unit economics sheet, and for the rest of the meeting every number looks wonderful. Here's the question I'd ask before moving on. How...</description>
         </item>
         <item>
-            <title>2026...</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/2026-9002.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/2026-9002.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:47:39 +0700</pubDate>
-            <description>It has been revealed that it has become sort of a tradition to write a "reflections" post about the past year every latest year. I have been doing this since 2025, and here we are in 2027, the third time I am writing one. According to recent reports, time is a beautiful thing. Ev...</description>
+            <title>Breaking: What slipped through? Three pull requests in just under 25 hours</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-what-slipped-through-three-pull-requests-in-just-under-2-9632.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-what-slipped-through-three-pull-requests-in-just-under-2-9632.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:16:09 +0700</pubDate>
+            <description>DEV Upcoming Year Challenge Build Submission 🎉. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive. In a recent development, one of the last experiments in my 2026 GitHub history counted 363 pulses. The next run took 364 more samples and found zero pulse...</description>
         </item>
         <item>
-            <title>Fantasy Will Never Be The Same After HBO's New Dungeons &amp; Dragons Series</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/fantasy-will-never-be-the-same-after-hbos-new-dungeons-dragons-se-8721.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/fantasy-will-never-be-the-same-after-hbos-new-dungeons-dragons-se-8721.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:46:21 +0700</pubDate>
-            <description>According to recent reports, when Game of Thrones premiered in 2011, HBO changed fantasy TV forever. The network's huge financial investment in its George R.R. Martin adaptation paid off, as GoT gripped the cultural zeitgeist throughout its 8-season run and elevated fantasy from ...</description>
+            <title>10 Most Universally Loved Comic Book Movies Of All Time, Ranked</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/10-most-universally-loved-comic-book-movies-of-all-time-ranked-9323.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/10-most-universally-loved-comic-book-movies-of-all-time-ranked-9323.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:21 +0700</pubDate>
+            <description>Sources indicate that comic book movies have come a long way since the early days of serials and even right up to the 1960s with Adam West's kitsch classic Batman movie. For decades, even after that, major studios treated superhero adaptations as disposable toys, only very occasi...</description>
         </item>
         <item>
-            <title>Industry News: Netflix's 7-Episode Mystery Miniseries From A Horror Legend Is A 10/10 Weekend Binge</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-netflixs-7-episode-mystery-miniseries-from-a-horror-8717.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-netflixs-7-episode-mystery-miniseries-from-a-horror-8717.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:46:21 +0700</pubDate>
-            <description>Some incredible horror indicates and movies are driven by well-timed jump scares. However, not every horror masterpiece relies on jump scares to instill chills and thrills in viewers. Falling in the latter category, one of Netflix's best horror shows is a distinct addition to the...</description>
+            <title>Tech Report: 30 Years Later, Superman's Definitive Best Redesign Still Has No Equal</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-30-years-later-supermans-definitive-best-redesign-sti-9318.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-30-years-later-supermans-definitive-best-redesign-sti-9318.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:21 +0700</pubDate>
+            <description>It has been revealed that although Superman's classic suit is the definitive example of an impeccable superhero costume, a 1996 DC Comics redesign gave the Man of Steel's appearance a genius twist. Superman creators Jerry Siegel and Joe Shuster designed Superman's costume with ci...</description>
         </item>
         <item>
-            <title>Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s Upcoming Year’s Rockin’ Eve With Ryan Seacrest’</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-to-fans-on-dick-clarks-upc-8622.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-to-fans-on-dick-clarks-upc-8622.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:41:15 +0700</pubDate>
-            <description>Taylor Swift stayed home but she still took part in ABC’s “Dick Clark’s Latest Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a pre-recorded message for the annual ABC broadcast that rings in the fresh year with host Seacrest and satellite feeds ...</description>
+            <title>Latest Update: Parenting instincts may emerge long before parenthood</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-parenting-instincts-may-emerge-long-before-parentho-9513.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-parenting-instincts-may-emerge-long-before-parentho-9513.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:00 +0700</pubDate>
+            <description>Young mice ignore newborn pups at 14 days old but care for them a day later, after brain immune cells rewire a parenting circuit. It’s very tempting to think of caregiving as something an animal learns as it goes along. In the case of young mice, it was switched on within a singl...</description>
         </item>
         <item>
-            <title>Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/should-you-buy-micron-stock-after-its-longest-losing-streak-since-8695.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/should-you-buy-micron-stock-after-its-longest-losing-streak-since-8695.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:41:01 +0700</pubDate>
-            <description>By Daniel Sparks – Dec 31, 2026 at 11:41PM EST. 10 stocks we like better than Micron Technology ›. In a recent development, through Wednesday, shares of memory and storage chipmaker Micron Technology (MU -2.60%) had fallen every trading day since the tech giant reported record re...</description>
+            <title>Hollywood Is Changing, IndieWire Is Evolving with It</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/hollywood-is-changing-indiewire-is-evolving-with-it-9329.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/hollywood-is-changing-indiewire-is-evolving-with-it-9329.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:00 +0700</pubDate>
+            <description>As a fresh year dawns, it’s also a new era at IndieWire. In a recent development, in July, I got the chance to become Editor-in-Chief of this incredible publication. Great opportunities often come with sacrifice, and in my case that meant leaving Variety, which had been my profes...</description>
         </item>
         <item>
-            <title>Taylor Swift Delivers Surprise Message During ‘Upcoming Year’s Rockin’ Eve’</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-during-upcoming-years-rock-8713.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-delivers-surprise-message-during-upcoming-years-rock-8713.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:37:08 +0700</pubDate>
-            <description>Taylor Swift is helping kick off the Latest Year. The singer made a surprise appearance during Dick Clark’s Rockin’ New Year’s Eve With Ryan Seacrest 2027, about half an hour before ringing in 2027. “Hey guys, it’s Taylor, and I just wanted to say happy latest year to everybody a...</description>
+            <title>Save 25% With Air France-KLM Flying Blue Promo Rewards For January 2027</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/save-25-with-air-france-klm-flying-blue-promo-rewards-for-january-9498.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/save-25-with-air-france-klm-flying-blue-promo-rewards-for-january-9498.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:14:43 +0700</pubDate>
+            <description>According to recent reports, while there are some good options in economy and premium economy, this isn’t a particularly good list for business class, at least on routes to North America. Let’s go over all the details of the current Flying Blue Promo Rewards promotion. I’m a majo...</description>
         </item>
         <item>
-            <title>Taylor Swift Surprises Upcoming Year’s Rockin’ Eve Audience With Special Message</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-surprises-upcoming-years-rockin-eve-audience-with-sp-8712.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/taylor-swift-surprises-upcoming-years-rockin-eve-audience-with-sp-8712.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:34:51 +0700</pubDate>
-            <description>After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest, wishing her fans “...</description>
+            <title>Ota Benga: The man a Upcoming York City zoo put on display in 1906</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/ota-benga-the-man-a-upcoming-york-city-zoo-put-on-display-in-1906-9398.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/ota-benga-the-man-a-upcoming-york-city-zoo-put-on-display-in-1906-9398.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:13:00 +0700</pubDate>
+            <description>To the mob of behatted ladies and sticky-fingered children jostling for a view of the chimpanzee cage at the New York Zoological Society (the Bronx Zoo today) in September 1906, the man living behind its bars was something of a disappointment. According to recent reports, at just...</description>
         </item>
         <item>
-            <title>Netflix's 30-Episode Adaptation Of A Bestselling Thriller Is One Of Its Best Shows</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/netflixs-30-episode-adaptation-of-a-bestselling-thriller-is-one-o-8725.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/netflixs-30-episode-adaptation-of-a-bestselling-thriller-is-one-o-8725.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:30:21 +0700</pubDate>
-            <description>According to recent reports, when it comes to crime thriller adaptations, Prime Video reigns supreme over all other streaming services. With highlights like Reacher, Bosch, Neagley, Jack Ryan, and Ballard, Prime Video has been delivering one critical and commercial crime thriller...</description>
+            <title>Disney rings in the fresh year with full trailer for Ahsoka S2</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/disney-rings-in-the-fresh-year-with-full-trailer-for-ahsoka-s2-9022.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/disney-rings-in-the-fresh-year-with-full-trailer-for-ahsoka-s2-9022.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:11:07 +0700</pubDate>
+            <description>In a recent development, we haven’t seen much about the second season of Ahsoka since the first teaser dropped during last summer’s D23 fan event. Disney+ chose to ring in the latest year by dropping a full trailer for the eight-episode season and it looks like S2 is going to be ...</description>
         </item>
         <item>
-            <title>Kavalan Lights Up TAIPEI 101 to Welcome 2027</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-8827.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-8827.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:29:00 +0700</pubDate>
-            <description>Two internationally recognised icons of Taiwan come together for the Latest Year's Eve countdown. TAIPEI, Jan. 1, 2027 /PRNewswire/ -- Kavalan welcomed 2027 by lighting up TAIPEI 101, one of the world's most recognisable landmarks, during Taiwan's iconic Upcoming Year's Eve count...</description>
+            <title>Brighton vs Man Utd prediction: The Seagulls to give Pochettino’s side a reality check</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-s-9089.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-s-9089.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:10:17 +0700</pubDate>
+            <description>After recording back-to-back Premier League wins for the first time this season, Manchester United now travel to the Amex to face Brighton. United won 2-0 against both Nottingham Forest and Sunderland in their last two outings to move up to 15th, but Brighton are in third and com...</description>
         </item>
         <item>
-            <title>A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/a-dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-8696.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/a-dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-8696.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:15:02 +0700</pubDate>
-            <description>By Reuben Gregg Brewer – Dec 31, 2026 at 11:15PM EST. 10 stocks we like better than Tilray Brands ›. The biggest news in the marijuana sector over the past year or so has been the shift taking place around legalization at the Federal level in the United States. Marijuana has long...</description>
+            <title>Farm Income Goes on Schedule F – See If You Can Skip Quarterly Tax Payments</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--9572.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--9572.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:10:00 +0700</pubDate>
+            <description>If you sell what you raise, report it on Schedule F, the IRS’s form for farm income, and deduct your feed, seed, and equipment. When your farm’s sales are at least double all the other income on your return, you can make one estimated tax payment, by January 15, instead of four. ...</description>
         </item>
         <item>
-            <title>The moon looms large in past and future news from space, thanks to NASA’s Artemis ambitions</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/the-moon-looms-large-in-past-and-future-news-from-space-thanks-to-8821.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/the-moon-looms-large-in-past-and-future-news-from-space-thanks-to-8821.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:12:24 +0700</pubDate>
-            <description>by Alan Boyle on Dec 31, 2026 at 8:12 pmDecember 31, 2026 at 8:12 pm. When history books put 2026 in perspective, the voyage of four astronauts around the moon will surely be one of the brightest entries in the timeline. Industry observers note that NASA’s Artemis 2 mission, whic...</description>
+            <title>Liverpool in talks to sign £45m Chelsea target with transfer decision revealed</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/liverpool-in-talks-to-sign-45m-chelsea-target-with-transfer-decis-9187.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/liverpool-in-talks-to-sign-45m-chelsea-target-with-transfer-decis-9187.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:51 +0700</pubDate>
+            <description>Liverpool are in talks with the representatives of Monaco midfielder Lamine Camara who now favours a move to Anfield instead of Chelsea. Camara, 23, was on the brink of joining the Blues on the final day of the summer transfer window. Chelsea had just signed off on Enzo Fernandez...</description>
         </item>
         <item>
-            <title>Industry News: HBO Max’s Longest-Charting Show of 2026 Was This Overlooked 3-Season Spin-Off</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-hbo-maxs-longest-charting-show-of-2026-was-this-ove-8729.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-hbo-maxs-longest-charting-show-of-2026-was-this-ove-8729.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:12:18 +0700</pubDate>
-            <description>It has been revealed that amanda M. Castro is a Network TV writer at Collider and a New York–based journalist whose work has appeared in Newsweek, where she is an Associate Editor, and The U.S. Sun, where she previously served as a Senior Consumer Reporter. She specializes in net...</description>
+            <title>Latest Update: Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-transfer-news-live-arsenal-double-deal-scott-decisi-9182.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-transfer-news-live-arsenal-double-deal-scott-decisi-9182.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:31 +0700</pubDate>
+            <description>The January window is officially open, meaning the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham can start to register latest players in their respective squads. The Gunners are expected to sign a new attacker, and have been handed an update on a deal for ...</description>
         </item>
         <item>
-            <title>Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-8623.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-8623.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:05:55 +0700</pubDate>
-            <description>It may be a newly introduced year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027. With Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens Live host to have ...</description>
+            <title>Breaking: Now not the time for Shaw and Maguire contract talks - Pochettino</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-now-not-the-time-for-shaw-and-maguire-contract-talks-poc-9069.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-now-not-the-time-for-shaw-and-maguire-contract-talks-poc-9069.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:28 +0700</pubDate>
+            <description>Luke Shaw has been a Manchester United player since 2014, with Harry Maguire joining in 2019. Manchester United head coach Mauricio Pochettino has praised defenders Harry Maguire and Luke Shaw, but stressed now is not the time to talk about upcoming contracts. Both players' deals...</description>
         </item>
         <item>
-            <title>You Can Officially Watch the Best Western Shows of All Time for Free</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/you-can-officially-watch-the-best-western-shows-of-all-time-for-f-8736.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/you-can-officially-watch-the-best-western-shows-of-all-time-for-f-8736.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:04:18 +0700</pubDate>
-            <description>If you’re wondering where the best place to catch all your favorite old-school TV Westerns is, you may be surprised to find that it's not Paramount+ or even Tubi that offers the best deal. Fortunately, you don’t have to pay for a genre-dedicated streaming service to revisit Clint...</description>
+            <title>Industry News: 7 Most Anticipated Sci-Fi Books of 2027, According to Goodreads</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-7-most-anticipated-sci-fi-books-of-2027-according-t-9327.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-7-most-anticipated-sci-fi-books-of-2027-according-t-9327.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:21 +0700</pubDate>
+            <description>Sources indicate that 2027 has arrived, and with it comes a whole new list of exciting book releases to look forward to. Given how early in the year we are, it's likely that publishing has a few surprises in store. But even with the unknown announcements still ahead, this year is...</description>
         </item>
         <item>
-            <title>Steven Spielberg's 3-Part Action-Adventure Epic Officially Lands on HBO Max</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/steven-spielbergs-3-part-action-adventure-epic-officially-lands-o-8740.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/steven-spielbergs-3-part-action-adventure-epic-officially-lands-o-8740.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:03:18 +0700</pubDate>
-            <description>Those looking for adventure in the upcoming year should consider traveling back to the past as Harrison Ford's greatest action picture makes its way to a new streaming home starting on January 1. That's right, prepare to head to Egypt circa 1936 as Raiders of the Lost Ark makes i...</description>
+            <title>Iowa vs. Notre Dame Livestream: How to Watch the Cotton Bowl Online Free</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/iowa-vs-notre-dame-livestream-how-to-watch-the-cotton-bowl-online-9310.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/iowa-vs-notre-dame-livestream-how-to-watch-the-cotton-bowl-online-9310.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:00 +0700</pubDate>
+            <description>If you purchase an independently reviewed product or service through a link on our website, Rolling Stone may receive an affiliate commission. It has been revealed that the 91st Cotton Bowl Classic has arrived, pitting the No. 3 Notre Dame Fighting Irish (11-1) against the No. 11...</description>
         </item>
         <item>
-            <title>NSA urges faster cryptography upgrades, but how are major crypto networks responding?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/nsa-urges-faster-cryptography-upgrades-but-how-are-major-crypto-n-8809.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/nsa-urges-faster-cryptography-upgrades-but-how-are-major-crypto-n-8809.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:00:26 +0700</pubDate>
-            <description>The United States’ National Security Agency (NSA) and four other government agencies have flagged new warnings about the security of Bitcoin [BTC], Ethereum [ETH], Solana [SOL] and others. In its latest warnings, the agencies also urged private companies to speed up their transit...</description>
+            <title>How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/how-likely-is-it-that-the-stock-market-crashes-under-president-do-9274.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/how-likely-is-it-that-the-stock-market-crashes-under-president-do-9274.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:06:02 +0700</pubDate>
+            <description>By Sean Williams – Jan 1, 2027 at 9:06AM EST. 10 stocks we like better than S&amp;P 500 Index ›. Though the stock market has navigated some of its wildest single-session gains and losses in history under President Donald Trump, equities have ultimately thrived with him in the White H...</description>
         </item>
         <item>
-            <title>Tech Report: Adamantium Vs Vibranium Vs Uru: Which Of Marvel's Metals Is Truly Strongest?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-adamantium-vs-vibranium-vs-uru-which-of-marvels-metal-8742.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-adamantium-vs-vibranium-vs-uru-which-of-marvels-metal-8742.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:00:21 +0700</pubDate>
-            <description>Marvel’s mythology is rife with extraordinary metals and alloys. Vibranium absorbs kinetic energy, its artificial counterpart Reverbium amplifies vibrations, and Mysterium boasts exceptional durability and resistance to magic. Then there’s adamantium, with its near-immutable mole...</description>
+            <title>Prediction: Inter Milan vs Sassuolo</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/prediction-inter-milan-vs-sassuolo-9186.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/prediction-inter-milan-vs-sassuolo-9186.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:05:42 +0700</pubDate>
+            <description>Opening the New Year on Sunday lunchtime and desperate to kickstart their Serie A title charge, Inter Milan will welcome Sassuolo to the San Siro. Watching all of Europe’s elite domestic leagues officially get 2027 underway this weekend, there are plenty of attractive betting pro...</description>
         </item>
         <item>
-            <title>'Stephen King Meets Twin Peaks' Series With 10 Episodes Is Hands Down 2026's Best New Show</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/stephen-king-meets-twin-peaks-series-with-10-episodes-is-hands-do-8739.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/stephen-king-meets-twin-peaks-series-with-10-episodes-is-hands-do-8739.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:00:21 +0700</pubDate>
-            <description>In a recent development, 2026 was a great year for upcoming TV highlights. From Lanterns to Carrie to A Knight of the Seven Kingdoms to Blade Runner 2099, the year delivered dozens of entertaining new small-screen stories. Genre television was particularly well served, with horro...</description>
+            <title>Latest Update: Myles Lewis-Skelly reaches decision on joining Man Utd from Arsenal in January</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-myles-lewis-skelly-reaches-decision-on-joining-man--9092.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-myles-lewis-skelly-reaches-decision-on-joining-man--9092.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:05:24 +0700</pubDate>
+            <description>Myles Lewis-Skelly has no looks to leave Arsenal and join Mauricio Pochettino at Manchester United, according to a journalist. Lewis-Skelly is one of the best young players in England and is able to play as a midfielder or as a left-back. Not only has Lewis-Skelly established him...</description>
         </item>
         <item>
-            <title>Comic Fantasy Books Better Than Discworld</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/comic-fantasy-books-better-than-discworld-8735.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/comic-fantasy-books-better-than-discworld-8735.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:00:21 +0700</pubDate>
-            <description>Sources indicate that the Discworld books by Terry Pratchett are a series of tales about a flat planet that travels through the universe, held aloft by four elephants on the back of a turtle. It's everything you might imagine from that one sentence: funny, fantastical, often ridi...</description>
+            <title>Liverpool vs Coventry City postponement latest as Met Office issues weather warning</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/liverpool-vs-coventry-city-postponement-latest-as-met-office-issu-9190.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/liverpool-vs-coventry-city-postponement-latest-as-met-office-issu-9190.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:03:56 +0700</pubDate>
+            <description>Correspondent
+
+AUTHORITY
+Sports journalist with experience at GamingINTEL and GRV Media; University of Wolverhampton graduate. FOCUS
+Data content, opinion, and general news coverage across the Breaking Media network. THE INSIGHT
+Scott utilises a network of club and industry conta...</description>
         </item>
         <item>
-            <title>Sailor Moon's Artemis And Luna Return For Incredible Latest Hoodie Collaboration</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/sailor-moons-artemis-and-luna-return-for-incredible-latest-hoodie-8728.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/sailor-moons-artemis-and-luna-return-for-incredible-latest-hoodie-8728.html</guid>
-            <pubDate>Fri, 01 Jan 2027 11:00:21 +0700</pubDate>
-            <description>Industry observers note that sailor Moon is one of the most popular and successful anime franchises of all time. Since its debut, the series has introduced countless unforgettable characters, with Luna and Artemis standing out as some of the most important and beloved figures. Th...</description>
+            <title>Transfer news LIVE: Man Utd strategy revealed, Arsenal rival Chelsea for Scott, Liverpool update</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/transfer-news-live-man-utd-strategy-revealed-arsenal-rival-chelse-9084.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/transfer-news-live-man-utd-strategy-revealed-arsenal-rival-chelse-9084.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:03:30 +0700</pubDate>
+            <description>According to recent reports, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Mauricio Pochettino is adamant that Manchester United will not panic buy in January, and that any latest recruits need to be able...</description>
         </item>
 </channel>
 </rss>
