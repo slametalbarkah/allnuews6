@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?</title>
+    <meta name="description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. According to recent reports, weekly. Free. One click to leave. 7 Day Fr">
+    <meta name="keywords" content="ruby, rails, should, switch, yjit, zjit">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnuews6/artikel/ruby-410-on-rails-should-you-switch-from-yjit-to-zjit-10341.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?">
+    <meta property="og:description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. According to recent reports, weekly. Free. One click to leave. 7 Day Fr">
+    <meta property="og:image" content="https://uploads.sitepoint.com/wp-content/uploads/medium_rails_jit_latency_comparison_881e275823.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnuews6/artikel/ruby-410-on-rails-should-you-switch-from-yjit-to-zjit-10341.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T06:10:02+07:00">
+    <meta name="pubdate" content="2027-01-01T22:12:59+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?", "image": ["https://uploads.sitepoint.com/wp-content/uploads/medium_rails_jit_latency_comparison_881e275823.jpg"], "datePublished": "2027-01-01T22:12:59+07:00", "dateModified": "2027-01-02T06:10:02+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnuews6/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnuews6/artikel/ruby-410-on-rails-should-you-switch-from-yjit-to-zjit-10341.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnuews6/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnuews6/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?", "item": "https://slametalbarkah.github.io/allnuews6/artikel/ruby-410-on-rails-should-you-switch-from-yjit-to-zjit-10341.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT??", "acceptedAnswer": {"@type": "Answer", "text": "Stay up to date with AI tools, model releases, and developer workflows that matter."}}, {"@type": "Question", "name": "What are the key details about Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT??", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, weekly. Free. One click to leave."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2027-01-01T22:12:59+07:00">
+    <meta property="article:modified_time" content="2027-01-02T06:10:02+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?">
+    <meta name="twitter:description" content="Stay up to date with AI tools, model releases, and developer workflows that matter. According to recent reports, weekly. Free. One click to leave. 7 Day Fr">
+    <meta name="twitter:image" content="https://uploads.sitepoint.com/wp-content/uploads/medium_rails_jit_latency_comparison_881e275823.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?</h1>
+        <div class="meta-line">🌐 Source: <strong>Sitepoint</strong> &bull; 📅 <time datetime="2027-01-01T22:12:59+07:00">01 Jan 2027, 22:12 (7 hours ago)</time> &bull; ⏱️ 3 min read (682 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?%20https://slametalbarkah.github.io/allnuews6/artikel/ruby-410-on-rails-should-you-switch-from-yjit-to-zjit-10341.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?&url=https://slametalbarkah.github.io/allnuews6/artikel/ruby-410-on-rails-should-you-switch-from-yjit-to-zjit-10341.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Stay up to date with AI tools, model releases, and developer workflows that matter.</li><li style='margin-bottom:6px;'>According to recent reports, weekly.</li><li style='margin-bottom:6px;'>In a recent development, imagine reviewing a pull request that bumps Ruby, updates a dozen gems and switches your Rails app to ZJIT.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-10341"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-10341"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-10341"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Ruby 4.1.0 on Rails: Should You Switch From YJIT to ZJIT?" loading="lazy" src="https://uploads.sitepoint.com/wp-content/uploads/medium_rails_jit_latency_comparison_881e275823.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-10341">Stay up to date with AI tools, model releases, and developer workflows that matter.</p>
+<p>According to recent reports, weekly. Free. One click to leave.</p>
+<p>7 Day Free Trial. Cancel Anytime.</p>
+<p>In a recent development, imagine reviewing a pull request that bumps Ruby, updates a dozen gems and switches your Rails app to ZJIT. The first deploy is slower. Which change do you roll back?</p>
+<p>Industry observers note that split that pull request. Take Ruby 4.1.0 through staging with your existing compiler first. Then give ZJIT a turn on the same build. On a small Rails endpoint tested for this article, ZJIT processed about 2.7% more requests per second. The difference in warm p95 latency was one microsecond. Keep reading before you put either number in a ticket.</p>
+<p>The December 25 release notes put ZJIT in production-ready territory. Ruby 4.1 can inline small methods and the blocks passed to them. Think of an each loop whose block adds a price to a running total. The compiler can turn the whole thing into a loop without a call on each iteration.</p>
+<p>Sources indicate that on December 22, ZJIT led YJIT in 30 of 49 rubybench cases after excluding microbenchmarks. On the 16 cases closest to applications, ZJIT was about 3% slower on average. Counting wins gives a tiny win as much weight as a huge one. Restricting the sample changes the question again.</p>
+<p>It has been revealed that nithin Bekal’s release review, which prompted a busy Hacker News discussion, highlights a reason to stick with YJIT. It warms up faster. That matters if workers restart throughout the day.</p>
+<p id="sec-mid-10341">The best control in Shopify’s paired storefront test was running ZJIT against itself. One side was still 0.36% slower on average. The gap between ZJIT and YJIT on roughly 1.71 million paired requests was 0.49%, also favoring the other side. That’s a good reason to treat the two as close on that workload. Shopify used a development build. The run below uses the released tarball.</p>
+<p>In a recent development, the controller groups 200 fictional order lines into five product totals. Every request goes through the Rails application in memory. It has to return HTTP 200 and exactly [3940,3980,4020,4060,4100]. A fast error page gets you disqualified.</p>
+<p>It has been revealed that each process handled one startup request, 1,500 warmups and 5,000 timed requests. The p95 is the 4,750th fastest timed request in a run. Across runs, those p95s ranged from 82 to 88 µs for YJIT and 82 to 87 µs for ZJIT. Even startup had a surprise. YJIT recorded both the quickest and slowest first responses, 241 and 351 ms.</p>
+<p>Recent findings suggest that this was one Apple M4 with 24 GiB of unified memory on macOS 15.4.1, Rails 8.1.4.1 and Ruby 4.1.0 built with Rust 1.94.0, --enable-yjit --enable-zjit --disable-dtrace. Each process had one serial request stream, no database, no sockets and eager loading off. The startup clock excludes launching the interpreter. The RSS sample comes from macOS ps after the loop and misses any earlier peak.</p>
+<p>Sources indicate that save this as bench.rb in an empty directory with the matching Railties and Action Pack gems installed. The synthetic app has a throwaway secret and accepts mock hosts. Keep it offline. Both compilers start from the command line and the script checks which one is active.</p>
+<p>It has been revealed that the order alternates which compiler goes first in each pair. Run the same compiler on both sides next to estimate how much your machine varies. Change the controller to match an expensive route before you spend time tuning flags.</p>
+<p>It has been revealed that for a long-lived, CPU-bound service, a repeatable throughput win outside the control runs’ variation could pay for the switch. For a fleet that scales up to absorb a short rush, check how many requests miss their deadline before the new workers settle down. Those are the requests a warm benchmark throws away.</p>
+<p>It has been revealed that matt is the co-founder of SitePoint, 99designs and Flippa. He lives in Vancouver, Canada.</p>
+<p id="sec-end-10341">7 Day Free Trial. Cancel Anytime.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="ruby-41-changes-8546.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Ruby 4.1 changes</a></li><li><a href="industry-news-ruby-410-addresses-the-rampocalypse-7276.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Ruby 4.1.0 addresses the RAMpocalypse</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.sitepoint.com/ruby-4-1-yjit-vs-zjit-rails/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="lbjs-teal-presidential-toilet-is-the-color-of-2027-10084.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #10084. LBJ’s teal presidential toilet is the color of 2027</a></div>
+        <div><a href="7-ai-prompts-to-find-javascript-performance-bottlenecks-10342.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #10342. 7 AI Prompts to Find JavaScript Performance Bottlenecks &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="some-twitch-streamers-are-running-247-broadcasts-of-archive-conte-10257.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10257. Some Twitch streamers are running 24/7 broadcasts of archive content. But should they?
+        </a>
+        
+        <a href="tech-report-a-couple-filled-two-duffel-bags-with-airport-lounge-f-10188.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10188. Tech Report: A Couple Filled Two Duffel Bags With Airport Lounge Food — 4 Etiquette Rules That Should Go Without Saying
+        </a>
+        
+        <a href="2027-is-a-tipping-point-how-builders-should-triage-problem-deals-10161.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10161. 2027 is a tipping point: how builders should triage problem deals
+        </a>
+        
+        <a href="this-is-how-often-you-should-resistance-train-to-improve-muscle-d-10103.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10103. This Is How Often You Should Resistance Train to Improve Muscle During Perimenopause
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="how-to-record-user-consent-preferences-in-saas-settings-permissio-10322.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10322. How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained</a></li><li style="margin-bottom:5px;"><a href="save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplica-10323.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10323. Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist</a></li><li style="margin-bottom:5px;"><a href="7-settings-your-composeyaml-is-missing-on-a-home-server-10325.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10325. 7 settings your compose.yaml is missing on a home server</a></li><li style="margin-bottom:5px;"><a href="the-post-was-published-nobody-was-ever-shown-it-10329.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10329. The post was published. Nobody was ever shown it.</a></li><li style="margin-bottom:5px;"><a href="2026-was-the-year-i-stopped-trusting-the-summary-10331.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10331. 2026 Was the Year I Stopped Trusting the Summary</a></li><li style="margin-bottom:5px;"><a href="breaking-a-32-gb-vps-is-not-a-substitute-for-a-radeon-780m-check--10334.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10334. Breaking: A 32 GB VPS Is Not a Substitute for a Radeon 780M — Check for /dev/dri Before You Pay $50</a></li><li style="margin-bottom:5px;"><a href="breaking-when-the-plate-is-a-bowl-auditing-ai-portion-estimates-f-10335.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10335. Breaking: When the plate is a bowl: auditing AI portion estimates for rice, noodles and shared dishes</a></li><li style="margin-bottom:5px;"><a href="latest-update-my-2026-recap-became-an-open-repository-10336.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10336. Latest Update: My 2026 recap became an open repository</a></li><li style="margin-bottom:5px;"><a href="ahsoka-season-2-is-repairing-season-1s-biggest-rebels-complaint-9944.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9944. Ahsoka Season 2 Is Repairing Season 1’s Biggest Rebels Complaint</a></li><li style="margin-bottom:5px;"><a href="nfl-news-live-updates-christian-mccaffrey-ceedee-lamb-not-expecte-9895.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9895. NFL news, live updates: Christian McCaffrey, CeeDee Lamb not expected to play Week 17; Jahmyr Gibbs sits out with ankle injury; Falcons release DE James Pearce Jr.</a></li><li style="margin-bottom:5px;"><a href="industry-news-fresh-695-pokmon-statue-officially-confirmed-for-20-9958.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9958. Industry News: Fresh $695 Pokémon Statue Officially Confirmed For 2027</a></li><li style="margin-bottom:5px;"><a href="groundbreaking-176-episode-space-opera-with-bsg-vibes-has-aged-li-9955.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9955. Groundbreaking 176-Episode Space Opera With BSG Vibes Has Aged Like Fine Wine</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

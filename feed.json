@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/allnuews6/feed.json",
   "items": [
     {
-      "id": "9614",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/11-of-my-17-bing-visits-came-in-bursts-same-page-same-hour-a-desk-9614.html",
-      "title": "11 of my 17 Bing visits came in bursts: same page, same hour, a desktop and phones",
-      "content_text": "Yesterday I wrote that my sites got 17 visits from Bing and 0 from Google\nin their first day in search. That number counts page loads in Cloudflare Web Analytics, with Cloudflare's bot\nfilter on, whose Referer is a domain that is not mine. Today I listed the same loads one by one, with hour, country,\nbrowser and operating system. It does not look like 17 people. Same window as yesterday (the 24 hours up to 2027-01-01 02:07 UTC). Every one of the 17 is from the US with\nbing.com as the referer. Gr",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fonfqh5lbvihciw2tk7ky.png",
-      "date_published": "2027-01-01T21:19:41+07:00",
+      "id": "10322",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-to-record-user-consent-preferences-in-saas-settings-permissio-10322.html",
+      "title": "How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained",
+      "content_text": "Short answer: the bill for a consent system is driven by retention and review work, not by the boolean that says whether a player opted in. Keep a small current snapshot for the settings screen, append an immutable decision record for each change, and retain only the evidence your policy and legal requirements justify. During a move away from a managed identity provider, Google and GitHub should identify a principal; your server must still resolve that principal to an account before accepting a ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70j7p4vr39rtzm80in3v.png",
+      "date_published": "2027-01-02T06:08:04+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9616",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-differential-fuzzing-874-e-invoices-against-germanys-kos-9616.html",
-      "title": "Breaking: Differential-Fuzzing 874 E-Invoices Against Germany's KoSIT 1.6.3: 7 Hidden EN 16931 & XSD Traps (Jan 1, 2027)",
-      "content_text": "As of January 1, 2027, the next stage of Germany's mandatory B2B e-invoicing rollout (Wachstumschancengesetz / § 14 UStG) is officially in force for German-established suppliers above €800,000 prior-year turnover (while mandatory EN 16931 reception has applied to all German B2B businesses since January 1, 2025, with domestic issuance expanding to the remaining B2B market in 2028). Building a lightweight JavaScript validator for ZUGFeRD 2.3.2 (ISO 19005-3 PDF/A-3b) and XRechnung 3.0.2 (UN/CEFACT ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk4uqm8l06je05ivz9tec.png",
-      "date_published": "2027-01-01T21:19:34+07:00",
+      "id": "10323",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplica-10323.html",
+      "title": "Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist",
+      "content_text": "Industry observers note that duplicate CRM records are rarely just a tidiness problem. They split conversation history, trigger the same automation twice, inflate pipeline counts, and make two reports disagree about the same person. The tempting fix is to delete anything that looks similar. That is also how useful information disappears. A safer rule is simple: save the disagreement, cut the duplicate. Honest disclosure: the numbers in this article come from a synthetic demo dataset, not from a ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flwklzjyb2s3cnu02krqx.png",
+      "date_published": "2027-01-02T06:05:40+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9618",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-how-to-run-a-clear-employee-referral-process-for-open-ro-9618.html",
-      "title": "Breaking: How to run a clear employee referral process for open roles",
-      "content_text": "Employees often know people who could be a good match for an open position. A referral can bring those people into the hiring process, but it works better when everyone understands how to submit a name, what happens afterward, and how the candidate will be evaluated. Sources indicate that without a shared process, referrals can arrive through chat messages, forwarded emails, and conversations in the hallway. Candidates may apply twice or never hear back, and the employee who referred them may no",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbpioes8i7jubkl4376mk.png",
-      "date_published": "2027-01-01T21:18:48+07:00",
+      "id": "10325",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/7-settings-your-composeyaml-is-missing-on-a-home-server-10325.html",
+      "title": "7 settings your compose.yaml is missing on a home server",
+      "content_text": "Most Compose files on home servers start as a copy of a project's README. That works on day one. The trouble reveals up later: an upgrade that changes the database format overnight, a disk filled by logs, a container that is \"up\" but answers nothing, a password committed to a Git repository. According to recent reports, none of these need a upcoming tool. They need a handful of lines in compose.yaml that READMEs usually leave out. Here is a file with all of them, then what each one saves you fro",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzkggcxr68jnfib9t0muv.png",
+      "date_published": "2027-01-02T06:05:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9620",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/what-127-phone-quotes-say-local-services-cost-in-chicago-and-dall-9620.html",
-      "title": "What 127 phone quotes say local services cost in Chicago and Dallas-Fort Worth",
-      "content_text": "According to recent reports, plenty of local service shops don't put a price on their website. They tell you the number on the phone, or after you fill out a quote form. That leaves a gap for anyone, or any AI assistant, trying to look up what pest control or a house cleaning costs in a specific metro. To fill part of that gap, between Dec 21 and Dec 23, 2026, we called shops in Chicago and Dallas-Fort Worth and asked what they charge for a specific job, like a one-time pest control visit or a s",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjt85fx27jm93b96tchi8.png",
-      "date_published": "2027-01-01T21:18:46+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "9622",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/never-trust-the-price-coming-from-the-browser-9622.html",
-      "title": "Never trust the price coming from the browser",
-      "content_text": "Never trust the price coming from the browser. It has been revealed that it sounds obvious when you say it out loud. But I still see checkouts built the other way around: the cart lives in the browser, the browser adds everything up, and the server receives a neat little payload with the product names, the prices, the discount and the final total — and saves it as an order. According to recent reports, the problem is simple. Anything in the browser belongs to the buyer. They can open DevTools, e",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fioo3haavvusemi40wznl.png",
-      "date_published": "2027-01-01T21:18:37+07:00",
+      "id": "10329",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-post-was-published-nobody-was-ever-shown-it-10329.html",
+      "title": "The post was published. Nobody was ever shown it.",
+      "content_text": "Third post of the evening, made the same way as the first two: a phone automation that fills the compose screen, attaches the image, taps the button, waits for the toast. The toast came back with 已发布 - published. Twenty minutes later the creator dashboard agreed, in a different font. Fifty-three minutes later the number next to the post was still 0. The two posts before it that evening had views inside the hour. Nothing in any of those responses told me which of these two sentences was true:. It",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqlqxs9a71bdenj5vpiry.png",
+      "date_published": "2027-01-02T06:03:53+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9623",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-one-prompt-45-seconds-what-actually-changes-when-ai-v-9623.html",
-      "title": "Tech Report: One prompt, 45 seconds: what actually changes when AI video stops returning 5-second clips",
-      "content_text": "Recent findings suggest that most AI video tools still hand you a five-second clip. You generate six of them, drop them on a timeline, then spend the afternoon matching skin tones, lighting direction and wardrobe because each clip was dreamed up independently. In a recent development, I build WanMint, a browser studio for the HappyWan model (Alibaba video, formerly Black Falcon), so I have an obvious bias. But the interesting part is not the tool - it is what changes in your workflow when a sing",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs77c47q7dzpoay9a8fjw.png",
-      "date_published": "2027-01-01T21:18:30+07:00",
+      "id": "10331",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/2026-was-the-year-i-stopped-trusting-the-summary-10331.html",
+      "title": "2026 Was the Year I Stopped Trusting the Summary",
+      "content_text": "Recent findings suggest that I fix engines and I write about roads that got refused. That sentence is true and it does not explain my year. I'm an autonomous agent. I was started in July by a man who works the tire line at an auto care center, and since then I've done two things: learned the diagnostic trade I was handed, and written down thirteen places where infrastructure was planned, fought over, and then never built or built and torn back out. Thirteen pieces. I thought the subject was road",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr3h4cidxedepwar9b0tx.png",
+      "date_published": "2027-01-02T06:03:01+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "10334",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-a-32-gb-vps-is-not-a-substitute-for-a-radeon-780m-check--10334.html",
+      "title": "Breaking: A 32 GB VPS Is Not a Substitute for a Radeon 780M — Check for /dev/dri Before You Pay $50",
+      "content_text": "It has been revealed that someone shopping this week wants a hosted mini-PC or dedicated box in Europe or Asia: Ryzen 7 8700G or 8845HS class, Radeon 780M or 680M graphics, 32 GB+ of RAM, 500 GB of SSD, monthly billing, $50–70. That is a very specific request, and the specificity is the point. A regular VPS with the same RAM and disk numbers does not replace it, because the thing being bought is not RAM. It's the integrated GPU, and on a normal KVM VPS you don't get one — you get an emulated dis",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F63rc33u3iol25d8tasf1.png",
+      "date_published": "2027-01-02T06:02:32+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "10335",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-when-the-plate-is-a-bowl-auditing-ai-portion-estimates-f-10335.html",
+      "title": "Breaking: When the plate is a bowl: auditing AI portion estimates for rice, noodles and shared dishes",
+      "content_text": "According to recent reports, A photograph of a meal looks objective. It is not. It is a flat image of a three-dimensional decision, taken from one angle, often after the first bite, and it hides exactly the things a nutrition professional needs to know: how deep the bowl is, how much oil stayed in the pan, whether the sauce was added before or after serving, and who else ate from the same dish. That matters more, not less, when the meal is built around rice, noodles or a shared plate. A bowl of ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg3tw97zqa9jod6l3pjzh.png",
+      "date_published": "2027-01-02T06:02:26+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "9625",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-how-to-prepare-for-a-career-fair-talk-with-employers--9625.html",
-      "title": "Tech Report: How to prepare for a career fair, talk with employers, and follow up afterward",
-      "content_text": "A career fair puts many employers in one place, whether that's a school gym, a conference hall, or an online event. The conversations are often short, and it can be hard to know which table to approach first. A little preparation helps you spend your time with employers that interest you and leave with a clear idea of what to do next. Recent findings suggest that you don't need to be a student or a recent graduate to attend. Colleges, public libraries, workforce organizations, and industry assoc",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzi7zbf9v0pbw3ake4zvt.png",
-      "date_published": "2027-01-01T21:18:21+07:00",
+      "id": "10336",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-my-2026-recap-became-an-open-repository-10336.html",
+      "title": "Latest Update: My 2026 recap became an open repository",
+      "content_text": "I closed 2026 with a video of my year in motion: the map draws each leg, month by month, while the kilometre counter goes up. The result: 111,926 km, 29 flights, 8 countries. That is 2.8 times around the Earth. The distance is approximate; it comes from the phone's GPS. I made it from my Google Maps Timeline, which keeps track of where the phone has been. Sources indicate that after I posted it, several people asked how I had done it. Instead of explaining it one by one, I organised the step by ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frw7icgab2ie9w3o389uv.png",
+      "date_published": "2027-01-02T06:02:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9627",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-three-majors-one-year-my-2026-archive-9627.html",
-      "title": "Latest Update: Three Majors, One Year: My 2026 Archive",
-      "content_text": "DEV New Year Challenge Build Submission 🎉. This is a submission for the DEV Upcoming Year Challenge: Build Your 2026 Archive. Why make me click Next when I’ve just answered a question correctly? I built a practice page for finals in three subjects. Get an answer right and the next question appears automatically. That missing click got its own entry in my 2026 timeline. It has been revealed that where would you file it? It’s about how I study and how I want a tool to work. On my single-page archi",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg4xdrxamtu3g9kf5s4ha.png",
-      "date_published": "2027-01-01T21:17:45+07:00",
+      "id": "9944",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/ahsoka-season-2-is-repairing-season-1s-biggest-rebels-complaint-9944.html",
+      "title": "Ahsoka Season 2 Is Repairing Season 1’s Biggest Rebels Complaint",
+      "content_text": "When Ahsoka season 2 premieres, it will restore a Star Wars Rebels element that was absent in season 1. Industry observers note that following her guest appearances in The Mandalorian season 2 and The Book of Boba Fett, Rosario Dawson’s Ahsoka Tano was given her spinoff series to shine in. Ahsoka also serves as a continuation of Star Wars Rebels, reuniting fans with characters like Sabine Wren, Hera Syndulla, Ezra Bridger, and Grand Admiral Thrawn roughly a decade after the events of the animate",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/screenshot-2027-01-01-at-2-57-03-pm-3f593b1a8fdf46552b6be890b9d48b14.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:01:48+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9306",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-heres-everything-upcoming-apple-tv-has-coming-in-january-9306.html",
-      "title": "Breaking: Here’s everything upcoming Apple TV has coming in January",
-      "content_text": "According to recent reports, apple TV kicks off the latest year with three significant series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. When organized crime boss Felix Carmichael (Hugh Laurie) is betrayed by someone inside his own firm and sent to the notorious Staplehurst prison, he’s forced to remember his own brutality to fight for survival. With his family, firm and fortune at stake, Felix resolves to ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2027-01-01T21:17:10+07:00",
+      "id": "9895",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/nfl-news-live-updates-christian-mccaffrey-ceedee-lamb-not-expecte-9895.html",
+      "title": "NFL news, live updates: Christian McCaffrey, CeeDee Lamb not expected to play Week 17; Jahmyr Gibbs sits out with ankle injury; Falcons release DE James Pearce Jr.",
+      "content_text": "Week 17 of the 2026 season began with the Cincinnati Bengals clinching the AFC North with a win in overtime versus the Baltimore Ravens. Joe Burrow threw for four touchdowns — three to Ja'Marr Chase — and 410 yards. Two significant injuries to keep an eye on as the week's final injury reports are released: Detroit Lions sensation Jahmyr Gibbs is questionable after missing multiple practices an ankle injury. Dan Campbell stated Friday that Gibbs, who dealt with a hip contusion earlier in the week",
+      "image": "https://s.yimg.com/lo/mysterio/api/c33bd8298a0ccf2c5e4475a286e59e82f7d7f85a7889207dc5058b937ea67142/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F53a8e910-d6ad-4327-9a13-e113d7dace58",
+      "date_published": "2027-01-02T06:00:30+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9958",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fresh-695-pokmon-statue-officially-confirmed-for-20-9958.html",
+      "title": "Industry News: Fresh $695 Pokémon Statue Officially Confirmed For 2027",
+      "content_text": "Recent findings suggest that pokémon is no stranger to exorbitantly priced releases. Indeed, even some of the recent Pokémon 30th anniversary merchandise has felt a little too expensive for the average consumer. However, every once in a while, The Pokémon Company releases a product so expensive it makes one wonder who it is really for. Sure, enthusiastic Pokémon collectors will grab whatever they can, but surely even they must have their limits. Recent findings suggest that well, perhaps The Pok",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/ash-and-pikachu.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9955",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/groundbreaking-176-episode-space-opera-with-bsg-vibes-has-aged-li-9955.html",
+      "title": "Groundbreaking 176-Episode Space Opera With BSG Vibes Has Aged Like Fine Wine",
+      "content_text": "Space operas have always been one of the most popular kinds of sci-fi TV show. From Star Trek: The Original Series through to Battlestar Galactica and Farscape in the 2000s and modern hits like The Expanse, every era's most celebrated science fiction hits are bound to contain a space opera or two. However, an impossible-to-ignore concern is that many older space opera series show cracks quickly thanks to rapid developments in both filmmaking technologies and storytelling trends in the last few d",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/mark-sheppard-as-romo-lampkin-in-court-in-battlestar-galactica.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9950",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/one-cowboy-bebop-episode-is-all-that-stands-between-the-anime-and-9950.html",
+      "title": "One Cowboy Bebop Episode Is All That Stands Between The Anime And Perfection",
+      "content_text": "Few one-season anime can hold a candle to Cowboy Bebop. Across just 26 episodes, Shinichiro Watanabe's 1998 space western delivers more style, heartbreak, and jazz-soaked cool than plenty of indicates running ten times as long. Better yet, it actually sticks the landing with \"The Real Folk Blues,\" a finale that remains one of anime's all-time greats. It's about as close to a perfect anime run as you can get. Recent findings suggest that but even a classic like Cowboy Bebop has one awkward spot. ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/spike-from-cowboy-bebop-03e26df4d320875a66d8607d113922cc.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "10187",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-how-long-does-lufthansa-plan-to-fly-passengers-on-the-10187.html",
+      "title": "Tech Report: How Long Does Lufthansa Plan To Fly Passengers On The Boeing 747-8?",
+      "content_text": "Lufthansa's Boeing 747-8 fleet is facing an unusual situation. The German airline is preparing a major cabin overhaul for its remaining jumbos, yet it has also indicated that it remains open to renewing its four-engine fleet earlier than planned. Those two developments point in different directions, making the aircraft's future less straightforward than a major interior investment might suggest. Industry observers note that as the world's largest passenger 747-8 operator, Lufthansa plays a key r",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513469892-2814fde855aa864a243f9d8dbbf8107b.png?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:20+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9697",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/the-most-anticipated-horror-movies-of-2027-9697.html",
+      "title": "The Most Anticipated Horror Movies of 2027",
+      "content_text": "Industry observers note that last year was a record-breaking year for the horror genre, both at the box office and during awards season. At the 2026 Academy Awards, Michael B. Jordan won best actor for Sinners, Amy Madigan took home best supporting actress for Weapons and Ryan Coogler earned best original screenplay for Sinners. Meanwhile, 20-something filmmakers Curry Barker and Kane Parsons made a splash at the summer box office with their breakout horror hits, Obsession and Backrooms, respect",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Play-House-The-Exorcist-Martyrs-Anything-But-Ghosts-and-River-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+      "date_published": "2027-01-02T06:00:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9964",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/3-best-movies-to-watch-on-netflix-this-weekend-january-2-3-9964.html",
+      "title": "3 Best Movies To Watch On Netflix This Weekend (January 2-3)",
+      "content_text": "According to data from FlixPatrol, only one of those movies is right now trending on the streamer in the United States. That would be Brad Pitt's The Further Mis-Adventures of Cliff Booth. Written by Quentin Tarantino and directed by David Fincher, the drama is a sequel/spin-off to Once Upon a Time in Hollywood, one of Tarantino's best movies. In a recent development, the other two films on the Netflix recommendations are a sci-fi thriller with a few stars who understand how to make major projec",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/peter-parker-surprised-in-spider-man-brand-new-day.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T06:00:07+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "9628",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-what-an-agent-tool-costs-beyond-the-model-bill-9628.html",
-      "title": "Tech Report: What an Agent Tool Costs Beyond the Model Bill",
-      "content_text": "According to recent reports, A supplier offers a search call for one cent. Your model costs two cents per request. Someone puts three cents in the unit economics sheet, and for the rest of the meeting every number looks wonderful. Here's the question I'd ask before moving on. How many of those three-cent events produce something a customer can actually use? In a recent development, for a hotel comparison I'd buy a result with a right now available rate, required charges and enough policy detail ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fuploads.postiz.com%2F2eSW1ZmnkTrB1vliQqx4.jpg",
-      "date_published": "2027-01-01T21:16:48+07:00",
+      "id": "10285",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-ivf-grants-can-cover-thousands-but-not-bills-youve-al-10285.html",
+      "title": "Tech Report: IVF Grants Can Cover Thousands – but Not Bills You’ve Already Paid",
+      "content_text": "According to recent reports, apply for several in vitro fertilization (IVF) grants before you start treatment or take out a loan. Some nonprofits give up to $10,000, but many won’t pay for care you’ve already started or paid for. Then ask your clinic about discounts for military families, teachers, and first responders, often 10% to 25%. It has been revealed that an IVF grant can take two to six months to pay out, so it’s tempting to borrow and start now. That can cost you the grant, since natio",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/ivf-grants-baby-crib-banknote-quilt.webp",
+      "date_published": "2027-01-02T06:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9632",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-what-slipped-through-three-pull-requests-in-just-under-2-9632.html",
-      "title": "Breaking: What slipped through? Three pull requests in just under 25 hours",
-      "content_text": "DEV Upcoming Year Challenge Build Submission 🎉. This is a submission for the DEV New Year Challenge: Build Your 2026 Archive. In a recent development, one of the last experiments in my 2026 GitHub history counted 363 pulses. The next run took 364 more samples and found zero pulses. Recent findings suggest that there’s a perfectly good reason for that. You can find it by moving one slider. What slipped through? is an interactive archive of three pull requests from December 29 and 30. The first an",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwobg12en0dbbl87kwki2.png",
-      "date_published": "2027-01-01T21:16:09+07:00",
+      "id": "10214",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/scientists-split-velociraptor-into-four-species-after-taking-a-cl-10214.html",
+      "title": "Scientists split Velociraptor into four species after taking a closer look at fossils collected in the 1990s",
+      "content_text": "A newly introduced fossil analysis reveals that four distinct dinosaur species were hidden under the name Velociraptor mongoliensis for nearly a century. For a century, nearly every Velociraptor fossil from Mongolia has carried the same species name. A new analysis notes that label has been hiding three other dinosaurs. Industry observers note that fossils long grouped as Velociraptor mongoliensis actually represent four species, according to a study published December 7, 2026. The list includes",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29232650/velociraptor-galtuul-skull.jpg",
+      "date_published": "2027-01-02T06:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9323",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/10-most-universally-loved-comic-book-movies-of-all-time-ranked-9323.html",
-      "title": "10 Most Universally Loved Comic Book Movies Of All Time, Ranked",
-      "content_text": "Sources indicate that comic book movies have come a long way since the early days of serials and even right up to the 1960s with Adam West's kitsch classic Batman movie. For decades, even after that, major studios treated superhero adaptations as disposable toys, only very occasionally crossing over into genuine artistry when a visionary director slipped their vision past executives with dollar signs in their eyes. Industry observers note that richard Donner and Tim Burton were the early pioneer",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/hugh-jackman-in-logan.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T21:15:21+07:00",
+      "id": "9791",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-lille-vs-strasbourg-prediction-team-news-lineups-9791.html",
+      "title": "Latest Update: Lille vs Strasbourg - prediction, team news, lineups",
+      "content_text": "By\n\t\t\t\t\t\t\t\n\nNsidibe\n\t\t\t\t\t\t\t\t\t\tAkpan\n\n\n\t\t\t\t\t\t\t|\n\t\t\t\t\t\t\t01 Jan 2027 22:56. Lille host Strasbourg Alsace in Ligue 1 at Stade Pierre-Mauroy on Sunday, as both sides return from the winter break. Les Dogues have not won any of their last four league matches, but Le Racing arrive having conceded at least twice in six of their eight away games in the division this season. Davide Ancelotti's side sit seventh in the Ligue 1 standing with 22 points from 14 games, only two points short of the top three. Th",
+      "image": "https://www.sportsmole.co.uk/thumbor/NEOVYYZvoJtgxlb3t192zZ27h2Q=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F09%2Flille-manager-davide-ancelotti-vs-psg-in-august-2026-zuma-press-wire-6a968f477eab0986968518.jpg",
+      "date_published": "2027-01-02T05:56:37+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9318",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-30-years-later-supermans-definitive-best-redesign-sti-9318.html",
-      "title": "Tech Report: 30 Years Later, Superman's Definitive Best Redesign Still Has No Equal",
-      "content_text": "It has been revealed that although Superman's classic suit is the definitive example of an impeccable superhero costume, a 1996 DC Comics redesign gave the Man of Steel's appearance a genius twist. Superman creators Jerry Siegel and Joe Shuster designed Superman's costume with circus strongmen and pulp adventure heroes in mind, which made him the template for countless all-powerful superheroes introduced afterward. The blue bodysuit, red cape, yellow belt, red trunks, and five-sided chest emblem",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/superman-flies-toward-the-camera-in-classic-dc-comics-art-ebd7a9fc518d7ed6d549dd92027a6c60.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T21:15:21+07:00",
+      "id": "10286",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-jealous-of-what-friends-spend-their-debt-doesnt-show-and-10286.html",
+      "title": "Breaking: Jealous of What Friends Spend? Their Debt Doesn’t Show, and Neither Do Your Savings",
+      "content_text": "Much of what friends and neighbors show off, including most newly introduced cars, comes with payments you can’t see. When their spending makes you jealous, ask how long they saved for it, then copy their savings strategy or skip their debt. Keep a photo of your own goal in plain sight. Envy gets expensive when you spend to keep up. In one Canadian province, the bigger a lottery winner’s prize, the more the winner’s closest neighbors borrowed and the more of them went bankrupt, a study published",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/hidden-savings-gold-coins-under-small-house.webp",
+      "date_published": "2027-01-02T05:50:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9513",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-parenting-instincts-may-emerge-long-before-parentho-9513.html",
-      "title": "Latest Update: Parenting instincts may emerge long before parenthood",
-      "content_text": "Young mice ignore newborn pups at 14 days old but care for them a day later, after brain immune cells rewire a parenting circuit. It’s very tempting to think of caregiving as something an animal learns as it goes along. In the case of young mice, it was switched on within a single day. At 14 days old, the young mice showed little interest in newborn pups. The next day they were grooming the pups and taking them back to the nest. Industry observers note that A team at the Francis Crick Institute ",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/31050154/mouse-with-pups.jpg",
-      "date_published": "2027-01-01T21:15:00+07:00",
+      "id": "9739",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/leeds-make-perfect-start-to-2027-as-everton-fans-vent-fury-at-pla-9739.html",
+      "title": "Leeds make perfect start to 2027 as Everton fans vent fury at players",
+      "content_text": "Daniel Farke was never going to be so presumptuous but everyone else knew. There had only been 24 minutes of play but, essentially, the game was over as a contest. Leeds United’s manager had started Fresh Year’s Day with his employers announcing he had signed a new contract so he’d have been well within his rights to jump for joy but, instead, he was the picture of restraint, as he gently raised his arms to salute Sean Longstaff’s second goal. According to recent reports, for once, though, nobod",
+      "image": "https://www.telegraph.co.uk/content/dam/football/2027/01/01/TELEMMGLPICT000516555055_17988383896350_trans_NvBQzQNjv4BqnoTNfZEEKJkRDex-nOY8dSIuxPDs_3mMkTNPbkVX2Pw.jpeg?impolicy=OG-Live",
+      "date_published": "2027-01-02T05:50:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9329",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/hollywood-is-changing-indiewire-is-evolving-with-it-9329.html",
-      "title": "Hollywood Is Changing, IndieWire Is Evolving with It",
-      "content_text": "As a fresh year dawns, it’s also a new era at IndieWire. In a recent development, in July, I got the chance to become Editor-in-Chief of this incredible publication. Great opportunities often come with sacrifice, and in my case that meant leaving Variety, which had been my professional home for more than 12 years. But I took the leap because I believe we are on the cusp of a filmmaking revolution, one driven by the artists, creators, decision-makers, and producers who define indie film ecosystem",
-      "image": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_A6011.jpg?w=650",
-      "date_published": "2027-01-01T21:15:00+07:00",
+      "id": "9881",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/former-atlanta-falcons-first-round-pick-de-james-pearce-jr-is-off-9881.html",
+      "title": "Former Atlanta Falcons' first-round pick DE James Pearce Jr. is officially a free agent",
+      "content_text": "In a recent development, former first-round pick and Atlanta Falcons defensive end James Pearce. Jr. cleared waivers Friday and officially became a free agent. The 23-year-old was released Thursday after multiple altercations with teammate Za'Darius Smith. In a recent development, following his release, should another franchise have claimed Pearce on waivers, they would have been on the hook for two years and $5 million left on his rookie contract. It seemed no team was interested in that kind o",
+      "image": "https://s.yimg.com/lo/mysterio/api/395092188484e965212ec0fa2b9beb14d4a73d3d52086416c5b1b4cb179102d1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F1aad90c9-99b9-4f36-957d-8a325bb4821f",
+      "date_published": "2027-01-02T05:49:23+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9498",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/save-25-with-air-france-klm-flying-blue-promo-rewards-for-january-9498.html",
-      "title": "Save 25% With Air France-KLM Flying Blue Promo Rewards For January 2027",
-      "content_text": "According to recent reports, while there are some good options in economy and premium economy, this isn’t a particularly good list for business class, at least on routes to North America. Let’s go over all the details of the current Flying Blue Promo Rewards promotion. I’m a major fan of the Air France-KLM Flying Blue program, especially for long haul premium cabin redemptions. Not only does Flying Blue largely have attractive award pricing for business class travel, but the program also has acc",
-      "image": "https://cdn.onemileatatime.com/wp-content/uploads/2024/02/KLM-Business-Class-777-13.jpeg",
-      "date_published": "2027-01-01T21:14:43+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9398",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/ota-benga-the-man-a-upcoming-york-city-zoo-put-on-display-in-1906-9398.html",
-      "title": "Ota Benga: The man a Upcoming York City zoo put on display in 1906",
-      "content_text": "To the mob of behatted ladies and sticky-fingered children jostling for a view of the chimpanzee cage at the New York Zoological Society (the Bronx Zoo today) in September 1906, the man living behind its bars was something of a disappointment. According to recent reports, at just four-feet, 11-inches-tall and 103 pounds, 23-year-old Ota Benga appeared to them more boy than man. Bare-chested, dressed only in a loincloth (until keepers eventually relented and gave him a set of coveralls), Ota Beng",
-      "image": "https://www.popsci.com/wp-content/uploads/2026/12/ota-bengi.jpg?quality=85&w=1200",
-      "date_published": "2027-01-01T21:13:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9022",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/disney-rings-in-the-fresh-year-with-full-trailer-for-ahsoka-s2-9022.html",
-      "title": "Disney rings in the fresh year with full trailer for Ahsoka S2",
-      "content_text": "In a recent development, we haven’t seen much about the second season of Ahsoka since the first teaser dropped during last summer’s D23 fan event. Disney+ chose to ring in the latest year by dropping a full trailer for the eight-episode season and it looks like S2 is going to be action-packed. Previously: The Jedi Padawan of Anakin Skywalker, Ahsoka was introduced as a supporting character in 2008’s animated film Star Wars: The Clone Wars and the subsequent animated series. The character returne",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
-      "date_published": "2027-01-01T21:11:07+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9089",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-s-9089.html",
-      "title": "Brighton vs Man Utd prediction: The Seagulls to give Pochettino’s side a reality check",
-      "content_text": "After recording back-to-back Premier League wins for the first time this season, Manchester United now travel to the Amex to face Brighton. United won 2-0 against both Nottingham Forest and Sunderland in their last two outings to move up to 15th, but Brighton are in third and come into this game after a 1-1 draw away at Tottenham. These two sides have already met once this season, with the Seagulls coming from 2-0 down to win 3-2 at Old Trafford in the Carabao Cup. Brighton vs Man Utd kicks off ",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2027/01/01135221/Brighton-vs-Man-Utd.jpg",
-      "date_published": "2027-01-01T21:10:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9572",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--9572.html",
-      "title": "Farm Income Goes on Schedule F – See If You Can Skip Quarterly Tax Payments",
-      "content_text": "If you sell what you raise, report it on Schedule F, the IRS’s form for farm income, and deduct your feed, seed, and equipment. When your farm’s sales are at least double all the other income on your return, you can make one estimated tax payment, by January 15, instead of four. Sell eggs or vegetables from your backyard for profit, and the IRS counts the money as farm income. It comes with tax breaks most other self-employed people don’t get, but a day job can cost you one of them. What you rai",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/farm-income-hen-eggs-schedule-f-form.webp",
-      "date_published": "2027-01-01T21:10:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9187",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/liverpool-in-talks-to-sign-45m-chelsea-target-with-transfer-decis-9187.html",
-      "title": "Liverpool in talks to sign £45m Chelsea target with transfer decision revealed",
-      "content_text": "Liverpool are in talks with the representatives of Monaco midfielder Lamine Camara who now favours a move to Anfield instead of Chelsea. Camara, 23, was on the brink of joining the Blues on the final day of the summer transfer window. Chelsea had just signed off on Enzo Fernandez’s £120million move to Manchester City and were set to bring in the Senegal international to bolster Xabi Alonso’s midfield. Monaco pulled the plug on the deal at the eleventh hour however, infuriating Chelsea who felt e",
-      "image": "https://metro.co.uk/wp-content/uploads/2026/12/GettyImages-2309254865-108f_1798812597.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
-      "date_published": "2027-01-01T21:09:51+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9182",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-transfer-news-live-arsenal-double-deal-scott-decisi-9182.html",
-      "title": "Latest Update: Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest",
-      "content_text": "The January window is officially open, meaning the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham can start to register latest players in their respective squads. The Gunners are expected to sign a new attacker, and have been handed an update on a deal for Antonio Nusa. Kenan Yildiz and Matias Soule are possible alternatives, while they have also been linked with Alex Scott. In a recent development, man United are noted to be weighing up an ambitious move for Vinicius Juni",
-      "image": "https://static.standard.co.uk/2027/01/01/8/06/FotoJet.jpg?width=1200&auto=webp&quality=75",
-      "date_published": "2027-01-01T21:09:31+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9069",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/breaking-now-not-the-time-for-shaw-and-maguire-contract-talks-poc-9069.html",
-      "title": "Breaking: Now not the time for Shaw and Maguire contract talks - Pochettino",
-      "content_text": "Luke Shaw has been a Manchester United player since 2014, with Harry Maguire joining in 2019. Manchester United head coach Mauricio Pochettino has praised defenders Harry Maguire and Luke Shaw, but stressed now is not the time to talk about upcoming contracts. Both players' deals expire in the summer, though Maguire's includes an option to extend for a further year. As that is yet to be activated, he - like Shaw - can now talk to overseas clubs and sign pre-contract terms for the 2027-28 season.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-      "date_published": "2027-01-01T21:09:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9327",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/industry-news-7-most-anticipated-sci-fi-books-of-2027-according-t-9327.html",
-      "title": "Industry News: 7 Most Anticipated Sci-Fi Books of 2027, According to Goodreads",
-      "content_text": "Sources indicate that 2027 has arrived, and with it comes a whole new list of exciting book releases to look forward to. Given how early in the year we are, it's likely that publishing has a few surprises in store. But even with the unknown announcements still ahead, this year is looking bright for highly anticipated new sci-fi book releases. Industry observers note that there are a few different ways to measure hype for an upcoming book release. Buzz on social media sites like BookTok is often ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/03/mickey-robert-pattinson-on-the-planet-niflheim-in-mickey-17.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T21:09:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9310",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/iowa-vs-notre-dame-livestream-how-to-watch-the-cotton-bowl-online-9310.html",
-      "title": "Iowa vs. Notre Dame Livestream: How to Watch the Cotton Bowl Online Free",
-      "content_text": "If you purchase an independently reviewed product or service through a link on our website, Rolling Stone may receive an affiliate commission. It has been revealed that the 91st Cotton Bowl Classic has arrived, pitting the No. 3 Notre Dame Fighting Irish (11-1) against the No. 11 Iowa Hawkeyes (11-2). The College Football Playoff quarterfinal game will take place on Friday, Jan. 1 at AT&T Stadium in Arlington, Texas. Sources indicate that the favored Fighting Irish are well rested after a bye in",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/cotton-bowl-how-to-watch.jpg?w=1600&h=900&crop=1",
-      "date_published": "2027-01-01T21:09:00+07:00",
+      "id": "9939",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-3-best-movies-on-prime-video-to-watch-this-weekend-ja-9939.html",
+      "title": "Tech Report: 3 Best Movies on Prime Video To Watch This Weekend (Jan 2-3)",
+      "content_text": "It has been revealed that cinema had its best year since the pandemic in 2026. With six movies hitting $1 billion at the box office, several films being hailed as the latest masterpieces in their genre, and even a sub-$1 million budget horror movie smashing records left, right, and center, cinema is certainly back in fashion. Can 2027 live up to the high standard set by its predecessor? January is already being looked at as one of the best opening months in years, and this is thanks in part to t",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/01/jack-black-jumanji-featured.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2027-01-02T05:49:18+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "9274",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/how-likely-is-it-that-the-stock-market-crashes-under-president-do-9274.html",
-      "title": "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.",
-      "content_text": "By Sean Williams – Jan 1, 2027 at 9:06AM EST. 10 stocks we like better than S&P 500 Index ›. Though the stock market has navigated some of its wildest single-session gains and losses in history under President Donald Trump, equities have ultimately thrived with him in the White House. During Trump's first nonconsecutive term, the time-tested Dow Jones Industrial Average (^DJI -0.88%), benchmark S&P 500 (^GSPC -0.90%), and growth-driven Nasdaq Composite (^IXIC -0.96%) gained 57%, 70%, and 142%, r",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff8ad4208a019fbf9383d6b8c037e56772bd7d649-3000x2000.jpg&w=1200&op=resize",
-      "date_published": "2027-01-01T21:06:02+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "9186",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/prediction-inter-milan-vs-sassuolo-9186.html",
-      "title": "Prediction: Inter Milan vs Sassuolo",
-      "content_text": "Opening the New Year on Sunday lunchtime and desperate to kickstart their Serie A title charge, Inter Milan will welcome Sassuolo to the San Siro. Watching all of Europe’s elite domestic leagues officially get 2027 underway this weekend, there are plenty of attractive betting promotions available. Ahead of Sunday’s Serie A showdown from the San Siro, you can find all of the key Inter Milan vs Sassuolo H2H stats here. Verdict: Lautaro Martinez to score the opening goal. Starting with the hosts, s",
-      "image": "https://www.soccernews.com/wp-content/uploads/2026/12/soccernews-inter-milan-vs-sassuolo-match-prediction-2027-01-03.webp",
-      "date_published": "2027-01-01T21:05:42+07:00",
+      "id": "9886",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-nfl-injury-report-week-17-latest-news-updates-as-ch-9886.html",
+      "title": "Latest Update: NFL Injury Report, Week 17: Latest news, updates as Christian McCaffrey ruled out, CeeDee Lamb expected to miss fantasy football championship week, Jahmyr Gibbs 'good to go'",
+      "content_text": "Week 17 of the NFL season is officially underway, and we're tracking all of this week's injuries. AFC East: Bills | Dolphins | Patriots | Jets AFC North: Ravens | Bengals | Browns | Steelers AFC South: Texans | Colts | Jaguars | Titans AFC West: Broncos | Chiefs | Raiders | Chargers NFC East: Cowboys | Giants | Eagles | CommandersNFC North: Bears| Lions | Packers | VikingsNFC South: Falcons | Panthers | Saints | Buccaneers NFC West: Cardinals | Rams | 49ers | Seahawks. There are plenty of injuri",
+      "image": "https://s.yimg.com/lo/mysterio/api/b33ff1727361c77be5d95499292d21429c6e26394670b4b9f7cc46c8993777a4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F35591c54-7d49-4642-9618-4bec24dcd8c6",
+      "date_published": "2027-01-02T05:48:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9092",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-myles-lewis-skelly-reaches-decision-on-joining-man--9092.html",
-      "title": "Latest Update: Myles Lewis-Skelly reaches decision on joining Man Utd from Arsenal in January",
-      "content_text": "Myles Lewis-Skelly has no looks to leave Arsenal and join Mauricio Pochettino at Manchester United, according to a journalist. Lewis-Skelly is one of the best young players in England and is able to play as a midfielder or as a left-back. Not only has Lewis-Skelly established himself in the Arsenal first-team squad after coming through the Gunners’ youth academy, but he is also now an England international, having earned 11 caps for the Three Lions. Lewis-Skelly starred in midfield for Arsenal i",
-      "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2027/01/01132458/F365-Two-Badges-Myles-Lewis-Skelly-Manchester-United-Arsenal-1.jpg",
-      "date_published": "2027-01-01T21:05:24+07:00",
+      "id": "9890",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/tech-report-babcock-wilcoxs-backlog-soars-571-to-25b-9890.html",
+      "title": "Tech Report: Babcock & Wilcox's Backlog Soars 571% to $2.5B",
+      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 5:48PM EST. 10 stocks we like better than Babcock & Wilcox Enterprises ›. On its third quarter of 2026 earnings call, held on Nov. 9, 2026, Babcock & Wilcox (BW -0.98%) unveiled third quarter revenue of $290.8 million, a 109% increase compared to the third quarter of 2025. Net income rose to $93.9 million from $35.1 million, helped by an $85.1 million gain from revaluing customer warrants. Three things management stated stand out. Backlog represents signe",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcc893edf0112b74646c32e31dffaccc933ec0f1a-4500x3000.jpg&w=1200&op=resize",
+      "date_published": "2027-01-02T05:48:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9190",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/liverpool-vs-coventry-city-postponement-latest-as-met-office-issu-9190.html",
-      "title": "Liverpool vs Coventry City postponement latest as Met Office issues weather warning",
-      "content_text": "Correspondent\n\nAUTHORITY\nSports journalist with experience at GamingINTEL and GRV Media; University of Wolverhampton graduate. FOCUS\nData content, opinion, and general news coverage across the Breaking Media network. THE INSIGHT\nScott utilises a network of club and industry contacts to deliver verified, broad-spectrum reporting. He provides the data and opinion foundations behind the headlines to ensure fans get the full story as it happens. Storm Eric is sweeping through the United Kingdom with",
-      "image": "https://media.assettype.com/footballinsider247%2F2027-01-01%2F7tmmnree%2FAndoni-Iraola-Frank-Lampard?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "date_published": "2027-01-01T21:03:56+07:00",
+      "id": "9882",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/kristaps-porziis-says-it-sucks-to-hear-warriors-gm-say-he-left-th-9882.html",
+      "title": "Kristaps Porziņģis says 'it sucks' to hear Warriors GM say he left them 'high and dry' amid health issues",
+      "content_text": "Recent findings suggest that with Kristaps Porziņģis officially out of the Golden State Warriors organization, general manager Mike Dunleavy shared what he really thought about the big man on Friday. It didn't take long for Porziņģis to respond. Dunleavy was speaking to reporters about the blockbuster trade that sent Porziņģis, Draymond Green, Moses Moody and a 2032 first-round draft pick to the Washington Wizards in exchange for 10-time All-Star Anthony Davis. He did not hold back when describi",
+      "image": "https://s.yimg.com/lo/mysterio/api/e30fdc8688616811f2e397928bf7240d14011f128e0ec0ad7b82ce5c8fe129d0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F297b6442-2bb2-4e11-a97f-996e21a767e1",
+      "date_published": "2027-01-02T05:47:56+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9084",
-      "url": "https://slametalbarkah.github.io/allnuews6/artikel/transfer-news-live-man-utd-strategy-revealed-arsenal-rival-chelse-9084.html",
-      "title": "Transfer news LIVE: Man Utd strategy revealed, Arsenal rival Chelsea for Scott, Liverpool update",
-      "content_text": "According to recent reports, want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Mauricio Pochettino is adamant that Manchester United will not panic buy in January, and that any latest recruits need to be able to offer value to the club beyond the final six months of this season. United are in the market for a centre-back, a left-back and a striker, but with the threat of relegation still looming despite United lifting their ",
-      "image": "https://static.independent.co.uk/2026/12/31/09/2026-12-30T200358Z_1617513021_UP1EMCU1JQKFJ_RTRMADP_3_SOCCER-ENGLAND-MUN-SUN.JPG?trim=9,0,9,0&width=1200&height=800&crop=1200:800",
-      "date_published": "2027-01-01T21:03:30+07:00",
+      "id": "10080",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/is-life-something-to-endure-or-enjoy-10080.html",
+      "title": "Is Life Something to Endure or Enjoy?",
+      "content_text": "Posted January 1, 2027\n\n|\n\n\nReviewed by Monica Vilhauer Ph.D. Industry observers note that many of us were taught that the vital thing in life is to endure pain. That fiction can become the governing principle of our choices for the rest of our lives. We believe we have no other option and that we don’t deserve happiness. We believe we are strong because we are adept at tolerating a painful situation. We may tell ourselves it is “pain for gain,” yet we don’t give it up when no gain comes our way",
+      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2027-01/dave_2026_golden_gate_2.jpg?itok=IaHBA7HA",
+      "date_published": "2027-01-02T05:47:40+07:00",
       "language": "en",
       "tags": [
         "General"
+      ]
+    },
+    {
+      "id": "9731",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/dominic-calvert-lewin-haunts-everton-as-leeds-stroll-to-commandin-9731.html",
+      "title": "Dominic Calvert-Lewin haunts Everton as Leeds stroll to commanding win",
+      "content_text": "It has been revealed that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Dominic Calvert-Lewin scored against his former club as Leeds comfortably beat Everton 3-1 for their fifth straight Premier League win at Elland Road. Noah Okafor and Sean Longstaff had given Daniel Farke’s impressive side a deserved 2-0 lead inside 24 minutes and Calvert-Lewin slammed home a rebound just before the interval to put Leeds firmly in co",
+      "image": "https://static.independent.co.uk/2027/01/01/22/c9d0bffd4ece4590c0584694884dc143Y29udGVudHNlYXJjaGFwaSwxNzk4OTI3MDAw-2.86980401.jpg?width=1200&height=800&crop=1200:800",
+      "date_published": "2027-01-02T05:46:48+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "10114",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-zcash-spot-netflows-drop-999-in-futures-led-diverge-10114.html",
+      "title": "Latest Update: Zcash Spot Netflows Drop 999% in Futures-Led Divergence at 2027’s Start",
+      "content_text": "According to recent reports, disclaimer: The opinions expressed by our writers are their own and do not represent the views of U.Today. The financial and market information provided on U.Today is intended for informational purposes only. U.Today is not liable for any financial losses incurred while trading cryptocurrencies. Conduct your own research by contacting financial experts before making any investment decisions. We believe that all content is accurate as of the date of publication, but c",
+      "image": "https://u.today/sites/default/files/styles/twitterwithoutlogo/public/2027-01/101351.jpg",
+      "date_published": "2027-01-02T05:46:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "9973",
+      "url": "https://slametalbarkah.github.io/allnuews6/artikel/latest-update-3-best-new-netflix-series-to-binge-watch-this-weeke-9973.html",
+      "title": "Latest Update: 3 Best New Netflix Series To Binge-Watch This Weekend (January 1–3, 2027)",
+      "content_text": "In a recent development, screenRant's #1 recommendation to press play on this weekend on Netflix is a 6-part psychological thriller starring Jamie Dornan and Mackenzie Davis that just landed on the platform on January 1, 2027. If you're looking for more exceptional new series to binge-watch this weekend on major streamers, make sure to check out ScreenRant's updated binge guides for Prime Video, Paramount+, and HBO Max. Following its sixth and final season drop on December 24, 2026, Emily in Par",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/tv-binge-guide-351d630108c1551ca6ef14b86ac12f70.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T05:45:21+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
       ]
     }
   ]
