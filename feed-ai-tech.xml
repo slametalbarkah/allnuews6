@@ -5,121 +5,113 @@
     <link>https://slametalbarkah.github.io/allnuews6/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:23:35 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 11:23:35 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 20:00:35 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 20:00:35 +0700</pubDate>
     
+            <item>
+                <title>Tech Report: Production-Ready AI Agents: Architecture, Security, and Reliability</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-production-ready-ai-agents-architecture-security-and--11166.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-production-ready-ai-agents-architecture-security-and--11166.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:55:59 +0700</pubDate>
+                <description>Moving an AI agent from a prototype script to a production environment requires a shift from focusing on prompt engineering to focusing on system engineering. While a basic loop of LLM calls can simulate intelligence, Production-Ready AI Agents: Architecture, Security, and Reliab...</description>
+            </item>
+            <item>
+                <title>Latest Update: AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-ai-data-center-firms-dangle-10000-per-household-pay-11177.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-ai-data-center-firms-dangle-10000-per-household-pay-11177.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:20:00 +0700</pubDate>
+                <description>Even though data center developers and hyperscalers have been investing billions of dollars in infrastructure, much of the public has also been pushing back on these projects, as evidenced by the comprehensive defeat that AI data centers faced during the U.S. midterm elections. H...</description>
+            </item>
+            <item>
+                <title>Industry News: AI racks are outgrowing data centre wiring, so 800-volt power is coming</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-ai-racks-are-outgrowing-data-centre-wiring-so-800-v-10909.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-ai-racks-are-outgrowing-data-centre-wiring-so-800-v-10909.html</guid>
+                <pubDate>Sat, 02 Jan 2027 19:07:27 +0700</pubDate>
+                <description>It has been revealed that some data centre operators are planning AI racks that will use 1 megawatt of power each, The Register reports. A traditional server rack needs 10 kilowatts or less. Today’s data centre wiring was not built for that, so the industry is getting ready to mo...</description>
+            </item>
+            <item>
+                <title>PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber notes OpenAI banned him at least a dozen more times</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-11180.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-11180.html</guid>
+                <pubDate>Sat, 02 Jan 2027 18:30:00 +0700</pubDate>
+                <description>Sources indicate that on Dec. 31, PewDiePie, the popular YouTuber, released Ajax, a free and uncensored AI model that will run on a normal PC. He first showed it off three months ago and has since trained it at home, in a process that nearly made him quit, getting the model into ...</description>
+            </item>
+            <item>
+                <title>Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cle-11181.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cle-11181.html</guid>
+                <pubDate>Sat, 02 Jan 2027 18:00:00 +0700</pubDate>
+                <description>The Motorola 68000 (68k) series of CPUs was absolutely everywhere in the 1980s, powering all sorts of workstations, home computers, and consoles. The chip family was both affordable and easy to program, being ahead of the competition at the time in performance and price both. It ...</description>
+            </item>
+            <item>
+                <title>Latest Update: EU plans copyright changes to help creators get paid by AI companies</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-eu-plans-copyright-changes-to-help-creators-get-pai-10926.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-eu-plans-copyright-changes-to-help-creators-get-pai-10926.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:57:12 +0700</pubDate>
+                <description>The Berlaymont building in Brussels, home of the European Commission. EU rules let companies copy and analyse work if they have legal access to it and the owner has not refused. AI companies rely on that rule to train their models. It dates from 2019, more than three years before...</description>
+            </item>
+            <item>
+                <title>United Airlines CEO Scott Kirby reads 3 hours a day—and warns Gen Z that using AI to summarize is ‘guaranteeing that you’re going to be mediocre’</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/united-airlines-ceo-scott-kirby-reads-3-hours-a-dayand-warns-gen--11023.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/united-airlines-ceo-scott-kirby-reads-3-hours-a-dayand-warns-gen--11023.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:29:00 +0700</pubDate>
+                <description>As AI reshapes the workplace and layoffs mount, finding ways to stand out has become increasingly critical. But those looking to get ahead should think twice before leaning on ChatGPT for their reading, United Airlines CEO Scott Kirby says. The 59-year-old airline executive says ...</description>
+            </item>
+            <item>
+                <title>As AI cranks up datacenter voltage, solid-state transformers take the strain</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take--11161.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take--11161.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:15:00 +0700</pubDate>
+                <description>Megawatt GPU racks need more than a bigger plug so engineers are rethinking how to feed them. Datacenters are planning a move to 800-volt DC power distribution in response to higher rack power densities driven by AI servers, a tricky move made possible by advances in technology. ...</description>
+            </item>
+            <item>
+                <title>How to Use Gemini to Save the Location of Anything in Google Find Hub</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-10565.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-10565.html</guid>
+                <pubDate>Sat, 02 Jan 2027 17:00:00 +0700</pubDate>
+                <description>Google’s Find Hub is available on the web, on Android, and on Wear OS, and it lets you quickly see the location of all your phones, tablets, earbuds, smartwatches, and anything else with a Google-compatible tracker. You can even use the feature to track people—with their consent—...</description>
+            </item>
+            <item>
+                <title>Franklin Templeton Predicts AI Could Expose Bitcoin Creator in 2027</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/franklin-templeton-predicts-ai-could-expose-bitcoin-creator-in-20-10997.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/franklin-templeton-predicts-ai-could-expose-bitcoin-creator-in-20-10997.html</guid>
+                <pubDate>Sat, 02 Jan 2027 15:02:29 +0700</pubDate>
+                <description>Franklin Templeton expects AI to uncover Satoshi Nakamoto's identity through historical data analysis. AI could examine Satoshi's old messages, Bitcoin code and early blockchain activity. Franklin Templeton expects Bitcoin to introduce optional quantum-resistant addresses in 2027...</description>
+            </item>
+            <item>
+                <title>5 Claude settings you should change right now to protect your privacy</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/5-claude-settings-you-should-change-right-now-to-protect-your-pri-10895.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/5-claude-settings-you-should-change-right-now-to-protect-your-pri-10895.html</guid>
+                <pubDate>Sat, 02 Jan 2027 15:00:00 +0700</pubDate>
+                <description>Anthropic states it is committed to protecting your privacy but that doesn’t mean you should jump straight in and use Claude without considering further measures. After all, you could be sharing personal information so you’ll want to ensure your conversations are handled securely...</description>
+            </item>
+            <item>
+                <title>I asked Gemini and ChatGPT to help me improve my bench press one-rep max — and one did a much better job</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one--10900.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one--10900.html</guid>
+                <pubDate>Sat, 02 Jan 2027 13:30:00 +0700</pubDate>
+                <description>Sources indicate that call it my ego, but I don't like the idea of ChatGPT and Gemini taking the expert position when it comes to exercising at home, in the gym, or anywhere else, for that matter. As a personal trainer, I'm quite protective of the human experience of training and...</description>
+            </item>
+            <item>
+                <title>Gemini is the app on my phone that I’ve leaned on the most this year — from staying organized to managing complex medical results</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/gemini-is-the-app-on-my-phone-that-ive-leaned-on-the-most-this-ye-10901.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/gemini-is-the-app-on-my-phone-that-ive-leaned-on-the-most-this-ye-10901.html</guid>
+                <pubDate>Sat, 02 Jan 2027 13:00:00 +0700</pubDate>
+                <description>It has been revealed that it’s unbelievable how much AI has infiltrated just about everything I do. From generative tools that help me edit photos like a pro to an intelligent assistant that can take phone calls on my behalf, there’s no denying how artificial intelligence is beco...</description>
+            </item>
+            <item>
+                <title>Domain experts: How industry experience can help you land your dream AI job</title>
+                <link>https://slametalbarkah.github.io/allnuews6/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-10832.html</link>
+                <guid>https://slametalbarkah.github.io/allnuews6/artikel/domain-experts-how-industry-experience-can-help-you-land-your-dre-10832.html</guid>
+                <pubDate>Sat, 02 Jan 2027 12:01:01 +0700</pubDate>
+                <description>For some startups, the most crucial artificial intelligence hire right now isn't a software engineer — it's a domain expert. Recent findings suggest that london-based AI event planning platform Darcy, for example, is looking for event producers, according to co-founder and CEO Ha...</description>
+            </item>
             <item>
                 <title>Which AI Translates Best on a Phone Without Internet?</title>
                 <link>https://slametalbarkah.github.io/allnuews6/artikel/which-ai-translates-best-on-a-phone-without-internet-10521.html</link>
                 <guid>https://slametalbarkah.github.io/allnuews6/artikel/which-ai-translates-best-on-a-phone-without-internet-10521.html</guid>
                 <pubDate>Sat, 02 Jan 2027 11:15:12 +0700</pubDate>
                 <description>Industry observers note that gemma 4 E2B. It got every translation question right on the Consumer Local AI Index, it fits an 8 GB phone, and it reads photos, so you can point your camera at a menu. On a 12 GB phone, Nemotron 3.5 Bolt E4B did just as well and is stronger at everyt...</description>
-            </item>
-            <item>
-                <title>Why AI drafts break when they cross languages</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/why-ai-drafts-break-when-they-cross-languages-10530.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/why-ai-drafts-break-when-they-cross-languages-10530.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:13:40 +0700</pubDate>
-                <description>An AI draft can read perfectly well in English and still fall apart the moment it crosses into Indonesian — or the other way around. The sentences stay fluent, the tone stays confident, and that is exactly the problem. Fluency hides the damage. A claim that was already shaky in t...</description>
-            </item>
-            <item>
-                <title>What AI Can Your Phone and Computer Run? The 2027 Results</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/what-ai-can-your-phone-and-computer-run-the-2027-results-10531.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/what-ai-can-your-phone-and-computer-run-the-2027-results-10531.html</guid>
-                <pubDate>Sat, 02 Jan 2027 11:13:24 +0700</pubDate>
-                <description>Recent findings suggest that the phone in your pocket can write your emails. A 16 GB laptop can read your files and photos. A computer with a substantial graphics card or a 48 GB Mac runs Qwen4 35B A3B, which scores 47, the best result of any model you can run at home. These are ...</description>
-            </item>
-            <item>
-                <title>Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/global-times-from-oil-powerhouse-to-robotics-hub-chinese-firms-tu-10472.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/global-times-from-oil-powerhouse-to-robotics-hub-chinese-firms-tu-10472.html</guid>
-                <pubDate>Sat, 02 Jan 2027 09:59:00 +0700</pubDate>
-                <description>Recent findings suggest that BEIJING, Jan. 1, 2027 /PRNewswire/ -- Wind and sand are a daily reality in Dubai. Every morning, fine dust slips through window gaps and settles on living-room floors â a detail Icey Bin, head of global branding at a Shenzhen-based cleaning robotics...</description>
-            </item>
-            <item>
-                <title>TIM's Billing AI Cuts Call Handling Time by 86%</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/tims-billing-ai-cuts-call-handling-time-by-86-10404.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/tims-billing-ai-cuts-call-handling-time-by-86-10404.html</guid>
-                <pubDate>Sat, 02 Jan 2027 09:04:25 +0700</pubDate>
-                <description>By The Motley Fool Team – Jan 1, 2027 at 9:04PM EST. 10 stocks we like better than TIM Participações ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, TIM (TIMB -0.32%) reported a 5.3% year-over-year increase in quarterly service revenue. Expanding profit marg...</description>
-            </item>
-            <item>
-                <title>Ecer.com Advances E-E-A-T Strategies Following Google's December Core Enhancement</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/ecercom-advances-e-e-a-t-strategies-following-googles-december-co-10474.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/ecercom-advances-e-e-a-t-strategies-following-googles-december-co-10474.html</guid>
-                <pubDate>Sat, 02 Jan 2027 08:30:00 +0700</pubDate>
-                <description>In a recent development, BEIJING, Jan. 1, 2027 /PRNewswire/ -- Google advanced its December 2026 Core Update through its Search Status Dashboard, continuing to improve how its search systems understand longer, more complex queries while placing greater emphasis on high-quality, r...</description>
-            </item>
-            <item>
-                <title>Noah Labs Brings Offline AI Coding Agents to Legacy Software Modernization</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/noah-labs-brings-offline-ai-coding-agents-to-legacy-software-mode-10524.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/noah-labs-brings-offline-ai-coding-agents-to-legacy-software-mode-10524.html</guid>
-                <pubDate>Sat, 02 Jan 2027 07:10:00 +0700</pubDate>
-                <description>Recent findings suggest that for many software teams, bringing AI into the development environment is as simple as connecting a coding assistant to a repository. For organizations that cannot send their source code outside their own infrastructure, the same decision is considerab...</description>
-            </item>
-            <item>
-                <title>Anthropic apologizes for sharing Claude people' location data with a fraud vendor</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/anthropic-apologizes-for-sharing-claude-people-location-data-with-10471.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/anthropic-apologizes-for-sharing-claude-people-location-data-with-10471.html</guid>
-                <pubDate>Sat, 02 Jan 2027 06:07:34 +0700</pubDate>
-                <description>Anthropic said it sent chat, project, and artifact titles from Claude to Sift, a vendor it relies on to catch bogus accounts and fraud, by mistake, and one of its executives apologized for the organization's privacy missteps. In some limited cases, Anthropic also shared mobile lo...</description>
-            </item>
-            <item>
-                <title>Breaking: When the plate is a bowl: auditing AI portion estimates for rice, noodles and shared dishes</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-when-the-plate-is-a-bowl-auditing-ai-portion-estimates-f-10335.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-when-the-plate-is-a-bowl-auditing-ai-portion-estimates-f-10335.html</guid>
-                <pubDate>Sat, 02 Jan 2027 06:02:26 +0700</pubDate>
-                <description>According to recent reports, A photograph of a meal looks objective. It is not. It is a flat image of a three-dimensional decision, taken from one angle, often after the first bite, and it hides exactly the things a nutrition professional needs to know: how deep the bowl is, how ...</description>
-            </item>
-            <item>
-                <title>Breaking: Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-hochul-gives-openai-google-and-musks-spacex-72-hours-to--10476.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-hochul-gives-openai-google-and-musks-spacex-72-hours-to--10476.html</guid>
-                <pubDate>Sat, 02 Jan 2027 05:37:00 +0700</pubDate>
-                <description>In a recent development, as of Friday, the companies building the world’s most powerful AI have 72 hours to tell Fresh York when something goes badly wrong. The catch is what counts as badly wrong: Three of the law’s four triggers require the damage to be done already. New York’s...</description>
-            </item>
-            <item>
-                <title>Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/anthropic-says-some-claude-user-data-was-unintentionally-sent-to--9666.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/anthropic-says-some-claude-user-data-was-unintentionally-sent-to--9666.html</guid>
-                <pubDate>Sat, 02 Jan 2027 05:36:00 +0700</pubDate>
-                <description>The data includes chat titles, page addresses and device locations. Just days after Anthropic removed device fingerprinting code from Claude apps, the tech giant has revealed another privacy issue. In a Claude support article, Anthropic said it "recently discovered" that chat, pr...</description>
-            </item>
-            <item>
-                <title>US startups raised a record $618.5B in 2026, and AI took 80% of it</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/us-startups-raised-a-record-6185b-in-2026-and-ai-took-80-of-it-9927.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/us-startups-raised-a-record-6185b-in-2026-and-ai-took-80-of-it-9927.html</guid>
-                <pubDate>Sat, 02 Jan 2027 05:29:24 +0700</pubDate>
-                <description>Amazon founder Jeff Bezos at Blue Origin in Cape Canaveral, Florida, in February 2026. Sources indicate that US startups raised a record $618.5 billion in 2026, almost twice as much as the year before. Four of every five dollars went to AI companies. But the boom was narrow: fewe...</description>
-            </item>
-            <item>
-                <title>Tech Report: Microsoft CEO Reveals Plans for AI in Videogames This Year</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-microsoft-ceo-reveals-plans-for-ai-in-videogames-this-10038.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-microsoft-ceo-reveals-plans-for-ai-in-videogames-this-10038.html</guid>
-                <pubDate>Sat, 02 Jan 2027 04:22:00 +0700</pubDate>
-                <description>In a recent development, like every art form, video games are intrinsically bound to the
-        limitations of the technology used to create them. In that same vein,
-        the pursuit of better games has pushed the computing technology to fresh
-        limits, starting from...</description>
-            </item>
-            <item>
-                <title>A Human AI Bill of Rights for 2027</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/a-human-ai-bill-of-rights-for-2027-10465.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/a-human-ai-bill-of-rights-for-2027-10465.html</guid>
-                <pubDate>Sat, 02 Jan 2027 04:03:36 +0700</pubDate>
-                <description>Posted January 1, 2027
-
-|
-
-
-Reviewed by Abigail Fagan. Sources indicate that ask the people who know artificial intelligence best what 2027 will bring, and you will get confident answers—just not the same one. Each day brings more "breaking news" about AI. But there isn't very mu...</description>
-            </item>
-            <item>
-                <title>Arcee AI Makes Two Neo Base Models Available For Fine-Tuning</title>
-                <link>https://slametalbarkah.github.io/allnuews6/artikel/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning-10324.html</link>
-                <guid>https://slametalbarkah.github.io/allnuews6/artikel/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning-10324.html</guid>
-                <pubDate>Sat, 02 Jan 2027 04:01:04 +0700</pubDate>
-                <description>In a recent development, developers can now download and fine-tune Arcee AI’s Neo-Flash-Base and Neo-Lite-Base, two open-weight language models available under the OpenMDW License, version 1.1. Arcee AI’s January 1, 2027 announcement introduces them as the first releases in its s...</description>
             </item>
 </channel>
 </rss>

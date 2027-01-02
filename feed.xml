@@ -8,218 +8,218 @@
     <link>https://slametalbarkah.github.io/allnuews6/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:23:35 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 11:23:35 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 20:00:35 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 20:00:35 +0700</pubDate>
     
         <item>
-            <title>curl -I says your disabled WordPress feed is still 200</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/curl-i-says-your-disabled-wordpress-feed-is-still-200-10520.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/curl-i-says-your-disabled-wordpress-feed-is-still-200-10520.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:15:39 +0700</pubDate>
-            <description>In a recent development, you disable the feeds on a WordPress site, run curl -I https://example.com/feed/ to check, and get HTTP/2 200 with content-type: application/rss+xml. The feed looks alive. It isn't. WordPress answered the HEAD request before your code ran. I hit this whil...</description>
+            <title>Tech Report: Let’s talk about what it’s like to be working in cybersec lately</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-lets-talk-about-what-its-like-to-be-working-in-cybers-11150.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-lets-talk-about-what-its-like-to-be-working-in-cybers-11150.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:57:37 +0700</pubDate>
+            <description>So, my daily job is… errr… it has too many names depending on why you ask. More importantly: I’m NOT in a CERT team (Computer Emergency Response Team). It has been revealed that so, not being in CERT means that I did not get to respond within the next few hours. I stay up-to-date...</description>
         </item>
         <item>
-            <title>Which AI Translates Best on a Phone Without Internet?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/which-ai-translates-best-on-a-phone-without-internet-10521.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/which-ai-translates-best-on-a-phone-without-internet-10521.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:15:12 +0700</pubDate>
-            <description>Industry observers note that gemma 4 E2B. It got every translation question right on the Consumer Local AI Index, it fits an 8 GB phone, and it reads photos, so you can point your camera at a menu. On a 12 GB phone, Nemotron 3.5 Bolt E4B did just as well and is stronger at everyt...</description>
+            <title>Structured Data Basics: Help Search Engines Understand Your Pages</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/structured-data-basics-help-search-engines-understand-your-pages-11151.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/structured-data-basics-help-search-engines-understand-your-pages-11151.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:57:19 +0700</pubDate>
+            <description>According to recent reports, search engines are good at reading pages, but they still guess at meaning. Structured data removes some of that guessing. It is a small block of machine-readable information that describes what a page is about — a business, a service, an article, a pr...</description>
         </item>
         <item>
-            <title>Your trade copier is a black box, and that is a design choice you should reject</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/your-trade-copier-is-a-black-box-and-that-is-a-design-choice-you--10522.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/your-trade-copier-is-a-black-box-and-that-is-a-design-choice-you--10522.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:14:34 +0700</pubDate>
-            <description>Recent findings suggest that something strange happens one morning on your follower account. A position is half the size it should be. Another is missing entirely. A third closed twenty minutes late. You open your copier's dashboard and it says: synced. Everything is fine. Nothin...</description>
+            <title>"It just needs to connect to our CRM": 8 questions to ask before you quote</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/it-just-needs-to-connect-to-our-crm-8-questions-to-ask-before-you-11152.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/it-just-needs-to-connect-to-our-crm-8-questions-to-ask-before-you-11152.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:56:59 +0700</pubDate>
+            <description>"It just needs to connect to our CRM.". That sentence usually arrives near the end of a call, after the screens and features have been discussed. It sounds like one task. It might be a two-hour webhook, or it might be the largest part of the project. You can't tell which from the...</description>
         </item>
         <item>
-            <title>Breaking: Spectral Mismatch f1′: Why a Lux Meter Misreads an LED</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-spectral-mismatch-f1-why-a-lux-meter-misreads-an-led-10526.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-spectral-mismatch-f1-why-a-lux-meter-misreads-an-led-10526.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:14:26 +0700</pubDate>
-            <description>In a recent development, A handheld lux meter is a silicon photodiode behind a stack of coloured glass, asked to behave like a human eye. It does that well enough that the number on its screen is treated as a fact about a room. The eye it imitates is a fixed standard curve, V(λ),...</description>
+            <title>Industry News: A layout shift check for Next.js 16 with Playwright: a CLS test that passed 6 of 8 runs, a banner missing from the report, and 4 more traps I tested</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-a-layout-shift-check-for-nextjs-16-with-playwright--11154.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-a-layout-shift-check-for-nextjs-16-with-playwright--11154.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:56:46 +0700</pubDate>
+            <description>This article was written with the assistance of an AI writing program. Every code sample was built and run before publishing. According to recent reports, my test landing page scored a CLS of 0.053 on a 1280px viewport and passed. On a 390px viewport the same build scored 0.173. ...</description>
         </item>
         <item>
-            <title>Redirect Chains After a Site Migration: How to Find Every Hop and Flatten Them</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/redirect-chains-after-a-site-migration-how-to-find-every-hop-and--10529.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/redirect-chains-after-a-site-migration-how-to-find-every-hop-and--10529.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:13:53 +0700</pubDate>
-            <description>In a recent development, you migrated a site, set up redirects, and spot-checked a few old URLs. They land on the right pages, so it looks done. Then a crawl indicates old URLs going through two, three, sometimes four redirects before they reach the final page. Each hop adds a re...</description>
+            <title>Self-Hosting Joi C1, MuseTalk, or LiveTalking vs. a Managed Avatar API: A 2027 Hourly Cost Worksheet</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/self-hosting-joi-c1-musetalk-or-livetalking-vs-a-managed-avatar-a-11156.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/self-hosting-joi-c1-musetalk-or-livetalking-vs-a-managed-avatar-a-11156.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:56:40 +0700</pubDate>
+            <description>AI agents wrote and revised this article and its Python worksheet for ICOSIA. The firm offers one of the services discussed. The figures below are budget simulations based on the stated inputs and public strategy information reviewed on January 2, 2027. No live head-to-head perfo...</description>
         </item>
         <item>
-            <title>Why AI drafts break when they cross languages</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/why-ai-drafts-break-when-they-cross-languages-10530.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/why-ai-drafts-break-when-they-cross-languages-10530.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:13:40 +0700</pubDate>
-            <description>An AI draft can read perfectly well in English and still fall apart the moment it crosses into Indonesian — or the other way around. The sentences stay fluent, the tone stays confident, and that is exactly the problem. Fluency hides the damage. A claim that was already shaky in t...</description>
+            <title>Stop the agent from silencing a UI lint with an inline eslint-disable</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/stop-the-agent-from-silencing-a-ui-lint-with-an-inline-eslint-dis-11158.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/stop-the-agent-from-silencing-a-ui-lint-with-an-inline-eslint-dis-11158.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:56:29 +0700</pubDate>
+            <description>Industry observers note that the PR changes a component and the lint rule reports a problem: a hook dependency, an accessibility attribute, an unused binding, or a restricted import. The agent adds an eslint-disable comment on the line or for the file, and the check turns green. ...</description>
         </item>
         <item>
-            <title>What AI Can Your Phone and Computer Run? The 2027 Results</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/what-ai-can-your-phone-and-computer-run-the-2027-results-10531.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/what-ai-can-your-phone-and-computer-run-the-2027-results-10531.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:13:24 +0700</pubDate>
-            <description>Recent findings suggest that the phone in your pocket can write your emails. A 16 GB laptop can read your files and photos. A computer with a substantial graphics card or a 48 GB Mac runs Qwen4 35B A3B, which scores 47, the best result of any model you can run at home. These are ...</description>
+            <title>Latest Update: How the Internet Really Sends Your Data: TCP/IP Encapsulation &amp; Decapsulation Explained</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-how-the-internet-really-sends-your-data-tcpip-encap-11160.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-how-the-internet-really-sends-your-data-tcpip-encap-11160.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:56:18 +0700</pubDate>
+            <description>Sources indicate that every second, billions of completely different devices communicate across the internet: macOS laptops, Android and iOS phones, smart TVs, home routers, and Linux servers in data centers halfway around the world. Different hardware, different operating system...</description>
         </item>
         <item>
-            <title>Latest Update: A 9:00 session sorts after 10:00 when times are compared as text</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-a-900-session-sorts-after-1000-when-times-are-compa-10532.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-a-900-session-sorts-after-1000-when-times-are-compa-10532.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:12:51 +0700</pubDate>
-            <description>A fictional adult training coordinator at a workplace learning centre prints a one-day induction sheet for adult evening classes. The sessions start at 9:00, 10:00, 8:30, 12:00, 9:30 and 10:05, and the sheet is supposed to list them in the order people arrive. The coordinator kee...</description>
+            <title>Industry News: I built an offline Android app that finds a Hindi bhajan from one spoken line</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-i-built-an-offline-android-app-that-finds-a-hindi-b-11164.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-i-built-an-offline-android-app-that-finds-a-hindi-b-11164.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:56:05 +0700</pubDate>
+            <description>In a recent development, sant Pushpanjali (सन्त पुष्पाञ्जली) is an Android app for a 295-bhajan Hindi devotional book. It finds the bhajan being sung at kirtan by number, by a few words in Hindi or English letters, or by speaking a line. Reading and text search work without inter...</description>
         </item>
         <item>
-            <title>Quest Log, Dialog Box and Item Tooltip: Three 9-Slice Panels From 40 Pixel UI Parts</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/quest-log-dialog-box-and-item-tooltip-three-9-slice-panels-from-4-10534.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/quest-log-dialog-box-and-item-tooltip-three-9-slice-panels-from-4-10534.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:12:25 +0700</pubDate>
-            <description>Industry observers note that A quest log, a parchment dialog box and a tooltip beside a hovered slot are the panels a player reads every turn. All three are rectangles of unknown size with a fixed pixel border — the job 9-slice was built for. Industry observers note that the Cozy...</description>
+            <title>Tech Report: Production-Ready AI Agents: Architecture, Security, and Reliability</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-production-ready-ai-agents-architecture-security-and--11166.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-production-ready-ai-agents-architecture-security-and--11166.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:55:59 +0700</pubDate>
+            <description>Moving an AI agent from a prototype script to a production environment requires a shift from focusing on prompt engineering to focusing on system engineering. While a basic loop of LLM calls can simulate intelligence, Production-Ready AI Agents: Architecture, Security, and Reliab...</description>
         </item>
         <item>
-            <title>Spire's Core Revenue Jumps 77% in Q3</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/spires-core-revenue-jumps-77-in-q3-10394.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/spires-core-revenue-jumps-77-in-q3-10394.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:10:49 +0700</pubDate>
-            <description>By The Motley Fool Team – Jan 1, 2027 at 11:10PM EST. 10 stocks we like better than Spire Global ›. In a recent development, on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Spire (SPIR -0.74%) reported core revenue grew 77% year over year to $18 million. The sa...</description>
+            <title>Transfer news LIVE: Arsenal hijack, Yildiz agreed; Man Utd double deal; Chelsea, Liverpool latest</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/transfer-news-live-arsenal-hijack-yildiz-agreed-man-utd-double-de-10731.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/transfer-news-live-arsenal-hijack-yildiz-agreed-man-utd-double-de-10731.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:51:10 +0700</pubDate>
+            <description>The January window is officially open, with the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham all stepping up their efforts to bolster their squads. The Gunners have a newly introduced forward at the top fo their wishlist, with Antonio Nusa their no1 targe...</description>
         </item>
         <item>
-            <title>18 Years Later, This Is Still Anne Hathaway’s Greatest Movie</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/18-years-later-this-is-still-anne-hathaways-greatest-movie-10415.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/18-years-later-this-is-still-anne-hathaways-greatest-movie-10415.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:09:18 +0700</pubDate>
-            <description>Recent findings suggest that anne Hathaway has never been the kind of actress who's afraid to dramatically transform. But even then, it didn't take much for Jonathan Demme to basically reshape her image on the big screen. The costumes, romances, and comedic exchanges that she had...</description>
+            <title>Arsenal transfer OFF after breakthrough with £40m deal as Arteta gives answer on Zubimendi leaving</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/arsenal-transfer-off-after-breakthrough-with-40m-deal-as-arteta-g-10590.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/arsenal-transfer-off-after-breakthrough-with-40m-deal-as-arteta-g-10590.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:51:04 +0700</pubDate>
+            <description>Arsenal’s proposed move for Sporting CP star Ivan Fresneda is reportedly off, while Mikel Arteta has pleaded with Martin Zubimendi to stay. The Gunners are the clear favourite to win the Premier League this season, but they could enter the transfer market to improve their squad t...</description>
         </item>
         <item>
-            <title>5 Classic Nintendo Games That Are So Good They Never Need a Remake</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/5-classic-nintendo-games-that-are-so-good-they-never-need-a-remak-10419.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/5-classic-nintendo-games-that-are-so-good-they-never-need-a-remak-10419.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:07:17 +0700</pubDate>
-            <description>According to recent reports, nintendo's excellent The Legend of Zelda: Ocarina of Time remake stoked waves of nostalgia among Zelda fans. The original version of that game offered no shortage of spectacular moments, from the journey into the Great Deku Tree at the very beginning ...</description>
+            <title>Arsenal vs Ipswich LIVE: Premier League match stream, latest team news, lineups, TV, prediction</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-10714.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/arsenal-vs-ipswich-live-premier-league-match-stream-latest-team-n-10714.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:50:02 +0700</pubDate>
+            <description>The Premier League leaders Arsenal host bottom-of-the-table Ipswich this afternoon as they look to extend their advantage in the title race. The Tractor Boys have endured a challenging campaign to date since being promoted, and are bringing up the rear, having taken just 13 point...</description>
         </item>
         <item>
-            <title>10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/10-years-later-jj-abrams-near-perfect-space-sci-fi-is-officially--10420.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/10-years-later-jj-abrams-near-perfect-space-sci-fi-is-officially--10420.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:03:35 +0700</pubDate>
-            <description>Some franchises inspire strong, specific opinions among their fans. Star Trek is one of those franchises. Whether fans are debating which show is the franchise's best or unpacking the films set in Gene Roddenberry's idyllic future, there is a lot to love (and fight over) about St...</description>
+            <title>Brighton v Man United LIVE: High-flying Seagulls off to brilliant start in Premier League</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/brighton-v-man-united-live-high-flying-seagulls-off-to-brilliant--10582.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/brighton-v-man-united-live-high-flying-seagulls-off-to-brilliant--10582.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:49:44 +0700</pubDate>
+            <description>Industry observers note that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. High-flying Brighton host Manchester United in the Premier League as Mauricio Pochettino’s side look to continue their recent res...</description>
         </item>
         <item>
-            <title>Bitcoin exchange reserves up by 198K BTC as whales accumulate 130K BTC — Meaning?</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/bitcoin-exchange-reserves-up-by-198k-btc-as-whales-accumulate-130-10466.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/bitcoin-exchange-reserves-up-by-198k-btc-as-whales-accumulate-130-10466.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:00:29 +0700</pubDate>
-            <description>Bitcoin’s [BTC] price action upset a lot of investors in 2026. However, the hike in exchange reserves and large Bitcoin holders resuming accumulation after months of selling pressure might just inject fresh hopes. According to Alphractal’s Joao Wedson, exchange reserves increased...</description>
+            <title>Tech Report: US chip law takes effect without Trump’s signature, with deadlines to 2028</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-us-chip-law-takes-effect-without-trumps-signature-wit-10902.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-us-chip-law-takes-effect-without-trumps-signature-wit-10902.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:47:06 +0700</pubDate>
+            <description>Commerce Secretary Howard Lutnick at a seafood roundtable hosted by Agriculture Secretary Brooke Rollins at USDA headquarters in Washington on 15 April 2026. The US chip law that limits China’s access to American AI technology is now in force. President Donald Trump neither signe...</description>
         </item>
         <item>
-            <title>Latest Update: Jude Law's 8-Episode Space Sci-Fi Series Is So Good, It Changed A Franchise</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-jude-laws-8-episode-space-sci-fi-series-is-so-good--10412.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-jude-laws-8-episode-space-sci-fi-series-is-so-good--10412.html</guid>
-            <pubDate>Sat, 02 Jan 2027 11:00:20 +0700</pubDate>
-            <description>In a recent development, jude Law's eight-episode interstellar sci-fi series was so good, it changed what a major franchise could be. This is the golden age of small-screen sci-fi storytelling. Between Apple TV's incredible catalog of science fiction adaptations and originals, Ne...</description>
+            <title>MP Materials at $42: Buy Now, or Wait for a Better Price?</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/mp-materials-at-42-buy-now-or-wait-for-a-better-price-10847.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/mp-materials-at-42-buy-now-or-wait-for-a-better-price-10847.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:45:01 +0700</pubDate>
+            <description>By Steven Porrello – Jan 2, 2027 at 7:45AM EST. 10 stocks we like better than MP Materials ›. There's a lot to like about MP Materials (MP +0.21%), which operates the only large-scale rare-earth mine and processing facility in the U.S. The organization has the financial backing o...</description>
         </item>
         <item>
-            <title>Tech Report: EquipmentShare's Q3 Revenue Jumps 55%</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-equipmentshares-q3-revenue-jumps-55-10395.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-equipmentshares-q3-revenue-jumps-55-10395.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:51:44 +0700</pubDate>
-            <description>By The Motley Fool Team – Jan 1, 2027 at 10:51PM EST. 10 stocks we like better than EquipmentShare.com ›. On its third quarter 2026 earnings call, held on Nov. 10, 2026, EquipmentShare (EQPT -2.94%) reported total revenue of nearly $1.5 billion, up 55% year over year. The equipme...</description>
+            <title>A Bitcoin mine could cut its power draw and still run for 41 extra days a year</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/a-bitcoin-mine-could-cut-its-power-draw-and-still-run-for-41-extr-10978.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/a-bitcoin-mine-could-cut-its-power-draw-and-still-run-for-41-extr-10978.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:43:13 +0700</pubDate>
+            <description>When Luxor's hardware desk told CryptoSlate it had sold 10,000 used Bitcoin mining machines in the US for about $38 apiece, we wanted to know how cheap electricity had to be for the buyer to make money on them. Once we'd worked that out, we started thinking about the firm on the ...</description>
         </item>
         <item>
-            <title>The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-10418.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-10418.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:44:18 +0700</pubDate>
-            <description>Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder &amp; Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Profession...</description>
+            <title>Tech Report: 6K Monitors</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-6k-monitors-11175.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-6k-monitors-11175.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:42:45 +0700</pubDate>
+            <description>According to recent reports, I’m currently using a Kogan 40″ 5120*2160 monitor [1] and I always want better. I’ve investigated 8K TVs for use as a monitor for sharing computer work in my lounge room but so far nothing affordable is available [2]. In a recent development, the late...</description>
         </item>
         <item>
-            <title>Latest Update: HBO’s 6-Part Alternate-History Miniseries Is a Masterpiece From Start to Finish</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hbos-6-part-alternate-history-miniseries-is-a-maste-10423.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hbos-6-part-alternate-history-miniseries-is-a-maste-10423.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:43:18 +0700</pubDate>
-            <description>Anthony Boyle may have initiated his career with his breakthrough performance in the West End production of Harry Potter and the Cursed Child, but he has quickly become one of the most exciting young actors on television. Between the underrated Agatha Christie adaptation Ordeal b...</description>
+            <title>Tech Report: West Brom’s wild week in the whiplash league sums up everything brilliant about the Championship</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-west-broms-wild-week-in-the-whiplash-league-sums-up-e-10591.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-west-broms-wild-week-in-the-whiplash-league-sums-up-e-10591.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:41:36 +0700</pubDate>
+            <description>The Championship is football’s whiplash league, a place where Preston North End can win 6-0 in one match and lose 7-1 in the next. West Bromwich Albion were on the receiving end of the former, on their own patch no less, and 90 minutes later they’re in second place. Albion are be...</description>
         </item>
         <item>
-            <title>Tech Report: The Legend Of Zelda Meets Redwall In Latest Fantasy RPG</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-legend-of-zelda-meets-redwall-in-latest-fantasy-r-10416.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-legend-of-zelda-meets-redwall-in-latest-fantasy-r-10416.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:30:21 +0700</pubDate>
-            <description>Sources indicate that there are an impressive number of games like The Legend of Zelda. Indeed, there are so many that one hardly needs to wait for the next major Zelda game. However, what there are very few of are games akin to the wonderfully whimsical world of Redwall, the leg...</description>
+            <title>Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crunched 50GB of brain data every 10 minutes</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brai-11176.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brai-11176.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:40:00 +0700</pubDate>
+            <description>Scientists at UC Berkeley claim that they have “mapped out the entire brain network involved in human navigation,” and it’s all thanks to volunteers playing driving games while entombed in fMRI machines for hours. Researchers such as Tianjiao Zhang, pictured above, were scanned i...</description>
         </item>
         <item>
-            <title>'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--10479.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--10479.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:29:27 +0700</pubDate>
-            <description>Industry observers note that president Donald Trump warns that the U.S. may hit Iran's Pickaxe Mountain nuclear facility, Fox News' Madeline Rivera reports. The 'Fox &amp; Friends Weekend' panel discuss the strategic importance of the Strait of Hormuz and its security implications. T...</description>
+            <title>Latest Update: Wealthy People Are Shopping Differently. These 3 Stocks Could Benefit.</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-wealthy-people-are-shopping-differently-these-3-sto-10849.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-wealthy-people-are-shopping-differently-these-3-sto-10849.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:36:02 +0700</pubDate>
+            <description>By Micah Zimmerman – Jan 2, 2027 at 7:36AM EST. 10 stocks we like better than Costco Wholesale ›. Wealthy shoppers aren't just trading down to cheaper stores. They're changing where and how they shop, which opens the door to consumer stocks beyond the usual discount retailers. Hi...</description>
         </item>
         <item>
-            <title>Tech Report: LeBron James records second straight triple-double after becoming eighth player to appear in NBA game at age 42</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-lebron-james-records-second-straight-triple-double-af-10409.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-lebron-james-records-second-straight-triple-double-af-10409.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:25:55 +0700</pubDate>
-            <description>According to recent reports, we hardly needed more examples of LeBron James' career being unprecedented, but the Philadelphia 76ers star added on more just by suiting up on Friday. Then he broke his own record as the oldest player to post back-to-back triple-doubles. With 15 poin...</description>
+            <title>Bukayo Saka injury revision as Arsenal stars spotted ahead of Ipswich game</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/bukayo-saka-injury-revision-as-arsenal-stars-spotted-ahead-of-ips-10716.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/bukayo-saka-injury-revision-as-arsenal-stars-spotted-ahead-of-ips-10716.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:35:32 +0700</pubDate>
+            <description>Your weekly briefing on Arsenal, featuring team news and expert analysis from Matt Verri. Recent findings suggest that I would like to be emailed about offers, event and updates from Evening Standard. Read our privacy notice. Bukayo Saka has been spotted with the Arsenal squad ah...</description>
         </item>
         <item>
-            <title>A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/a-ridiculous-weather-related-bug-helped-define-the-combat-in-mewg-10424.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/a-ridiculous-weather-related-bug-helped-define-the-combat-in-mewg-10424.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:17:23 +0700</pubDate>
-            <description>Look, Radical Rat is supposed to be a menace. The sunglasses-wearing boss waits at the end of the Alley, the first area in Mewgenics. His whole act revolves around lobbing bombs at your cats. In an early build, though, a passing rain shower left him empty-handed. "What if it's ra...</description>
+            <title>Industry News: Benitez returns to Premier League management with surprise Ipswich appointment</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-benitez-returns-to-premier-league-management-with-s-10736.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-benitez-returns-to-premier-league-management-with-s-10736.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:33:52 +0700</pubDate>
+            <description>Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. Ipswich Town have confirmed the appointment of Rafael Bentiez as their new manager following Gary O'Neil's dismissal last month. Benitez arrives at Portman Road with plenty of Premier Le...</description>
         </item>
         <item>
-            <title>Breaking: 3 Things Investors Should Know About Nerdy's Q3</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-3-things-investors-should-know-about-nerdys-q3-10396.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-3-things-investors-should-know-about-nerdys-q3-10396.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:16:04 +0700</pubDate>
-            <description>By The Motley Fool Team – Jan 1, 2027 at 10:16PM EST. 10 stocks we like better than Nerdy ›. According to recent reports, on its third quarter of 2026 earnings call, held on Nov. 9, 2026, Nerdy (NRDY +6.88%) reported third-quarter revenue of $33.2 million. Investors must track wh...</description>
+            <title>Moyes insists he can turn Everton’s fortunes around</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/moyes-insists-he-can-turn-evertons-fortunes-around-10725.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/moyes-insists-he-can-turn-evertons-fortunes-around-10725.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:33:52 +0700</pubDate>
+            <description>Syndicated reporting provided by Stats Perform and reviewed by the SoccerNews editorial team. David Moyes insists he can turn Everton's fortunes around, after a 3-1 humbling at Leeds United stretched their Premier League winless run to nine games. Leeds ran riot in the first half...</description>
         </item>
         <item>
-            <title>Zelda: Breath of the Wild Officially Saved Nintendo's Franchise</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/zelda-breath-of-the-wild-officially-saved-nintendos-franchise-10426.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/zelda-breath-of-the-wild-officially-saved-nintendos-franchise-10426.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:15:20 +0700</pubDate>
-            <description>The Legend of Zelda: Ocarina of Time’s remake is a huge success. Beyond receiving effusive praise from critics, who say this revamp strengthens what made the original one of the best games ever made, it has already sold more than 5.2 million copies, which Nintendo says gives it t...</description>
+            <title>Breaking: Geely completes its own 72-satellite network for cars, ships, and diggers</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-geely-completes-its-own-72-satellite-network-for-cars-sh-10904.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-geely-completes-its-own-72-satellite-network-for-cars-sh-10904.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:31:11 +0700</pubDate>
+            <description>Chinese carmaker Geely now has 72 satellites of its own in orbit. They will not stream films or carry video calls. They send short messages, so that cars, ships, and diggers can stay in touch where there is no phone signal. It has been revealed that A rocket that took off from th...</description>
         </item>
         <item>
-            <title>Tommy Lee Jones’ 130-Minute Masterpiece Thriller 'The Fugitive' Is Officially a Streaming Hit Again</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/tommy-lee-jones-130-minute-masterpiece-thriller-the-fugitive-is-o-10427.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tommy-lee-jones-130-minute-masterpiece-thriller-the-fugitive-is-o-10427.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:09:18 +0700</pubDate>
-            <description>In a recent development, in the 1990s, there was no bigger movie star on the planet than Harrison Ford. The man who dominated the 1980s as Han Solo in the Star Wars franchise and the fedora-clad hero of the Indiana Jones trilogy continued his winning streak in a upcoming decade. ...</description>
+            <title>Industry News: This is a ‘come to Jesus moment’: Ford CEO says American carmakers are battling a perfect storm</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-this-is-a-come-to-jesus-moment-ford-ceo-says-americ-11007.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-this-is-a-come-to-jesus-moment-ford-ceo-says-americ-11007.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:30:50 +0700</pubDate>
+            <description>Ford CEO Jim Farley, the leader of the 122-year-old tech giant that democratized the car for everyday Americans, noted carmakers are facing three “perfect-storm moments” that could prove existential. Farley took over as CEO in 2020, but has worked at the automaker since 2007. Bef...</description>
         </item>
         <item>
-            <title>Tech Report: U.S. drops its most powerful non-nuclear weapon on Iran. ‘It is probably designed more for the psychological impact’</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-us-drops-its-most-powerful-non-nuclear-weapon-on-iran-10470.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-us-drops-its-most-powerful-non-nuclear-weapon-on-iran-10470.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:06:08 +0700</pubDate>
-            <description>Renewed U.S.-Israeli airstrikes on Iran reportedly featured a devastating weapon that marks a major escalation, both militarily and psychologically. Bombers flew from U.S. bases and dropped “significant bombs, including a MOAB,” an official told CNN on Friday night, referring to ...</description>
+            <title>Breakfast News: Themes to Watch in 2027</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/breakfast-news-themes-to-watch-in-2027-10854.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breakfast-news-themes-to-watch-in-2027-10854.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:30:02 +0700</pubDate>
+            <description>By TMF Breakfast News – Jan 2, 2027 at 7:30AM EST. Every December, we look ahead to the stories we think will shape the coming year for investors. Some are new. Others are stories we already know that have changed since last year. AI is still arguably the biggest story heading in...</description>
         </item>
         <item>
-            <title>Super Mario Meets Dark Souls In This Uber-Challenging Platformer</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/super-mario-meets-dark-souls-in-this-uber-challenging-platformer-10421.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/super-mario-meets-dark-souls-in-this-uber-challenging-platformer-10421.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:00:32 +0700</pubDate>
-            <description>Super Mario and Dark Souls don't seem like they have anything in common. The classic 2D Super Mario games took side-scrollers to the next level, pairing a quintessential bright and colorful vibe with challenging platforming. Dark Souls, on the other hand, provided a brutally diff...</description>
+            <title>Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/prediction-a-10000-investment-in-nvidia-made-now-will-be-worth-th-10851.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/prediction-a-10000-investment-in-nvidia-made-now-will-be-worth-th-10851.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:30:02 +0700</pubDate>
+            <description>By Adam Levy – Jan 2, 2027 at 7:30AM EST. 10 stocks we like better than Nvidia ›. According to recent reports, nvidia (NVDA -1.33%) investors are hoping for a much better 2027 than 2026. While the stock reached a newly introduced all-time high by early October, the stock took a n...</description>
         </item>
         <item>
-            <title>Breaking: After 63 Years, Marvel Comics Is Making Stan Lee and Jack Kirby's Creation Even Better</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/breaking-after-63-years-marvel-comics-is-making-stan-lee-and-jack-10417.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/breaking-after-63-years-marvel-comics-is-making-stan-lee-and-jack-10417.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:00:32 +0700</pubDate>
-            <description>The X-Men are among the elite comic book teams. There are some who would debate that they’re the greatest group of superheroes ever assembled. Many point to them having more members than any other group, but it’s more than that. Each of the characters serves a purpose. No matter ...</description>
+            <title>H&amp;R Block Refund Advance Review – 0% Loan if You’d Pay a Tax Pro Anyway</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/hr-block-refund-advance-review-0-loan-if-youd-pay-a-tax-pro-anywa-11126.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/hr-block-refund-advance-review-0-loan-if-youd-pay-a-tax-pro-anywa-11126.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:30:00 +0700</pubDate>
+            <description>Sources indicate that take the H&amp;R Block Refund Advance, a 0% loan your tax refund pays back, if you were already going to have a tax pro do your return and can’t wait for the IRS to pay. You’ll owe for the tax prep even if the bank turns down the loan, so don’t hire a pro just t...</description>
         </item>
         <item>
-            <title>Cameron Diaz Is Turning a ‘Bad Day’ Into a Major Streaming Win for Netflix</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/cameron-diaz-is-turning-a-bad-day-into-a-major-streaming-win-for--10434.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/cameron-diaz-is-turning-a-bad-day-into-a-major-streaming-win-for--10434.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:00:28 +0700</pubDate>
-            <description>Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder &amp; Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Profession...</description>
+            <title>The Only 7 Plants You Need to Prune in January – the Rest of the Garden Can Wait</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/the-only-7-plants-you-need-to-prune-in-january-the-rest-of-the-ga-11104.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/the-only-7-plants-you-need-to-prune-in-january-the-rest-of-the-ga-11104.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:30:00 +0700</pubDate>
+            <description>According to recent reports, are you the kind of plant person who makes Latest Year’s resolutions and always promises, “THIS YEAR, I’ll learn when to prune and get started early”? Hey folks, welcome to the club. Many of us gardeners forget what to prune and when, and don’t get to...</description>
         </item>
         <item>
-            <title>Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)</title>
-            <link>https://slametalbarkah.github.io/allnuews6/artikel/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-10397.html</link>
-            <guid>https://slametalbarkah.github.io/allnuews6/artikel/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-10397.html</guid>
-            <pubDate>Sat, 02 Jan 2027 10:00:02 +0700</pubDate>
-            <description>By Keithen Drury – Jan 1, 2027 at 10:00PM EST. 10 stocks we like better than Nvidia ›. Sources indicate that nvidia (NVDA -1.33%) has had a rough end to 2026. For the first nine months of the year, Nvidia was up about 30%, but after some major problems came to light, the stock tu...</description>
+            <title>Chimpanzees raised without adults don’t seem to know when to blow a raspberry</title>
+            <link>https://slametalbarkah.github.io/allnuews6/artikel/chimpanzees-raised-without-adults-dont-seem-to-know-when-to-blow--11072.html</link>
+            <guid>https://slametalbarkah.github.io/allnuews6/artikel/chimpanzees-raised-without-adults-dont-seem-to-know-when-to-blow--11072.html</guid>
+            <pubDate>Sat, 02 Jan 2027 19:30:00 +0700</pubDate>
+            <description>According to recent reports, wild chimps blow raspberries almost only while grooming. Orphans did it while fighting, eating and playing, but one group slowly changed after an adult joined. Chimpanzees blow raspberries with their lips, much as people do. Upcoming research suggests...</description>
         </item>
 </channel>
 </rss>
