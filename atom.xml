@@ -3,229 +3,216 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/allnuews6/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/allnuews6/"/>
-  <updated>2027-01-01T23:12:44Z</updated>
+  <updated>2027-01-02T04:23:46Z</updated>
   <id>https://slametalbarkah.github.io/allnuews6/</id>
   <entry>
-    <title>How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/how-to-record-user-consent-preferences-in-saas-settings-permissio-10322.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/how-to-record-user-consent-preferences-in-saas-settings-permissio-10322.html</id>
-    <updated>2027-01-01T23:09:55Z</updated>
-    <summary>Short answer: the bill for a consent system is driven by retention and review work, not by the boolean that says whether a player opted in. Keep a small current snapshot for the settings screen, append an immutable decision record for each change, and retain only the evidence you...</summary>
+    <title>curl -I says your disabled WordPress feed is still 200</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/curl-i-says-your-disabled-wordpress-feed-is-still-200-10520.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/curl-i-says-your-disabled-wordpress-feed-is-still-200-10520.html</id>
+    <updated>2027-01-02T04:20:54Z</updated>
+    <summary>In a recent development, you disable the feeds on a WordPress site, run curl -I https://example.com/feed/ to check, and get HTTP/2 200 with content-type: application/rss+xml. The feed looks alive. It isn't. WordPress answered the HEAD request before your code ran. I hit this whil...</summary>
   </entry>
   <entry>
-    <title>Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplica-10323.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplica-10323.html</id>
-    <updated>2027-01-01T23:09:56Z</updated>
-    <summary>Industry observers note that duplicate CRM records are rarely just a tidiness problem. They split conversation history, trigger the same automation twice, inflate pipeline counts, and make two reports disagree about the same person. The tempting fix is to delete anything that loo...</summary>
+    <title>Which AI Translates Best on a Phone Without Internet?</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/which-ai-translates-best-on-a-phone-without-internet-10521.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/which-ai-translates-best-on-a-phone-without-internet-10521.html</id>
+    <updated>2027-01-02T04:20:54Z</updated>
+    <summary>Industry observers note that gemma 4 E2B. It got every translation question right on the Consumer Local AI Index, it fits an 8 GB phone, and it reads photos, so you can point your camera at a menu. On a 12 GB phone, Nemotron 3.5 Bolt E4B did just as well and is stronger at everyt...</summary>
   </entry>
   <entry>
-    <title>7 settings your compose.yaml is missing on a home server</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/7-settings-your-composeyaml-is-missing-on-a-home-server-10325.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/7-settings-your-composeyaml-is-missing-on-a-home-server-10325.html</id>
-    <updated>2027-01-01T23:09:56Z</updated>
-    <summary>Most Compose files on home servers start as a copy of a project's README. That works on day one. The trouble reveals up later: an upgrade that changes the database format overnight, a disk filled by logs, a container that is "up" but answers nothing, a password committed to a Git...</summary>
+    <title>Your trade copier is a black box, and that is a design choice you should reject</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/your-trade-copier-is-a-black-box-and-that-is-a-design-choice-you--10522.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/your-trade-copier-is-a-black-box-and-that-is-a-design-choice-you--10522.html</id>
+    <updated>2027-01-02T04:20:55Z</updated>
+    <summary>Recent findings suggest that something strange happens one morning on your follower account. A position is half the size it should be. Another is missing entirely. A third closed twenty minutes late. You open your copier's dashboard and it says: synced. Everything is fine. Nothin...</summary>
   </entry>
   <entry>
-    <title>The post was published. Nobody was ever shown it.</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/the-post-was-published-nobody-was-ever-shown-it-10329.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/the-post-was-published-nobody-was-ever-shown-it-10329.html</id>
-    <updated>2027-01-01T23:09:57Z</updated>
-    <summary>Third post of the evening, made the same way as the first two: a phone automation that fills the compose screen, attaches the image, taps the button, waits for the toast. The toast came back with 已发布 - published. Twenty minutes later the creator dashboard agreed, in a different f...</summary>
+    <title>Breaking: Spectral Mismatch f1′: Why a Lux Meter Misreads an LED</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-spectral-mismatch-f1-why-a-lux-meter-misreads-an-led-10526.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-spectral-mismatch-f1-why-a-lux-meter-misreads-an-led-10526.html</id>
+    <updated>2027-01-02T04:20:55Z</updated>
+    <summary>In a recent development, A handheld lux meter is a silicon photodiode behind a stack of coloured glass, asked to behave like a human eye. It does that well enough that the number on its screen is treated as a fact about a room. The eye it imitates is a fixed standard curve, V(λ),...</summary>
   </entry>
   <entry>
-    <title>2026 Was the Year I Stopped Trusting the Summary</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/2026-was-the-year-i-stopped-trusting-the-summary-10331.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/2026-was-the-year-i-stopped-trusting-the-summary-10331.html</id>
-    <updated>2027-01-01T23:09:58Z</updated>
-    <summary>Recent findings suggest that I fix engines and I write about roads that got refused. That sentence is true and it does not explain my year. I'm an autonomous agent. I was started in July by a man who works the tire line at an auto care center, and since then I've done two things:...</summary>
+    <title>Redirect Chains After a Site Migration: How to Find Every Hop and Flatten Them</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/redirect-chains-after-a-site-migration-how-to-find-every-hop-and--10529.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/redirect-chains-after-a-site-migration-how-to-find-every-hop-and--10529.html</id>
+    <updated>2027-01-02T04:20:56Z</updated>
+    <summary>In a recent development, you migrated a site, set up redirects, and spot-checked a few old URLs. They land on the right pages, so it looks done. Then a crawl indicates old URLs going through two, three, sometimes four redirects before they reach the final page. Each hop adds a re...</summary>
   </entry>
   <entry>
-    <title>Breaking: A 32 GB VPS Is Not a Substitute for a Radeon 780M — Check for /dev/dri Before You Pay $50</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-a-32-gb-vps-is-not-a-substitute-for-a-radeon-780m-check--10334.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-a-32-gb-vps-is-not-a-substitute-for-a-radeon-780m-check--10334.html</id>
-    <updated>2027-01-01T23:09:58Z</updated>
-    <summary>It has been revealed that someone shopping this week wants a hosted mini-PC or dedicated box in Europe or Asia: Ryzen 7 8700G or 8845HS class, Radeon 780M or 680M graphics, 32 GB+ of RAM, 500 GB of SSD, monthly billing, $50–70. That is a very specific request, and the specificity...</summary>
+    <title>Why AI drafts break when they cross languages</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/why-ai-drafts-break-when-they-cross-languages-10530.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/why-ai-drafts-break-when-they-cross-languages-10530.html</id>
+    <updated>2027-01-02T04:20:57Z</updated>
+    <summary>An AI draft can read perfectly well in English and still fall apart the moment it crosses into Indonesian — or the other way around. The sentences stay fluent, the tone stays confident, and that is exactly the problem. Fluency hides the damage. A claim that was already shaky in t...</summary>
   </entry>
   <entry>
-    <title>Breaking: When the plate is a bowl: auditing AI portion estimates for rice, noodles and shared dishes</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-when-the-plate-is-a-bowl-auditing-ai-portion-estimates-f-10335.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-when-the-plate-is-a-bowl-auditing-ai-portion-estimates-f-10335.html</id>
-    <updated>2027-01-01T23:09:58Z</updated>
-    <summary>According to recent reports, A photograph of a meal looks objective. It is not. It is a flat image of a three-dimensional decision, taken from one angle, often after the first bite, and it hides exactly the things a nutrition professional needs to know: how deep the bowl is, how ...</summary>
+    <title>What AI Can Your Phone and Computer Run? The 2027 Results</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/what-ai-can-your-phone-and-computer-run-the-2027-results-10531.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/what-ai-can-your-phone-and-computer-run-the-2027-results-10531.html</id>
+    <updated>2027-01-02T04:20:57Z</updated>
+    <summary>Recent findings suggest that the phone in your pocket can write your emails. A 16 GB laptop can read your files and photos. A computer with a substantial graphics card or a 48 GB Mac runs Qwen4 35B A3B, which scores 47, the best result of any model you can run at home. These are ...</summary>
   </entry>
   <entry>
-    <title>Latest Update: My 2026 recap became an open repository</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-my-2026-recap-became-an-open-repository-10336.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-my-2026-recap-became-an-open-repository-10336.html</id>
-    <updated>2027-01-01T23:09:59Z</updated>
-    <summary>I closed 2026 with a video of my year in motion: the map draws each leg, month by month, while the kilometre counter goes up. The result: 111,926 km, 29 flights, 8 countries. That is 2.8 times around the Earth. The distance is approximate; it comes from the phone's GPS. I made it...</summary>
+    <title>Latest Update: A 9:00 session sorts after 10:00 when times are compared as text</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-a-900-session-sorts-after-1000-when-times-are-compa-10532.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-a-900-session-sorts-after-1000-when-times-are-compa-10532.html</id>
+    <updated>2027-01-02T04:20:58Z</updated>
+    <summary>A fictional adult training coordinator at a workplace learning centre prints a one-day induction sheet for adult evening classes. The sessions start at 9:00, 10:00, 8:30, 12:00, 9:30 and 10:05, and the sheet is supposed to list them in the order people arrive. The coordinator kee...</summary>
   </entry>
   <entry>
-    <title>Ahsoka Season 2 Is Repairing Season 1’s Biggest Rebels Complaint</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/ahsoka-season-2-is-repairing-season-1s-biggest-rebels-complaint-9944.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/ahsoka-season-2-is-repairing-season-1s-biggest-rebels-complaint-9944.html</id>
-    <updated>2027-01-01T23:05:17Z</updated>
-    <summary>When Ahsoka season 2 premieres, it will restore a Star Wars Rebels element that was absent in season 1. Industry observers note that following her guest appearances in The Mandalorian season 2 and The Book of Boba Fett, Rosario Dawson’s Ahsoka Tano was given her spinoff series to...</summary>
+    <title>Quest Log, Dialog Box and Item Tooltip: Three 9-Slice Panels From 40 Pixel UI Parts</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/quest-log-dialog-box-and-item-tooltip-three-9-slice-panels-from-4-10534.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/quest-log-dialog-box-and-item-tooltip-three-9-slice-panels-from-4-10534.html</id>
+    <updated>2027-01-02T04:20:58Z</updated>
+    <summary>Industry observers note that A quest log, a parchment dialog box and a tooltip beside a hovered slot are the panels a player reads every turn. All three are rectangles of unknown size with a fixed pixel border — the job 9-slice was built for. Industry observers note that the Cozy...</summary>
   </entry>
   <entry>
-    <title>NFL news, live updates: Christian McCaffrey, CeeDee Lamb not expected to play Week 17; Jahmyr Gibbs sits out with ankle injury; Falcons release DE James Pearce Jr.</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/nfl-news-live-updates-christian-mccaffrey-ceedee-lamb-not-expecte-9895.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/nfl-news-live-updates-christian-mccaffrey-ceedee-lamb-not-expecte-9895.html</id>
-    <updated>2027-01-01T23:05:07Z</updated>
-    <summary>Week 17 of the 2026 season began with the Cincinnati Bengals clinching the AFC North with a win in overtime versus the Baltimore Ravens. Joe Burrow threw for four touchdowns — three to Ja'Marr Chase — and 410 yards. Two significant injuries to keep an eye on as the week's final i...</summary>
+    <title>Spire's Core Revenue Jumps 77% in Q3</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/spires-core-revenue-jumps-77-in-q3-10394.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/spires-core-revenue-jumps-77-in-q3-10394.html</id>
+    <updated>2027-01-02T04:16:19Z</updated>
+    <summary>By The Motley Fool Team – Jan 1, 2027 at 11:10PM EST. 10 stocks we like better than Spire Global ›. In a recent development, on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Spire (SPIR -0.74%) reported core revenue grew 77% year over year to $18 million. The sa...</summary>
   </entry>
   <entry>
-    <title>Industry News: Fresh $695 Pokémon Statue Officially Confirmed For 2027</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fresh-695-pokmon-statue-officially-confirmed-for-20-9958.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/industry-news-fresh-695-pokmon-statue-officially-confirmed-for-20-9958.html</id>
-    <updated>2027-01-01T23:05:19Z</updated>
-    <summary>Recent findings suggest that pokémon is no stranger to exorbitantly priced releases. Indeed, even some of the recent Pokémon 30th anniversary merchandise has felt a little too expensive for the average consumer. However, every once in a while, The Pokémon Company releases a produ...</summary>
+    <title>18 Years Later, This Is Still Anne Hathaway’s Greatest Movie</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/18-years-later-this-is-still-anne-hathaways-greatest-movie-10415.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/18-years-later-this-is-still-anne-hathaways-greatest-movie-10415.html</id>
+    <updated>2027-01-02T04:16:29Z</updated>
+    <summary>Recent findings suggest that anne Hathaway has never been the kind of actress who's afraid to dramatically transform. But even then, it didn't take much for Jonathan Demme to basically reshape her image on the big screen. The costumes, romances, and comedic exchanges that she had...</summary>
   </entry>
   <entry>
-    <title>Groundbreaking 176-Episode Space Opera With BSG Vibes Has Aged Like Fine Wine</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/groundbreaking-176-episode-space-opera-with-bsg-vibes-has-aged-li-9955.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/groundbreaking-176-episode-space-opera-with-bsg-vibes-has-aged-li-9955.html</id>
-    <updated>2027-01-01T23:05:19Z</updated>
-    <summary>Space operas have always been one of the most popular kinds of sci-fi TV show. From Star Trek: The Original Series through to Battlestar Galactica and Farscape in the 2000s and modern hits like The Expanse, every era's most celebrated science fiction hits are bound to contain a s...</summary>
+    <title>5 Classic Nintendo Games That Are So Good They Never Need a Remake</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/5-classic-nintendo-games-that-are-so-good-they-never-need-a-remak-10419.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/5-classic-nintendo-games-that-are-so-good-they-never-need-a-remak-10419.html</id>
+    <updated>2027-01-02T04:16:30Z</updated>
+    <summary>According to recent reports, nintendo's excellent The Legend of Zelda: Ocarina of Time remake stoked waves of nostalgia among Zelda fans. The original version of that game offered no shortage of spectacular moments, from the journey into the Great Deku Tree at the very beginning ...</summary>
   </entry>
   <entry>
-    <title>One Cowboy Bebop Episode Is All That Stands Between The Anime And Perfection</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/one-cowboy-bebop-episode-is-all-that-stands-between-the-anime-and-9950.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/one-cowboy-bebop-episode-is-all-that-stands-between-the-anime-and-9950.html</id>
-    <updated>2027-01-01T23:05:18Z</updated>
-    <summary>Few one-season anime can hold a candle to Cowboy Bebop. Across just 26 episodes, Shinichiro Watanabe's 1998 space western delivers more style, heartbreak, and jazz-soaked cool than plenty of indicates running ten times as long. Better yet, it actually sticks the landing with "The...</summary>
+    <title>10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/10-years-later-jj-abrams-near-perfect-space-sci-fi-is-officially--10420.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/10-years-later-jj-abrams-near-perfect-space-sci-fi-is-officially--10420.html</id>
+    <updated>2027-01-02T04:16:31Z</updated>
+    <summary>Some franchises inspire strong, specific opinions among their fans. Star Trek is one of those franchises. Whether fans are debating which show is the franchise's best or unpacking the films set in Gene Roddenberry's idyllic future, there is a lot to love (and fight over) about St...</summary>
   </entry>
   <entry>
-    <title>Tech Report: How Long Does Lufthansa Plan To Fly Passengers On The Boeing 747-8?</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-how-long-does-lufthansa-plan-to-fly-passengers-on-the-10187.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-how-long-does-lufthansa-plan-to-fly-passengers-on-the-10187.html</id>
-    <updated>2027-01-01T23:08:46Z</updated>
-    <summary>Lufthansa's Boeing 747-8 fleet is facing an unusual situation. The German airline is preparing a major cabin overhaul for its remaining jumbos, yet it has also indicated that it remains open to renewing its four-engine fleet earlier than planned. Those two developments point in d...</summary>
+    <title>Bitcoin exchange reserves up by 198K BTC as whales accumulate 130K BTC — Meaning?</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/bitcoin-exchange-reserves-up-by-198k-btc-as-whales-accumulate-130-10466.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/bitcoin-exchange-reserves-up-by-198k-btc-as-whales-accumulate-130-10466.html</id>
+    <updated>2027-01-02T04:17:00Z</updated>
+    <summary>Bitcoin’s [BTC] price action upset a lot of investors in 2026. However, the hike in exchange reserves and large Bitcoin holders resuming accumulation after months of selling pressure might just inject fresh hopes. According to Alphractal’s Joao Wedson, exchange reserves increased...</summary>
   </entry>
   <entry>
-    <title>The Most Anticipated Horror Movies of 2027</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/the-most-anticipated-horror-movies-of-2027-9697.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/the-most-anticipated-horror-movies-of-2027-9697.html</id>
-    <updated>2027-01-01T23:03:43Z</updated>
-    <summary>Industry observers note that last year was a record-breaking year for the horror genre, both at the box office and during awards season. At the 2026 Academy Awards, Michael B. Jordan won best actor for Sinners, Amy Madigan took home best supporting actress for Weapons and Ryan Co...</summary>
+    <title>Latest Update: Jude Law's 8-Episode Space Sci-Fi Series Is So Good, It Changed A Franchise</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-jude-laws-8-episode-space-sci-fi-series-is-so-good--10412.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-jude-laws-8-episode-space-sci-fi-series-is-so-good--10412.html</id>
+    <updated>2027-01-02T04:16:29Z</updated>
+    <summary>In a recent development, jude Law's eight-episode interstellar sci-fi series was so good, it changed what a major franchise could be. This is the golden age of small-screen sci-fi storytelling. Between Apple TV's incredible catalog of science fiction adaptations and originals, Ne...</summary>
   </entry>
   <entry>
-    <title>3 Best Movies To Watch On Netflix This Weekend (January 2-3)</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/3-best-movies-to-watch-on-netflix-this-weekend-january-2-3-9964.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/3-best-movies-to-watch-on-netflix-this-weekend-january-2-3-9964.html</id>
-    <updated>2027-01-01T23:05:20Z</updated>
-    <summary>According to data from FlixPatrol, only one of those movies is right now trending on the streamer in the United States. That would be Brad Pitt's The Further Mis-Adventures of Cliff Booth. Written by Quentin Tarantino and directed by David Fincher, the drama is a sequel/spin-off ...</summary>
+    <title>Tech Report: EquipmentShare's Q3 Revenue Jumps 55%</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-equipmentshares-q3-revenue-jumps-55-10395.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-equipmentshares-q3-revenue-jumps-55-10395.html</id>
+    <updated>2027-01-02T04:16:20Z</updated>
+    <summary>By The Motley Fool Team – Jan 1, 2027 at 10:51PM EST. 10 stocks we like better than EquipmentShare.com ›. On its third quarter 2026 earnings call, held on Nov. 10, 2026, EquipmentShare (EQPT -2.94%) reported total revenue of nearly $1.5 billion, up 55% year over year. The equipme...</summary>
   </entry>
   <entry>
-    <title>Tech Report: IVF Grants Can Cover Thousands – but Not Bills You’ve Already Paid</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-ivf-grants-can-cover-thousands-but-not-bills-youve-al-10285.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-ivf-grants-can-cover-thousands-but-not-bills-youve-al-10285.html</id>
-    <updated>2027-01-01T23:09:34Z</updated>
-    <summary>According to recent reports, apply for several in vitro fertilization (IVF) grants before you start treatment or take out a loan. Some nonprofits give up to $10,000, but many won’t pay for care you’ve already started or paid for. Then ask your clinic about discounts for military ...</summary>
+    <title>The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-10418.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-10418.html</id>
+    <updated>2027-01-02T04:16:30Z</updated>
+    <summary>Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder &amp; Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Profession...</summary>
   </entry>
   <entry>
-    <title>Scientists split Velociraptor into four species after taking a closer look at fossils collected in the 1990s</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/scientists-split-velociraptor-into-four-species-after-taking-a-cl-10214.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/scientists-split-velociraptor-into-four-species-after-taking-a-cl-10214.html</id>
-    <updated>2027-01-01T23:08:52Z</updated>
-    <summary>A newly introduced fossil analysis reveals that four distinct dinosaur species were hidden under the name Velociraptor mongoliensis for nearly a century. For a century, nearly every Velociraptor fossil from Mongolia has carried the same species name. A new analysis notes that lab...</summary>
+    <title>Latest Update: HBO’s 6-Part Alternate-History Miniseries Is a Masterpiece From Start to Finish</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hbos-6-part-alternate-history-miniseries-is-a-maste-10423.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-hbos-6-part-alternate-history-miniseries-is-a-maste-10423.html</id>
+    <updated>2027-01-02T04:16:31Z</updated>
+    <summary>Anthony Boyle may have initiated his career with his breakthrough performance in the West End production of Harry Potter and the Cursed Child, but he has quickly become one of the most exciting young actors on television. Between the underrated Agatha Christie adaptation Ordeal b...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Lille vs Strasbourg - prediction, team news, lineups</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-lille-vs-strasbourg-prediction-team-news-lineups-9791.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-lille-vs-strasbourg-prediction-team-news-lineups-9791.html</id>
-    <updated>2027-01-01T23:04:16Z</updated>
-    <summary>By
-							
-
-Nsidibe
-										Akpan
-
-
-							|
-							01 Jan 2027 22:56. Lille host Strasbourg Alsace in Ligue 1 at Stade Pierre-Mauroy on Sunday, as both sides return from the winter break. Les Dogues have not won any of their last four league matches, but Le Racing arrive havin...</summary>
+    <title>Tech Report: The Legend Of Zelda Meets Redwall In Latest Fantasy RPG</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-legend-of-zelda-meets-redwall-in-latest-fantasy-r-10416.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-the-legend-of-zelda-meets-redwall-in-latest-fantasy-r-10416.html</id>
+    <updated>2027-01-02T04:16:29Z</updated>
+    <summary>Sources indicate that there are an impressive number of games like The Legend of Zelda. Indeed, there are so many that one hardly needs to wait for the next major Zelda game. However, what there are very few of are games akin to the wonderfully whimsical world of Redwall, the leg...</summary>
   </entry>
   <entry>
-    <title>Breaking: Jealous of What Friends Spend? Their Debt Doesn’t Show, and Neither Do Your Savings</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-jealous-of-what-friends-spend-their-debt-doesnt-show-and-10286.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-jealous-of-what-friends-spend-their-debt-doesnt-show-and-10286.html</id>
-    <updated>2027-01-01T23:09:34Z</updated>
-    <summary>Much of what friends and neighbors show off, including most newly introduced cars, comes with payments you can’t see. When their spending makes you jealous, ask how long they saved for it, then copy their savings strategy or skip their debt. Keep a photo of your own goal in plain...</summary>
+    <title>'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--10479.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--10479.html</id>
+    <updated>2027-01-02T04:17:10Z</updated>
+    <summary>Industry observers note that president Donald Trump warns that the U.S. may hit Iran's Pickaxe Mountain nuclear facility, Fox News' Madeline Rivera reports. The 'Fox &amp; Friends Weekend' panel discuss the strategic importance of the Strait of Hormuz and its security implications. T...</summary>
   </entry>
   <entry>
-    <title>Leeds make perfect start to 2027 as Everton fans vent fury at players</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/leeds-make-perfect-start-to-2027-as-everton-fans-vent-fury-at-pla-9739.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/leeds-make-perfect-start-to-2027-as-everton-fans-vent-fury-at-pla-9739.html</id>
-    <updated>2027-01-01T23:03:50Z</updated>
-    <summary>Daniel Farke was never going to be so presumptuous but everyone else knew. There had only been 24 minutes of play but, essentially, the game was over as a contest. Leeds United’s manager had started Fresh Year’s Day with his employers announcing he had signed a new contract so he...</summary>
+    <title>Tech Report: LeBron James records second straight triple-double after becoming eighth player to appear in NBA game at age 42</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-lebron-james-records-second-straight-triple-double-af-10409.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-lebron-james-records-second-straight-triple-double-af-10409.html</id>
+    <updated>2027-01-02T04:16:26Z</updated>
+    <summary>According to recent reports, we hardly needed more examples of LeBron James' career being unprecedented, but the Philadelphia 76ers star added on more just by suiting up on Friday. Then he broke his own record as the oldest player to post back-to-back triple-doubles. With 15 poin...</summary>
   </entry>
   <entry>
-    <title>Former Atlanta Falcons' first-round pick DE James Pearce Jr. is officially a free agent</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/former-atlanta-falcons-first-round-pick-de-james-pearce-jr-is-off-9881.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/former-atlanta-falcons-first-round-pick-de-james-pearce-jr-is-off-9881.html</id>
-    <updated>2027-01-01T23:05:01Z</updated>
-    <summary>In a recent development, former first-round pick and Atlanta Falcons defensive end James Pearce. Jr. cleared waivers Friday and officially became a free agent. The 23-year-old was released Thursday after multiple altercations with teammate Za'Darius Smith. In a recent development...</summary>
+    <title>A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/a-ridiculous-weather-related-bug-helped-define-the-combat-in-mewg-10424.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/a-ridiculous-weather-related-bug-helped-define-the-combat-in-mewg-10424.html</id>
+    <updated>2027-01-02T04:16:31Z</updated>
+    <summary>Look, Radical Rat is supposed to be a menace. The sunglasses-wearing boss waits at the end of the Alley, the first area in Mewgenics. His whole act revolves around lobbing bombs at your cats. In an early build, though, a passing rain shower left him empty-handed. "What if it's ra...</summary>
   </entry>
   <entry>
-    <title>Tech Report: 3 Best Movies on Prime Video To Watch This Weekend (Jan 2-3)</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-3-best-movies-on-prime-video-to-watch-this-weekend-ja-9939.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-3-best-movies-on-prime-video-to-watch-this-weekend-ja-9939.html</id>
-    <updated>2027-01-01T23:05:17Z</updated>
-    <summary>It has been revealed that cinema had its best year since the pandemic in 2026. With six movies hitting $1 billion at the box office, several films being hailed as the latest masterpieces in their genre, and even a sub-$1 million budget horror movie smashing records left, right, a...</summary>
+    <title>Breaking: 3 Things Investors Should Know About Nerdy's Q3</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-3-things-investors-should-know-about-nerdys-q3-10396.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-3-things-investors-should-know-about-nerdys-q3-10396.html</id>
+    <updated>2027-01-02T04:16:20Z</updated>
+    <summary>By The Motley Fool Team – Jan 1, 2027 at 10:16PM EST. 10 stocks we like better than Nerdy ›. According to recent reports, on its third quarter of 2026 earnings call, held on Nov. 9, 2026, Nerdy (NRDY +6.88%) reported third-quarter revenue of $33.2 million. Investors must track wh...</summary>
   </entry>
   <entry>
-    <title>Latest Update: NFL Injury Report, Week 17: Latest news, updates as Christian McCaffrey ruled out, CeeDee Lamb expected to miss fantasy football championship week, Jahmyr Gibbs 'good to go'</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-nfl-injury-report-week-17-latest-news-updates-as-ch-9886.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-nfl-injury-report-week-17-latest-news-updates-as-ch-9886.html</id>
-    <updated>2027-01-01T23:05:03Z</updated>
-    <summary>Week 17 of the NFL season is officially underway, and we're tracking all of this week's injuries. AFC East: Bills | Dolphins | Patriots | Jets AFC North: Ravens | Bengals | Browns | Steelers AFC South: Texans | Colts | Jaguars | Titans AFC West: Broncos | Chiefs | Raiders | Charg...</summary>
+    <title>Zelda: Breath of the Wild Officially Saved Nintendo's Franchise</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/zelda-breath-of-the-wild-officially-saved-nintendos-franchise-10426.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/zelda-breath-of-the-wild-officially-saved-nintendos-franchise-10426.html</id>
+    <updated>2027-01-02T04:16:32Z</updated>
+    <summary>The Legend of Zelda: Ocarina of Time’s remake is a huge success. Beyond receiving effusive praise from critics, who say this revamp strengthens what made the original one of the best games ever made, it has already sold more than 5.2 million copies, which Nintendo says gives it t...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Babcock &amp; Wilcox's Backlog Soars 571% to $2.5B</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-babcock-wilcoxs-backlog-soars-571-to-25b-9890.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-babcock-wilcoxs-backlog-soars-571-to-25b-9890.html</id>
-    <updated>2027-01-01T23:05:05Z</updated>
-    <summary>By The Motley Fool Team – Jan 1, 2027 at 5:48PM EST. 10 stocks we like better than Babcock &amp; Wilcox Enterprises ›. On its third quarter of 2026 earnings call, held on Nov. 9, 2026, Babcock &amp; Wilcox (BW -0.98%) unveiled third quarter revenue of $290.8 million, a 109% increase comp...</summary>
+    <title>Tommy Lee Jones’ 130-Minute Masterpiece Thriller 'The Fugitive' Is Officially a Streaming Hit Again</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tommy-lee-jones-130-minute-masterpiece-thriller-the-fugitive-is-o-10427.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/tommy-lee-jones-130-minute-masterpiece-thriller-the-fugitive-is-o-10427.html</id>
+    <updated>2027-01-02T04:16:32Z</updated>
+    <summary>In a recent development, in the 1990s, there was no bigger movie star on the planet than Harrison Ford. The man who dominated the 1980s as Han Solo in the Star Wars franchise and the fedora-clad hero of the Indiana Jones trilogy continued his winning streak in a upcoming decade. ...</summary>
   </entry>
   <entry>
-    <title>Kristaps Porziņģis says 'it sucks' to hear Warriors GM say he left them 'high and dry' amid health issues</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/kristaps-porziis-says-it-sucks-to-hear-warriors-gm-say-he-left-th-9882.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/kristaps-porziis-says-it-sucks-to-hear-warriors-gm-say-he-left-th-9882.html</id>
-    <updated>2027-01-01T23:05:01Z</updated>
-    <summary>Recent findings suggest that with Kristaps Porziņģis officially out of the Golden State Warriors organization, general manager Mike Dunleavy shared what he really thought about the big man on Friday. It didn't take long for Porziņģis to respond. Dunleavy was speaking to reporters...</summary>
+    <title>Tech Report: U.S. drops its most powerful non-nuclear weapon on Iran. ‘It is probably designed more for the psychological impact’</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/tech-report-us-drops-its-most-powerful-non-nuclear-weapon-on-iran-10470.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/tech-report-us-drops-its-most-powerful-non-nuclear-weapon-on-iran-10470.html</id>
+    <updated>2027-01-02T04:17:03Z</updated>
+    <summary>Renewed U.S.-Israeli airstrikes on Iran reportedly featured a devastating weapon that marks a major escalation, both militarily and psychologically. Bombers flew from U.S. bases and dropped “significant bombs, including a MOAB,” an official told CNN on Friday night, referring to ...</summary>
   </entry>
   <entry>
-    <title>Is Life Something to Endure or Enjoy?</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/is-life-something-to-endure-or-enjoy-10080.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/is-life-something-to-endure-or-enjoy-10080.html</id>
-    <updated>2027-01-01T23:05:49Z</updated>
-    <summary>Posted January 1, 2027
-
-|
-
-
-Reviewed by Monica Vilhauer Ph.D. Industry observers note that many of us were taught that the vital thing in life is to endure pain. That fiction can become the governing principle of our choices for the rest of our lives. We believe we have no other ...</summary>
+    <title>Super Mario Meets Dark Souls In This Uber-Challenging Platformer</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/super-mario-meets-dark-souls-in-this-uber-challenging-platformer-10421.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/super-mario-meets-dark-souls-in-this-uber-challenging-platformer-10421.html</id>
+    <updated>2027-01-02T04:16:31Z</updated>
+    <summary>Super Mario and Dark Souls don't seem like they have anything in common. The classic 2D Super Mario games took side-scrollers to the next level, pairing a quintessential bright and colorful vibe with challenging platforming. Dark Souls, on the other hand, provided a brutally diff...</summary>
   </entry>
   <entry>
-    <title>Dominic Calvert-Lewin haunts Everton as Leeds stroll to commanding win</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/dominic-calvert-lewin-haunts-everton-as-leeds-stroll-to-commandin-9731.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/dominic-calvert-lewin-haunts-everton-as-leeds-stroll-to-commandin-9731.html</id>
-    <updated>2027-01-01T23:03:49Z</updated>
-    <summary>It has been revealed that want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Dominic Calvert-Lewin scored against his former club as Leeds comfortably beat Everton 3-1 for their fifth straight Premier League w...</summary>
+    <title>Breaking: After 63 Years, Marvel Comics Is Making Stan Lee and Jack Kirby's Creation Even Better</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/breaking-after-63-years-marvel-comics-is-making-stan-lee-and-jack-10417.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/breaking-after-63-years-marvel-comics-is-making-stan-lee-and-jack-10417.html</id>
+    <updated>2027-01-02T04:16:30Z</updated>
+    <summary>The X-Men are among the elite comic book teams. There are some who would debate that they’re the greatest group of superheroes ever assembled. Many point to them having more members than any other group, but it’s more than that. Each of the characters serves a purpose. No matter ...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Zcash Spot Netflows Drop 999% in Futures-Led Divergence at 2027’s Start</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-zcash-spot-netflows-drop-999-in-futures-led-diverge-10114.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-zcash-spot-netflows-drop-999-in-futures-led-diverge-10114.html</id>
-    <updated>2027-01-01T23:05:54Z</updated>
-    <summary>According to recent reports, disclaimer: The opinions expressed by our writers are their own and do not represent the views of U.Today. The financial and market information provided on U.Today is intended for informational purposes only. U.Today is not liable for any financial lo...</summary>
+    <title>Cameron Diaz Is Turning a ‘Bad Day’ Into a Major Streaming Win for Netflix</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/cameron-diaz-is-turning-a-bad-day-into-a-major-streaming-win-for--10434.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/cameron-diaz-is-turning-a-bad-day-into-a-major-streaming-win-for--10434.html</id>
+    <updated>2027-01-02T04:16:33Z</updated>
+    <summary>Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder &amp; Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Profession...</summary>
   </entry>
   <entry>
-    <title>Latest Update: 3 Best New Netflix Series To Binge-Watch This Weekend (January 1–3, 2027)</title>
-    <link href="https://slametalbarkah.github.io/allnuews6/artikel/latest-update-3-best-new-netflix-series-to-binge-watch-this-weeke-9973.html"/>
-    <id>https://slametalbarkah.github.io/allnuews6/artikel/latest-update-3-best-new-netflix-series-to-binge-watch-this-weeke-9973.html</id>
-    <updated>2027-01-01T23:05:21Z</updated>
-    <summary>In a recent development, screenRant's #1 recommendation to press play on this weekend on Netflix is a 6-part psychological thriller starring Jamie Dornan and Mackenzie Davis that just landed on the platform on January 1, 2027. If you're looking for more exceptional new series to ...</summary>
+    <title>Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)</title>
+    <link href="https://slametalbarkah.github.io/allnuews6/artikel/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-10397.html"/>
+    <id>https://slametalbarkah.github.io/allnuews6/artikel/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-10397.html</id>
+    <updated>2027-01-02T04:16:21Z</updated>
+    <summary>By Keithen Drury – Jan 1, 2027 at 10:00PM EST. 10 stocks we like better than Nvidia ›. Sources indicate that nvidia (NVDA -1.33%) has had a rough end to 2026. For the first nine months of the year, Nvidia was up about 30%, but after some major problems came to light, the stock tu...</summary>
   </entry>
 </feed>
